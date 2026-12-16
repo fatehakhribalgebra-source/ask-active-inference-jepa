@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "ASK: Active Inference over a JEPA World Model"
+authors:
+  - name: "Fateh"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT
+repository-code: "https://github.com/fatehakhribalgebra-source/ask-active-inference-jepa"

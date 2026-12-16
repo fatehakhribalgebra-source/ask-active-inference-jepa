@@ -1,0 +1,12 @@
+# Core: enough for the tests, the camera gate and the agents-alone table (CPU only, Python 3.10 or 3.11).
+numpy>=1.26
+scipy
+mujoco>=3.1
+gymnasium>=1.0
+dm-control
+ogbench
+h5py
+hdf5plugin
+tqdm
+psutil
+pytest

@@ -1,0 +1,11 @@
+# Extra: world models, walkers, DINOv2 content reads and the games on a world model (a GPU is advised).
+-r requirements.txt
+torch
+torchvision
+scikit-learn
+matplotlib
+imageio
+imageio-ffmpeg
+hydra-core
+omegaconf
+gdown

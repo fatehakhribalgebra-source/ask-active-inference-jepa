@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+logs/
+third_party/
+H-JEPA/
+*.egg-info/
+.pytest_cache/
+math/build/

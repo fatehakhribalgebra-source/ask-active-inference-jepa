@@ -1,0 +1,451 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[margin=28mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,array,tabularx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{lemma}[proposition]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[proposition]{Definition}
+\newtheorem{assumption}{Assumption}
+\renewcommand{\theassumption}{A\arabic{assumption}}
+\theoremstyle{remark}
+\newtheorem{remark}[proposition]{Remark}
+\newtheorem{example}[proposition]{Example}
+
+\newcommand{\geo}{\mathrm{geo}}
+\newcommand{\con}{\mathrm{con}}
+\newcommand{\sgn}[1][]{s^{\geo}_{#1}}
+\newcommand{\scn}[1][]{s^{\con}_{#1}}
+\newcommand{\zg}[1][]{z^{\geo}_{#1}}
+\newcommand{\zc}[1][]{z^{\con}_{#1}}
+\newcommand{\Dist}{\Delta}
+\newcommand{\KL}{\operatorname{KL}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\pa}{\operatorname{pa}}
+\newcommand{\lean}[1]{\texttt{\small #1}}
+\newcommand{\checked}{\textup{\textsf{[Lean]}}\ }
+
+\title{Active inference over a content and geometry latent space}
+\date{16 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+We give a precise formulation of an active inference agent whose states and outcomes are each split into a geometry part (where) and a content part (what). The model is a directed acyclic graph. A node is not a state or an outcome by kind: on every edge the parent plays the state and the child plays the outcome, so a node with both a parent and a child is an outcome on one edge and a state on the other. Each node carries a geometry part and a content part, and an edge between two nodes is made of up to four part-to-part edges: geometry to geometry, geometry to content, content to content and content to geometry. Acts are transitions of a node in time, from (content, geometry) to (content, geometry); going somewhere and opening a bottle are both acts. Below the discrete graph sits a latent space with a content part and a geometry part; we state the properties this space must have, not how it is built, and show what they give the discrete level. We state the assumptions, define inference, expected free energy and learning on this graph, and prove the basic properties. Statements marked \checked{} are machine-checked in Lean~4 with Mathlib; the rest are proved on paper. The cue and food game run on 14 December 2026 serves as a worked example.
+\end{abstract}
+
+\maketitle
+
+\section{Overview}
+
+The agent keeps a generative model: a graph that says how hidden states cause what is observed. Two choices shape everything below.
+
+\emph{Roles belong to edges.} An edge $p \to c$ says that $p$ is a parent of $c$. On that edge, $p$ is the state and $c$ is the outcome. A latent that is caused by a discrete state and in turn causes the image is therefore an outcome of the first and a state of the second. This is what allows the graph to be stacked into levels without changing any definition.
+
+\emph{Every node is split.} Each node carries a geometry part and a content part. Geometry is where: places, poses, the configuration of a body or an object. Content is what: which object is present, which context holds, whether a bottle is open. The split is in the nodes; the edges say which part of a parent causes which part of a child.
+
+Section~\ref{sec:prelim} fixes notation. Section~\ref{sec:graph} defines the graph, the roles and the four kinds of part edge. Section~\ref{sec:acts} defines acts. Section~\ref{sec:latent} states the properties asked of the latent space. Sections~\ref{sec:inference}, \ref{sec:choice} and~\ref{sec:learning} define inference, choice and learning. Section~\ref{sec:example} is the worked example and Section~\ref{sec:status} lists what is machine-checked.
+
+\section{Preliminaries}\label{sec:prelim}
+
+All discrete spaces are finite and nonempty. For a finite set $X$, $\Dist(X)$ denotes the probability distributions on $X$: functions $p\colon X\to\R$ with $p\ge 0$ and $\sum_x p(x)=1$. Logarithms are natural.
+
+\begin{definition}[Link]\label{def:link}
+A \emph{link} from a parent space $S$ to a child space $O$ is a map $A\colon S\to\Dist(O)$, written $A(o\mid s)$. For $P\in\Dist(S)$, the \emph{joint} is $(P\otimes A)(s,o)=P(s)A(o\mid s)$ and the \emph{predicted outcome} is $(AP)(o)=\sum_s P(s)A(o\mid s)$. For links $A\colon S\to\Dist(O)$ and $B\colon O\to\Dist(X)$, the \emph{stacked link} is $(B\circ A)(x\mid s)=\sum_o A(o\mid s)B(x\mid o)$.
+\end{definition}
+
+\begin{proposition}\label{prop:link}\checked
+$P\otimes A\in\Dist(S\times O)$, $AP\in\Dist(O)$ and $B\circ A$ is a link. Moreover $(B\circ A)P = B(AP)$.
+\end{proposition}
+\begin{proof}
+Nonnegativity is clear. For the joint, $\sum_{s,o}P(s)A(o\mid s)=\sum_s P(s)\sum_o A(o\mid s)=\sum_s P(s)=1$; the predicted outcome is the same sum taken in the other order. For the stacked link, $\sum_x\sum_o A(o\mid s)B(x\mid o)=\sum_o A(o\mid s)\sum_x B(x\mid o)=1$. Finally $\sum_s P(s)\sum_o A(o\mid s)B(x\mid o)=\sum_o\bigl(\sum_s P(s)A(o\mid s)\bigr)B(x\mid o)$ by exchanging finite sums.
+\end{proof}
+
+\section{The graph}\label{sec:graph}
+
+\subsection{Nodes, edges and roles}
+
+\begin{definition}[Graph]\label{def:graph}
+A \emph{graph} is a finite set of nodes $V$ with a set of edges $E\subseteq V\times V$ that has no directed cycle. An edge $(p,c)\in E$ is written $p\to c$ and read ``$p$ is a parent of $c$''. The parents of $c$ are $\pa(c)=\{p : p\to c\}$. A node with no parent is a \emph{root}; a node that is no one's parent is a \emph{leaf}.
+\end{definition}
+
+\begin{definition}[Role]\label{def:role}
+On an edge $p\to c$, the \emph{state} is $p$ and the \emph{outcome} is $c$.
+\end{definition}
+
+Roles are attached to edges, not to nodes. The next proposition is what makes this a definition rather than a convention.
+
+\begin{proposition}\label{prop:roles}\checked
+\begin{enumerate}[label=(\alph*)]
+\item On every edge the state and the outcome are different nodes, so no node is both on the same edge.
+\item If $a\to v$ and $v\to c$, then $v$ is the outcome on $a\to v$ and the state on $v\to c$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) An edge $p\to p$ would be a cycle of length one. (b) Immediate from Definition~\ref{def:role}. The Lean proof uses only that no edge is a loop, which follows from acyclicity.
+\end{proof}
+
+Roots are only states and leaves are only outcomes. In the graphs used here the leaves are images and the roots are the agent's discrete states.
+
+\subsection{Geometry and content parts}
+
+\begin{assumption}[Split nodes]\label{as:split}
+The state space of every node $v$ is a product $S_v = G_v\times C_v$ of a \emph{geometry} space $G_v$ and a \emph{content} space $C_v$. We write $s_v=(\sgn[v],\scn[v])$.
+\end{assumption}
+
+\begin{definition}[Part edges]\label{def:partedges}
+Let $\mathcal P=\{\geo,\con\}$. To each edge $p\to c$ is attached a set of \emph{part edges} $E_{pc}\subseteq\mathcal P\times\mathcal P$. The part edge $(\pi,\rho)$ means that part $\pi$ of the parent is a cause of part $\rho$ of the child. There are four kinds:
+\[
+\geo\to\geo,\qquad \geo\to\con,\qquad \con\to\con,\qquad \con\to\geo .
+\]
+A part edge relates two different nodes at the same time. It is not a move; moves are defined in Section~\ref{sec:acts}.
+\end{definition}
+
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[>=Stealth, every node/.style={font=\small},
+  part/.style={circle, draw, minimum size=11mm, inner sep=0pt},
+  box/.style={draw, rounded corners=2pt, inner sep=5pt, gray}]
+\node[part] (pg) at (0,2.6) {$s^{\geo}_p$};
+\node[part] (pc) at (2.4,2.6) {$s^{\con}_p$};
+\node[part] (cg) at (0,0) {$s^{\geo}_c$};
+\node[part] (cc) at (2.4,0) {$s^{\con}_c$};
+\node[box, fit=(pg)(pc), label={[gray]left:parent $p$}] {};
+\node[box, fit=(cg)(cc), label={[gray]left:child $c$}] {};
+\draw[->] (pg) -- (cg);
+\draw[->] (pc) -- (cc);
+\draw[->] (pg) -- (cc);
+\draw[->] (pc) -- (cg);
+\node[part] (pg2) at (6.2,2.6) {$s^{\geo}_{p}{}'$};
+\node[part] (pc2) at (8.6,2.6) {$s^{\con}_{p}{}'$};
+\node[box, fit=(pg2)(pc2), label={[gray]right:$p$ after act $u$}] (b2) {};
+\draw[->, dashed] (3.3,2.6) -- node[above] {$T_p(\cdot\mid\cdot,u)$} (5.3,2.6);
+\end{tikzpicture}
+\caption{Left: one edge $p\to c$ with its four possible part edges. On this edge $p$ plays the state and $c$ the outcome. Right: an act is a transition of a node in time, from (geometry, content) to (geometry, content).}
+\label{fig:link}
+\end{figure}
+\begin{assumption}[Children's parts are conditionally independent]\label{as:ci}
+Given the states of its parents, the two parts of a child are independent, and each depends only on the parent parts that have a part edge into it:
+\[
+p\bigl(s_c\mid s_{\pa(c)}\bigr)=A^{\geo}_c\bigl(\sgn[c]\mid s_{\pa(c)}\bigr)\;A^{\con}_c\bigl(\scn[c]\mid s_{\pa(c)}\bigr),
+\]
+where $A^{\rho}_c$ does not depend on part $\pi$ of a parent $p$ unless $(\pi,\rho)\in E_{pc}$.
+\end{assumption}
+
+\begin{remark}
+Assumption~\ref{as:ci} puts no edge between the two parts of the same node at the same time; all dependence between them runs through the parents. A within-node edge, for example content seen from a pose, can be added by letting $A^{\con}_c$ also depend on $\sgn[c]$; the results of this section go through with the obvious changes, but we do not use it.
+\end{remark}
+
+\begin{proposition}\label{prop:split}\checked
+If $A^{\geo}$ and $A^{\con}$ are links from the parent space to $G_c$ and $C_c$, then $A^{\geo}A^{\con}$ is a link from the parent space to $G_c\times C_c$.
+\end{proposition}
+\begin{proof}
+$\sum_{g',c'}A^{\geo}(g'\mid s)A^{\con}(c'\mid s)=\bigl(\sum_{g'}A^{\geo}(g'\mid s)\bigr)\bigl(\sum_{c'}A^{\con}(c'\mid s)\bigr)=1$.
+\end{proof}
+
+The kinds of edge present decide what can be predicted from what. The following is the case used in the experiments of 14 December, where there is no content-to-geometry edge.
+
+\begin{proposition}[Geometry closes on itself]\label{prop:geoclosed}\checked
+Let $c$ have a single parent $p$, and suppose $(\con,\geo)\notin E_{pc}$. Then for any belief $P$ over $s_p$, the geometry marginal of the predicted child is the geometry marginal of $P$ pushed through $A^{\geo}_c$:
+\[
+\sum_{c'}\bigl(A_cP\bigr)(g',c')=\sum_{g}P^{\geo}(g)\,A^{\geo}_c(g'\mid g),\qquad P^{\geo}(g)=\sum_{c}P(g,c).
+\]
+\end{proposition}
+\begin{proof}
+Summing $A^{\con}_c$ over $c'$ gives one, leaving $\sum_{g,c}P(g,c)A^{\geo}_c(g'\mid g,c)$. Since $A^{\geo}_c$ does not depend on the parent's content, the inner sum over $c$ is $P^{\geo}(g)A^{\geo}_c(g'\mid g)$.
+\end{proof}
+
+So without content-to-geometry edges the agent can predict and infer where things are without knowing what they are. Adding such an edge (for example: a door that is open lets the body pass) breaks this on purpose: geometry then has to be predicted together with content.
+
+\subsection{The generative model}
+
+\begin{definition}[Generative model]\label{def:gm}
+A generative model on a graph is a prior $D_r\in\Dist(S_r)$ for each root $r$ and a link $A_c\colon\prod_{p\in\pa(c)}S_p\to\Dist(S_c)$ for each other node $c$, split as in Assumption~\ref{as:ci}. Its joint is
+\[
+p\bigl(s_V\bigr)=\prod_{r\ \text{root}}D_r(s_r)\prod_{c\ \text{not a root}}A_c\bigl(s_c\mid s_{\pa(c)}\bigr).
+\]
+\end{definition}
+
+\begin{proposition}\label{prop:gm}
+The joint of Definition~\ref{def:gm} is a probability distribution on $\prod_v S_v$.
+\end{proposition}
+\begin{proof}
+Order the nodes $v_1,\dots,v_n$ so that parents come before children, which is possible because the graph has no directed cycle. The last node $v_n$ is a leaf. Summing over $s_{v_n}$ removes its factor, which sums to one by Proposition~\ref{prop:split}, and leaves the joint of the graph without $v_n$. Induct on $n$; the base case is a product of priors.
+\end{proof}
+
+For a chain of levels $L\to L-1\to\dots\to 0$, Proposition~\ref{prop:gm} is the repeated use of Proposition~\ref{prop:link}, and that case is checked in Lean as the stacking of links.
+
+\section{Acts}\label{sec:acts}
+
+Edges relate a parent and a child at the same time. Acts relate a node to itself at the next time.
+
+\begin{definition}[Act]\label{def:act}
+Let $U_v$ be a finite set of acts for node $v$. A \emph{transition} is a family of links $T_v(u)\colon G_v\times C_v\to\Dist(G_v\times C_v)$, $u\in U_v$, written $T_v\bigl((g',c')\mid(g,c),u\bigr)$.
+\end{definition}
+
+A transition maps content and geometry to content and geometry. Going somewhere changes geometry; opening a bottle changes content. The same act can be described at two nodes: at a content-bearing parent as ``the bottle becomes open'', and at its child as the sequence of geometry changes that carries it out (hand on the cap, fingers closed, wrist rotated).
+
+\begin{definition}[Geometry-only act]\label{def:geoact}
+An act is \emph{geometry-only} if $T_v\bigl((g',c')\mid(g,c),u\bigr)=B_u(g'\mid g)\,\mathbb 1[c'=c]$ for a link $B_u$ on $G_v$.
+\end{definition}
+
+\begin{proposition}\label{prop:geomove}\checked
+A geometry-only act leaves the content marginal of any belief unchanged.
+\end{proposition}
+\begin{proof}
+$\sum_{g'}\sum_{g,c}P(g,c)B_u(g'\mid g)\mathbb 1[c'=c]=\sum_g P(g,c')\sum_{g'}B_u(g'\mid g)=P^{\con}(c')$.
+\end{proof}
+
+Hence a context that the agent has to find out, such as which arm holds food, cannot be changed by moving; only belief about it can change, through outcomes. Acts that change content need the general form of Definition~\ref{def:act}.
+
+\begin{remark}[Two roles of geometry to geometry]\label{rem:geogeo}
+Geometry to geometry appears in two places, and they are different relations.
+\begin{enumerate}[label=(\roman*)]
+\item \emph{In time, at one node: a move.} The geometry of a node at the next step depends on its geometry now and on the act, through $B_u(g'\mid g)$ in Definition~\ref{def:geoact}. Most acts are of this kind: going somewhere, or a hand reaching a cap.
+\item \emph{Between two nodes, at one time: an edge.} A part edge $(\geo,\geo)\in E_{pc}$ makes the parent's geometry a cause of the child's geometry through $A^{\geo}_c$. For example, the place of the body fixes the view that the latent geometry reads, and a coarse pose fixes a finer one.
+\end{enumerate}
+The two meet when an act chosen at a parent is carried out at its child. Proposition~\ref{prop:moveedge} gives the geometry case.
+\end{remark}
+
+\begin{proposition}[A move reaches the child through the geometry edge]\label{prop:moveedge}\checked
+Let $c$ have a single parent $p$ with $(\con,\geo)\notin E_{pc}$, and let $u$ be a geometry-only act at $p$ with link $B_u$. For any belief $P$ over $s_p$:
+\begin{enumerate}[label=(\alph*)]
+\item the geometry marginal of $T_p(u)P$ is $B_uP^{\geo}$;
+\item the geometry of the child predicted after the act is
+\[
+\sum_{c'}\bigl(A_c\,T_p(u)P\bigr)(g'',c')=\sum_{g'}\bigl(B_uP^{\geo}\bigr)(g')\,A^{\geo}_c(g''\mid g').
+\]
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) $\sum_{c'}\sum_{g,c}P(g,c)B_u(g'\mid g)\mathbb 1[c'=c]=\sum_g P^{\geo}(g)B_u(g'\mid g)$. (b) Apply Proposition~\ref{prop:geoclosed} to the belief $T_p(u)P$, then (a).
+\end{proof}
+
+So the agent can plan a move at the parent and predict where the child's geometry will be through the geometry edge alone, without knowing the content.
+
+\section{The latent level}\label{sec:latent}
+
+Between the agent's discrete states and the observation sits a latent node. It is the outcome of the discrete level and the state of the observation. We do not say how the latent space is built. We only state the properties the rest of the paper needs, so that any encoder with these properties can stand in.
+
+\begin{assumption}[A split latent space]\label{as:latent}
+Observations $x\in X$ are mapped to a latent space
+\[
+z=e(x)=\bigl(\zc,\zg\bigr)\in Z=Z^{\con}\times Z^{\geo},
+\]
+where $Z^{\con}$ and $Z^{\geo}$ are normed real vector spaces. Their dimensions need not agree.
+\end{assumption}
+
+The link from the latent to the observation is used only in the reading direction: observations are encoded, never generated, and prediction and comparison happen in $Z$.
+
+\begin{assumption}[Content does not move with the body]\label{as:content}
+There are a finite content set $C$, centres $\mu_c\in Z^{\con}$ for $c\in C$ and a radius $\rho^{\con}>0$ with $\lVert\mu_c-\mu_{c'}\rVert\ge 2\rho^{\con}$ for $c\neq c'$, such that every observation showing content $c$ satisfies $\lVert\zc-\mu_c\rVert<\rho^{\con}$ except on a set of probability at most $\varepsilon^{\con}$, whatever the pose from which it is seen.
+\end{assumption}
+
+\begin{assumption}[Geometry tracks place]\label{as:geometry}
+There are a finite set of places $G$, references $\zeta_g\in Z^{\geo}$ for $g\in G$ and a radius $\rho^{\geo}>0$ with $\lVert\zeta_g-\zeta_{g'}\rVert\ge 2\rho^{\geo}$ for $g\neq g'$, such that every observation taken at place $g$ satisfies $\lVert\zg-\zeta_g\rVert<\rho^{\geo}$ except on a set of probability at most $\varepsilon^{\geo}$, whatever content is in view. Moreover, for a path distance $d$ on poses and constants $0<\alpha\le\beta$ and $\delta\ge0$,
+\[
+\alpha\, d(x,x')-\delta\;\le\;\bigl\lVert \zg(x)-\zg(x')\bigr\rVert\;\le\;\beta\, d(x,x')+\delta .
+\]
+\end{assumption}
+
+The two-sided bound says that distances in the geometry part follow distances the body has to travel, up to scale and an additive error. It is what allows a walker to move towards a goal latent by reducing $\lVert\zg-\zeta_g\rVert$.
+
+\begin{assumption}[A transition in latent space]\label{as:transition}
+For each act $u\in U$ there is a map $\hat T(\cdot,u)\colon Z\to Z$, the latent form of the transition of Definition~\ref{def:act}, with $\E\lVert \hat T(z_t,u_t)-z_{t+1}\rVert\le\eta$ along the agent's experience.
+\end{assumption}
+
+An act maps (content, geometry) to (content, geometry). A move changes mainly the geometry part, case (i) of Remark~\ref{rem:geogeo}; an act such as opening a bottle changes the content part.
+
+\begin{definition}[Reads]\label{def:read}
+The \emph{reads} are the nearest-centre maps
+\[
+r^{\con}(z)=\arg\min_{c\in C}\lVert\zc-\mu_c\rVert,\qquad r^{\geo}(z)=\arg\min_{g\in G}\lVert\zg-\zeta_g\rVert,
+\]
+and the read outcome is $o=r(z)=\bigl(r^{\geo}(z),r^{\con}(z)\bigr)$.
+\end{definition}
+
+\begin{proposition}[A read inside the radius is right]\label{prop:read}
+If $\lVert\zg-\zeta_g\rVert<\rho^{\geo}$ then $r^{\geo}(z)=g$; if $\lVert\zc-\mu_c\rVert<\rho^{\con}$ then $r^{\con}(z)=c$. Hence, under Assumptions~\ref{as:content} and~\ref{as:geometry}, the geometry read is wrong with probability at most $\varepsilon^{\geo}$ and the content read with probability at most $\varepsilon^{\con}$.
+\end{proposition}
+\begin{proof}
+For $g'\neq g$, $\lVert\zg-\zeta_{g'}\rVert\ge\lVert\zeta_g-\zeta_{g'}\rVert-\lVert\zg-\zeta_g\rVert>2\rho^{\geo}-\rho^{\geo}>\lVert\zg-\zeta_g\rVert$, so $g$ is the unique nearest reference. The content case is the same.
+\end{proof}
+
+\begin{proposition}[Reading errors give a nearby link]\label{prop:noisylink}
+Let $A$ be the link from discrete states to true outcomes and $R(o\mid o')$ the probability that the read returns $o$ when the true outcome is $o'$, with $R(o'\mid o')\ge1-\varepsilon$ for every $o'$. Then the link the agent observes, $\tilde A=R\circ A$, is a link, and for every state $s$
+\[
+\tfrac12\sum_o\bigl\lvert\tilde A(o\mid s)-A(o\mid s)\bigr\rvert\le\varepsilon .
+\]
+\end{proposition}
+\begin{proof}
+$\tilde A$ is a stacked link, so it is a link by Proposition~\ref{prop:link}. Next, $\tilde A(o\mid s)-A(o\mid s)=\sum_{o'}A(o'\mid s)\bigl(R(o\mid o')-\mathbb 1[o=o']\bigr)$, so
+\begin{align*}
+\sum_o\bigl\lvert\tilde A(o\mid s)-A(o\mid s)\bigr\rvert&\le\sum_{o'}A(o'\mid s)\sum_o\bigl\lvert R(o\mid o')-\mathbb 1[o=o']\bigr\rvert\\
+&=\sum_{o'}A(o'\mid s)\,2\bigl(1-R(o'\mid o')\bigr)\le2\varepsilon. \qedhere
+\end{align*}
+\end{proof}
+
+So everything proved for the discrete level holds for the link the agent actually observes, which differs from the true one by at most the read error, and a learned link (Section~\ref{sec:learning}) converges to $\tilde A$, not to $A$.
+
+\begin{proposition}[Moves do not change the content read]\label{prop:moveread}
+Under Assumption~\ref{as:content}, if a geometry-only act (Definition~\ref{def:geoact}) takes the body from one pose to another while the content in view stays $c$, then the content read is $c$ before and after the act, except with probability at most $2\varepsilon^{\con}$.
+\end{proposition}
+\begin{proof}
+Each of the two observations has $\lVert\zc-\mu_c\rVert<\rho^{\con}$ except with probability $\varepsilon^{\con}$, whatever the pose; apply Proposition~\ref{prop:read} to each and the union bound.
+\end{proof}
+
+This is the latent counterpart of Proposition~\ref{prop:geomove}: moving cannot change what the agent believes about content, except through reading errors.
+
+\begin{remark}
+In this repository the latent space is produced by the encoders of JEPA world models (joint-embedding predictive architectures); the README of each experiment says which encoder gives each part and how well each assumption holds there. None of the statements above depends on that choice.
+\end{remark}
+
+\section{Inference}\label{sec:inference}
+
+\begin{definition}[Free energy]
+Let $P\in\Dist(S)$ be a prior, $A$ a link and $o$ an observed outcome. For a belief $Q\in\Dist(S)$,
+\[
+F[Q]=\sum_s Q(s)\bigl(\ln Q(s)-\ln P(s)A(o\mid s)\bigr),\qquad p(o)=(AP)(o).
+\]
+\end{definition}
+
+\begin{proposition}\label{prop:fe}\checked
+If $Q$, $P$ and $A(o\mid\cdot)$ are strictly positive, then $F[Q]\ge-\ln p(o)$.
+\end{proposition}
+\begin{proof}
+Let $\pi(s)=P(s)A(o\mid s)/p(o)$, a distribution. Then $F[Q]+\ln p(o)=-\sum_sQ(s)\ln\frac{\pi(s)}{Q(s)}\ge-\sum_sQ(s)\bigl(\frac{\pi(s)}{Q(s)}-1\bigr)=0$, using $\ln x\le x-1$.
+\end{proof}
+
+Equality holds when $Q=\pi$, the Bayes posterior, which is how the agent updates its belief at the discrete level. In the worked example the geometry of the root is read (Definition~\ref{def:read}) and treated as observed (Assumption~\ref{as:placeobs}), so only content is inferred, exactly:
+\[
+Q_\tau\bigl(\scn\bigr)\propto Q_{\tau-1}\bigl(\scn\bigr)\,A^{\con}\bigl(o^{\con}_\tau\mid \sgn[\tau],\scn\bigr).
+\]
+
+\begin{assumption}[Place is read as observed]\label{as:placeobs}
+At the discrete level, the geometry state on arrival is set to the place read $r^{\geo}(z)$.
+\end{assumption}
+
+\section{Choice}\label{sec:choice}
+
+Let $Q$ be the current belief, $u$ an act, $Q_u=T(u)Q$ the predicted state and $Q_u(o)=AQ_u$ the predicted outcome. Let $\ln C(o)$ be a log preference over outcomes.
+
+\begin{definition}[Expected free energy]
+\[
+G(u)=-\underbrace{\E_{Q_u(o)}\KL\bigl[Q_u(s\mid o)\,\|\,Q_u(s)\bigr]}_{\text{salience}}-\underbrace{\E_{Q_u(o)}\ln C(o)}_{\text{preference}}-\underbrace{\E_{Q_u(o)}\KL\bigl[Q(a\mid o,u)\,\|\,Q(a)\bigr]}_{\text{novelty}} .
+\]
+\end{definition}
+
+Preferences are over outcomes and never over states. In the worked example the agent prefers to see food; there is no reward.
+
+\begin{proposition}[Salience in closed form]\label{prop:salience}\checked
+If $Q_u>0$ and $A>0$, then
+\[
+\E_{Q_u(o)}\KL\bigl[Q_u(s\mid o)\,\|\,Q_u(s)\bigr]=H\bigl[Q_u(o)\bigr]-\E_{Q_u(s)}H\bigl[A(\cdot\mid s)\bigr].
+\]
+\end{proposition}
+\begin{proof}
+$Q_u(o)Q_u(s\mid o)=Q_u(s)A(o\mid s)$ and $\ln Q_u(s\mid o)-\ln Q_u(s)=\ln A(o\mid s)-\ln Q_u(o)$. Summing $Q_u(s)A(o\mid s)\bigl(\ln A(o\mid s)-\ln Q_u(o)\bigr)$ over $s$ and $o$ gives $-\E_{Q_u(s)}H[A(\cdot\mid s)]+H[Q_u(o)]$.
+\end{proof}
+
+\begin{definition}[Novelty]
+For Dirichlet counts $a$ and the counts $a'=a+\Delta a$ that an outcome would add,
+\[
+\KL\bigl[\operatorname{Dir}(a')\,\|\,\operatorname{Dir}(a)\bigr]=\ln\Gamma(a'_0)-\sum_i\ln\Gamma(a'_i)-\ln\Gamma(a_0)+\sum_i\ln\Gamma(a_i)+\sum_i(a'_i-a_i)\bigl(\psi(a'_i)-\psi(a'_0)\bigr),
+\]
+with $a_0=\sum_ia_i$ and $\psi$ the digamma function.
+\end{definition}
+
+\begin{definition}[Look-ahead and choice rule]\label{def:soph}
+With $G_1$ the salience and preference terms for one step and precision $\gamma\ge0$,
+\begin{align*}
+P(u\mid Q)&=\frac{\exp(-\gamma G(u\mid Q))}{\sum_{u'}\exp(-\gamma G(u'\mid Q))},\\
+G_0(u\mid Q)&=G_1(u\mid Q),\qquad
+G_{n+1}(u\mid Q)=G_1(u\mid Q)+\E_{Q_u(o)}\sum_{u'}P_n(u'\mid Q_{u,o})\,G_n(u'\mid Q_{u,o}),
+\end{align*}
+where $Q_{u,o}$ is the belief after act $u$ and outcome $o$ and $P_n$ is the choice rule applied to $G_n$. Novelty enters once, at the end of each imagined trial, on the counts that trial would add.
+\end{definition}
+
+\begin{proposition}\label{prop:softmax}\checked
+$P(\cdot\mid Q)$ is a distribution, and if $\gamma\ge0$ and $G(u)\le G(v)$ then $P(u\mid Q)\ge P(v\mid Q)$. The recursion of Definition~\ref{def:soph} is well defined for every depth.
+\end{proposition}
+\begin{proof}
+The denominator is a positive finite sum and $\exp$ is increasing. The recursion is on the natural number $n$.
+\end{proof}
+
+\section{Learning}\label{sec:learning}
+
+\begin{definition}[Counts]
+A learned link $A$ is the column normalisation of positive counts $a$: $A(o\mid s)=a(o,s)/\sum_{o'}a(o',s)$. At the end of a trial, with end-of-trial beliefs $Q_T(o)$ and $Q_T(s)$,
+\[
+a(o,s)\leftarrow a(o,s)+Q_T(o)\,Q_T(s),\qquad d\leftarrow d+Q_T(\scn[\text{root}]).
+\]
+\end{definition}
+
+\begin{proposition}\label{prop:learn}\checked
+The normalisation of positive counts is a link, an update keeps the counts positive, and each update adds exactly one unit of count in total.
+\end{proposition}
+\begin{proof}
+$\sum_{o,s}Q_T(o)Q_T(s)=\bigl(\sum_oQ_T(o)\bigr)\bigl(\sum_sQ_T(s)\bigr)=1$.
+\end{proof}
+
+\section{Worked example: the cue and food game}\label{sec:example}
+
+The game of 14 December (white pyramid run) has one discrete root with $G=\{H,C,A,B\}$ (start, cue place, two arms) and $C=\{\text{food in }A,\ \text{food in }B\}$, above the latent node of Section~\ref{sec:latent} and the first-person image. A ball at $C$ means food in $A$; a pyramid means food in $B$. The part edges of the root link are $\geo\to\geo$ (the place read), $\geo\to\con$ and $\con\to\con$ (the cue is seen only at $C$, food only at an arm); there is no $\con\to\geo$ edge, so Proposition~\ref{prop:geoclosed} applies. Acts are geometry-only (``go to $u$''), so by Proposition~\ref{prop:geomove} the context cannot be changed, only found out. Geometry to geometry appears here in both roles of Remark~\ref{rem:geogeo}: as the move ``go to $u$'' on the root's places, and as the edge from the root's place to the latent geometry $\zg$, from which the place is read back on arrival. The outcome spaces are $o^{\mathrm{cue}}\in\{\text{none},1,2\}$ and $o^{\mathrm{food}}\in\{\text{none},\text{food},\text{no food}\}$, with $\ln C=(-3.05,-0.05,-6.05)$ over food outcomes, $\gamma=16$ and look-ahead depth $2$. The food link is set to $0.98$ at the arm the context names; the cue link is learned from counts starting at $1$.
+
+\begin{table}[h]
+\small
+\begin{tabular}{l rrrr @{\qquad} rrrr}
+\toprule
+& \multicolumn{4}{c}{Trial 1, at $C$} & \multicolumn{4}{c}{Trial 13, at $C$, cue group 1}\\
+Act & salience & novelty & preference & $G$ & salience & novelty & preference & $G$\\
+\midrule
+stay at $C$ & 0.00 & 0.18 & $-3.05$ & 2.87 & 0.14 & 0.08 & $-3.05$ & 2.84\\
+go to $A$ & 0.60 & 0.19 & $-3.05$ & \textbf{2.26} & 0.42 & 0.07 & $-1.34$ & \textbf{0.84}\\
+go to $B$ & 0.60 & 0.19 & $-3.05$ & \textbf{2.26} & 0.42 & 0.07 & $-4.76$ & 4.27\\
+\bottomrule
+\end{tabular}
+\caption{Expected free energy at the cue place with one move left, split as $G=-\text{salience}-\text{novelty}-\text{preference}$. In trial~1 the cue's meaning is unknown and the two arms tie; by trial~13 the learned cue link makes going to $A$ the clear choice. Values from replaying the agent with the run's seeds, which reproduces all 16 logged trials.}
+\end{table}
+
+After game~1 the cue counts at $C$ were $(7.94,\,1.03)$ for cue groups $(1,2)$ under food in $A$, and $(1.06,\,4.97)$ under food in $B$, so the learned link gives cue group~1 a chance of about $0.88$ under food in $A$ and cue group~2 about $0.82$ under food in $B$ (both bounds checked in Lean). The agent found food in 12 of 16 trials of game~1, and in all 9 trials from trial~8 on, each after reading the cue. Over 8 games the food rate rose from $0.61$ in the first half to $0.86$ in the second, the cue groups kept one object each, and the median place error read from $\zg$ was $0.064$\,m.
+
+\section{What is checked}\label{sec:status}
+
+The Lean~4 development (\lean{ContentGeometry/Basic.lean}, \lean{ContentGeometry/Choice.lean}, Lean 4.37.0-rc2 with Mathlib at commit \lean{611130ad06}) defines distributions, links, the graph and roles, split links, acts, free energy, salience, the choice rule, the look-ahead recursion and counts, and proves the statements marked \checked. It builds without errors, contains no \lean{sorry}, and every checked statement depends only on Lean's three standard axioms (\lean{propext}, \lean{Classical.choice}, \lean{Quot.sound}), as reported by \lean{\#print axioms}. The roles proposition uses only \lean{propext}. Mathlib was compiled from source for this check.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{l X l}
+\toprule
+Statement & Content & Status\\
+\midrule
+Prop.~\ref{prop:link} & joints, predictions and stacked links are distributions; stacking composes & Lean\\
+Prop.~\ref{prop:roles} & roles are per edge and well defined & Lean\\
+Prop.~\ref{prop:split} & a split link is a link & Lean\\
+Prop.~\ref{prop:geoclosed} & no content-to-geometry edge: geometry predicted alone & Lean\\
+Prop.~\ref{prop:gm} & the joint over a general graph is a distribution & paper; chains in Lean\\
+Prop.~\ref{prop:geomove} & geometry-only acts keep the content belief & Lean\\
+Prop.~\ref{prop:moveedge} & a move reaches the child through the geometry edge & Lean\\
+Prop.~\ref{prop:read} & a read inside the radius is right & paper\\
+Prop.~\ref{prop:noisylink} & reading errors give a nearby link & paper\\
+Prop.~\ref{prop:moveread} & moves do not change the content read & paper\\
+Prop.~\ref{prop:fe} & free energy bounds surprise & Lean\\
+Prop.~\ref{prop:salience} & two forms of salience agree & Lean\\
+Prop.~\ref{prop:softmax} & choice rule; recursion well defined & Lean\\
+Prop.~\ref{prop:learn} & learning by counts & Lean\\
+Section~\ref{sec:example} & learned cue link bounds & Lean\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+In Proposition~\ref{prop:geoclosed} the Lean statement expresses ``no content-to-geometry edge'' as: $A^{\geo}_c(\cdot\mid g,c)$ is the same for every parent content $c$. In Proposition~\ref{prop:softmax}, well-definedness of the recursion is checked in the sense that Lean accepts the definition by recursion on depth; nothing further is claimed about it. The positivity hypotheses in Propositions~\ref{prop:fe} and~\ref{prop:salience} are used in the Lean proofs; the statements extend to zero entries with the convention $0\ln0=0$, which is shown on paper only. The Dirichlet divergence used for novelty is stated, not checked.
+
+\end{document}
