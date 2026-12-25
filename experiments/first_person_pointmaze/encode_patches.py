@@ -1,4 +1,4 @@
-"""DINOv2 ViT-S/14 patch tokens as the lab's world model sees them (temporal-straightening), every 5th frame. 14 Dec 2026.
+"""DINOv2 ViT-S/14 patch tokens as the lab's world model sees them (temporal-straightening), every 5th frame.
 
 Lab input: pixels normalised with mean = std = 0.5, resized 224 -> 196, x_norm_patchtokens (14 x 14 x 384), no CLS.
 Our model step is 5 env steps, so frames t = 0, 5, 10, ... of each 400-step episode: 80 states per episode.

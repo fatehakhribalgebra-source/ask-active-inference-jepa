@@ -1,6 +1,6 @@
 """Exact discrete active inference over a small joint state space (numpy only).
 
-Shared by the two Friston games played by the ant (docs/design: "Ant T-maze games", 8 Dec 2026):
+Shared by the two Friston games played by the ant (docs/design: "Ant T-maze games"):
   game 1 = T-maze (cue -> arm), game 2 = three balls with a hidden rule (Friston et al. 2025, arXiv:2512.21129).
 
 Design choices (stated, so they can be checked against the papers):

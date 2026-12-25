@@ -1,4 +1,4 @@
-"""T-maze outcomes from a coloured screen instead of the game master (11 Dec).
+"""T-maze outcomes from a coloured screen instead of the game master.
 
 On arrival the world shows its answer on the screen: the agent's whole view becomes one colour (or, in flash mode, a
 short sequence of frames). System 2 does not get a symbol: it encodes what it sees with the frozen ant H-JEPA

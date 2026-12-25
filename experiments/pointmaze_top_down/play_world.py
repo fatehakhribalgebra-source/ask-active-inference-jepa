@@ -1,4 +1,4 @@
-"""Many real mazes at once, seen and steered by the many-maze JEPA (4 Dec 2026).
+"""Many real mazes at once, seen and steered by the many-maze JEPA.
 
   Body    one ball per maze in the real simulator: pictures, steps of 5 env steps, true positions (only for marking results)
   Jepa    pictures -> tokens, dreams, and MPC by gradient descent as the lab's GDPlanner (horizon 5, Adam, lr 0.1), but the picture is encoded once and not again in

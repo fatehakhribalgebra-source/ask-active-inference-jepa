@@ -1,4 +1,4 @@
-"""Place-Graph System 2 (v2), docs/design/math_approach.html section 14, first implementation (2 Dec 2026).
+"""Place-Graph System 2 (v2), docs/design/math_approach.html section 14, first implementation.
 
 Every change of the design is a switch, so the ablation ladder v1 -> +B -> +A -> +C -> +D -> +regions -> +F runs
 from one class (v1 itself is ask/system2/rgm_paper.py:PaperRGM, unchanged).
@@ -390,7 +390,7 @@ class PlaceGraph:
                 self.ne[self.cur, s] += 1                           # lived store
                 if self.target is not None and self.src == self.cur:
                     # one outcome per attempt, as designed: landing on the plan window is a success (the ball often
-                    # skips the next place within one model step), outside it a failure. Until 3 Dec anything but the
+                    # skips the next place within one model step), outside it a failure. At first anything but the
                     # exact target counted as a failure, and most were counted twice (1 success : 94 failures).
                     # With lookahead > 1 the outcome belongs to the route's next link (hop): cur -> target is often no link.
                     window = self.plan[self.ptr:self.ptr + 2 + self.lookahead] if self.plan is not None else [self.target]

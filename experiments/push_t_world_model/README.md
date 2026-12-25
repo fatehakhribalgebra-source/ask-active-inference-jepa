@@ -9,7 +9,7 @@ sizes need not match. One decoder-only transformer over up to 5 states (pre-norm
 norm), causal over time, trained by teacher forcing; the output at state t is the change to the next state's content
 and geometry. The 5-state context is the planner's horizon (`plan.py`).
 
-**Status.** Code complete and checked (`check_env.py`, `check_world_model.py`); training started on 16 Dec. Results will
+**Status.** Code complete and checked (`check_env.py`, `check_world_model.py`); training has started. Results will
 be added to `results/push_t_world_model/`.
 
 **Rerun** (needs a GPU and `requirements-train.txt`).

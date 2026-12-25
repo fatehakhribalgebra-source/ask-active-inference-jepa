@@ -239,7 +239,7 @@ class PaperRGM:
         self.stats = dict(inductions=0, kept=0, blocked=0, relaxed=0)
         self.blocked, self.last_target, self.stuck = set(), None, 0
 
-    # Options beyond the paper (defaults = the 20 Nov 2026 planner, 76.0 +- 4.2 on AntMaze):
+    # Options beyond the paper (defaults = the first planner, 76.0 +- 4.2 on AntMaze):
     #   stuck_k > 0 : a target not reached after stuck_k consecutive observations blocks the move (s_now -> target)
     #                 for the rest of the episode, and induction plans around it (reality refused that transition).
     #   relax       : when induction finds no path, retry with every counted edge and depth 32, then without the

@@ -8,7 +8,7 @@ Three checks, each must PASS:
   1. pytest (tests/)
   2. G5: the symbolic game (D) and the same game played through the MuJoCo ant T-maze (V) give bit-identical
      JSON for every game: fig4/reversal/random schedules (4 games each) and the R0 schedule (64 games).
-  3. R0 (agents alone, perfect walker): every per-game record matches results/friston_games/R0_agents_alone_2026-12-08 exactly
+  3. R0 (agents alone, perfect walker): every per-game record matches results/friston_games/R0_agents_alone exactly
      (wall-clock 'seconds' ignored), and so does every summary number.
 """
 from __future__ import annotations
@@ -30,7 +30,7 @@ sys.path.insert(0, str(ROOT))
 from experiments.friston_games import gate_g5_tmaze as G  # noqa: E402
 from experiments.friston_games.run_agents import run_game  # noqa: E402
 
-R0 = ROOT / "results" / "friston_games" / "R0_agents_alone_2026-12-08"
+R0 = ROOT / "results" / "friston_games" / "R0_agents_alone"
 TMAZE = ["known", "learn", "learn_soph", "noig", "noig_soph", "dlearn", "dlearn90"]
 THREEBALL = ["full", "no_models", "states_only", "none"]
 
@@ -59,7 +59,7 @@ def strip(rec: dict) -> dict:
 
 
 def check_r0(workers: int, tmp: str, threeball_games: int) -> bool:
-    print("== 3. R0 agents-alone table vs 8 Dec 2026", flush=True)
+    print("== 3. R0 agents-alone table vs the stored table", flush=True)
     ok = True
     plan = [("tmaze", c, 64) for c in TMAZE] + [("threeball", c, threeball_games) for c in THREEBALL]
     for game, cond, n in plan:

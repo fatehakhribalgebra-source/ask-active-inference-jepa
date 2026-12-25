@@ -10,10 +10,10 @@ papers, and does it play them the same way when every outcome is read from a cam
   among 81; the agent touches balls, sees white when right, and commits to a rule.
 
 **Results.**
-- Agents alone, 64 games each ([results/friston_games/R0_agents_alone_2026-12-08](../../results/friston_games/R0_agents_alone_2026-12-08)):
+- Agents alone, 64 games each ([results/friston_games/R0_agents_alone](../../results/friston_games/R0_agents_alone)):
   T-maze cue-first / food: known 0.94 / 0.95, learned 0.43 / 0.48, learned with sophisticated inference 0.57 / 0.77.
   Three-ball: rule found 64/64, mean 17.1 trials, median 15 (paper: 19.4).
-- Camera gate ([results/friston_games/G5_ant_camera_gate_2026-12-11](../../results/friston_games/G5_ant_camera_gate_2026-12-11)):
+- Camera gate ([results/friston_games/G5_ant_camera_gate](../../results/friston_games/G5_ant_camera_gate)):
   the T-maze agents with every outcome read by `ask/system2/perception.py` from the ant's camera give bit-identical
   results to the symbolic game, 192/192 games on the agents-alone schedule. With cue labels swapped it fails, as it
   should.

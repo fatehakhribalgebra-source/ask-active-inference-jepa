@@ -1,4 +1,4 @@
-"""Changed versions of PointMaze-medium for the generalisation tests (3 Dec 2026). Rows are x, columns are y.
+"""Changed versions of PointMaze-medium for the generalisation tests. Rows are x, columns are y.
 
 The world model and the maps have only ever seen 'original'. Same size, start-up camera and physics in all of them.
 Use: set_maze(name) BEFORE World() is created (one maze per process: one GL context).

@@ -1,4 +1,4 @@
-"""Replay of the 4-place PointMaze three-ball game in the 8 Dec deck layout (make_fast_replays.py):
+"""Replay of the 4-place PointMaze three-ball game in the earlier deck layout (make_fast_replays.py):
 what the model sees | top-down path with the 4 places | System 2's beliefs (ball colours, rules left, result).
 python -m experiments.three_ball_in_pointmaze.replay_dec8 RESULTS_DIR OUT.mp4 [--speed 4] [--title '...']
 (env: MUJOCO_GL=egl TS_MUJOCO3=1 HJEPA_REPO=repo)

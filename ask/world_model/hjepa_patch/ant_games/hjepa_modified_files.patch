@@ -71,7 +71,7 @@ index 5100deb..a593405 100644
              planning_horizon = horizon_schedules[level][call_idx]
  
 +            if level in getattr(self, 'skip_levels', ()):
-+                # Keeper takeover (System 2 place graph, 12 Dec): System 2 gives this level's job away. The next
++                # Keeper takeover (System 2 place graph): System 2 gives this level's job away. The next
 +                # place's real exemplar frame is the goal of the level below, measured in that level's own space.
 +                skipped_goal_level = None
 +                subgoal_latents = None

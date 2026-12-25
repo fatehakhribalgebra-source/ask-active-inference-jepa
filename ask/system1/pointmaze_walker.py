@@ -1,4 +1,4 @@
-"""Keeper on top-down PointMaze (12 Dec): the three-ball game played by the many-maze JEPA (checkpoints/ts_many/long_f05.pt,
+"""Keeper on top-down PointMaze: the three-ball game played by the many-maze JEPA (checkpoints/ts_many/long_f05.pt,
 DINOv2 ViT-S/14 frozen + our projector and predictor, trained on 2,000 mazes), with colour screens and the System 2
 place graph, the same game code as the ant (three_ball.py, keeper.py).
 
@@ -6,7 +6,7 @@ Maze: PointMaze-medium 'original' (in the many-maze training set). Places (cells
 C (6,3), A (1,1), B (1,6); H is 4-5 moves from each, the three balls are reached through H (checkpoints, as on the ant).
 System 1 (s1='l2l1', default): level 2 = the slow level slow_K4_w0.5 (gradient descent over 3 big steps towards the goal
 in its latent, every model step), level 1 = the many-maze JEPA steering by MPC-GD (horizon 5, 30 Adam steps, scored on
-all imagined steps) to level 2's subgoal. s1='l1': level 1 aims straight at the goal (the 4 Dec 94 % configuration).
+all imagined steps) to level 2's subgoal. s1='l1': level 1 aims straight at the goal (the 94 % configuration).
 A model step = 5 env steps; a leg ends when the ball is within `tol` (max norm) of the place's centre, or after `cap`
 model steps. Takeover (as keeper.py): level 2 is skipped and level 1 aims at the next place's real exemplar latent.
 Screens: the whole 224 x 224 view turns the ball's colour on arrival; green after a correct touch; System 2 reads them
@@ -27,7 +27,7 @@ PLACES = ('H', 'C', 'A', 'B')
 PLACE_CELL = {0: (3, 3), 1: (6, 3), 2: (1, 1), 3: (1, 6)}
 
 
-SCREEN_RGB = {**BALL_RGB, 'white': (255, 255, 255)}            # white = 'correct' feedback (user, 12 Dec 15:49)
+SCREEN_RGB = {**BALL_RGB, 'white': (255, 255, 255)}            # white = 'correct' feedback (user)
 
 
 class PMScreen:

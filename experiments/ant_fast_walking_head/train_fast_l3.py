@@ -1,9 +1,9 @@
-"""The PointMaze fast level (2 Dec, experiments/pointmaze_top_down/train_levels.py --level fast), on the TOP level only:
-a fast head on the frozen z3 of the released ant_hjepa_l3 (seed 42), the model the 8 Dec T-maze games walk with.
+"""The PointMaze fast level (experiments/pointmaze_top_down/train_levels.py --level fast), on the TOP level only:
+a fast head on the frozen z3 of the released ant_hjepa_l3 (seed 42), the model the T-maze games walk with.
 
   fast level on L3: head g_f (MLP z3 -> 2048 -> D) + gated-residual predictor over ONE level-3 step (20 env steps),
                     loss = pred + lam * SVReg                    (as the PointMaze fast level; no slowness)
-Same Level class, optimiser, window (8 steps), lam 30, D 384 as on 2 Dec. 10 % of episodes held out for the map checks
+Same Level class, optimiser, window (8 steps), lam 30, D 384 as in the PointMaze fast level. 10 % of episodes held out for the map checks
 (xy R2, rho, J, PR), reported next to the frozen z3 itself.
 
   python experiments/ant_fast_walking_head/train_fast_l3.py [--steps 6000]

@@ -1,4 +1,4 @@
-"""DINO-WM's Push-T data (pusht_noise), one frame every 5 env steps, held in RAM as lossless PNG (3 GB, not 70). 16 Dec 2026.
+"""DINO-WM's Push-T data (pusht_noise), one frame every 5 env steps, held in RAM as lossless PNG (3 GB, not 70).
 
 Source: gaoyuezhou/dino_wm on Hugging Face, byte-identical to the OSF release (sha256 442f5dee...). Nothing is added to it.
 One model step = 5 env steps (DINO-WM's frameskip), so frames 0, 5, 10, ... of each episode are kept (the paper's 470k frames)

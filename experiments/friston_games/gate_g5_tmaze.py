@@ -1,4 +1,4 @@
-"""Gate G5 for the T-maze agents (run sheet 11 Dec T5, protocol 5.4): D (8 Dec play_trial, symbols from the game
+"""Gate G5 for the T-maze agents (run sheet T5, protocol 5.4): D (the T-maze play_trial, symbols from the game
 master) vs V (the same play_trial, symbols from the perception module, the ant as the walker).
 
     python experiments/split_latent_hjepa/capped.py -- python experiments/friston_games/gate_g5_tmaze.py --walker perfect

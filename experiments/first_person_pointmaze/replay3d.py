@@ -1,4 +1,4 @@
-"""3D replay of game 1 with its latents: one self-contained HTML page. 15 Dec 2026.
+"""3D replay of game 1 with its latents: one self-contained HTML page.
 
 Reads <folder>/game1.mp4 and game1_latents.npz (food_game.py / food_game_plan.py) and writes <folder>/game1_replay.html:
 the agent's view, the maze, the geometry latent (3 main directions of the 4,000 reference views) and DINOv2's CLS token (3 main

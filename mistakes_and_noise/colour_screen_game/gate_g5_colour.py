@@ -1,4 +1,4 @@
-"""Gate G5 for the colour game (run sheet 11 Dec T5b): D (8 Dec three_ball.play_trial, symbols from the game
+"""Gate G5 for the colour game (run sheet T5b): D (three_ball.play_trial, symbols from the game
 master) vs V (the same play_trial; vis and feedback from the perception module; the ant looks and touches).
 
     python experiments/split_latent_hjepa/capped.py -- python mistakes_and_noise/colour_screen_game/gate_g5_colour.py --walker perfect --games 8

@@ -1,4 +1,4 @@
-"""Resource limits for every training / eval job on machine B (2 Dec 2026, after the freeze).
+"""Resource limits for every training / eval job on machine B (after the freeze).
 
 Use at the top of a script, before building models or loaders:
 
@@ -13,7 +13,7 @@ Use at the top of a script, before building models or loaders:
         ...; meter.step()
         ck.maybe_save(lambda: {"step": step, "model": m.state_dict(), "opt": opt.state_dict()})
 
-Limits (user rules, 2 Dec): DataLoader num_workers <= 2 and persistent_workers=False (on Windows each
+Limits (user rules): DataLoader num_workers <= 2 and persistent_workers=False (on Windows each
 worker is a full copy of the process); torch threads = cpu_count - 2 (capped by the CPU affinity the
 launcher sets); GPU memory fraction 0.85 (the same GPU drives the screen); data memory-mapped or streamed;
 a checkpoint at least every 15 minutes, written atomically, and every run resumes from it.
@@ -55,7 +55,7 @@ def apply_limits(gpu_fraction: float = GPU_FRACTION, verbose: bool = True) -> di
             pass  # only settable once, before any parallel work
         if torch.cuda.is_available():
             # Cap by what is actually free now (minus 1 GB headroom), not only 85 % of the card: on Windows an
-            # over-committed GPU spills into system RAM (WDDM), which nearly froze machine B on 2 Dec.
+            # over-committed GPU spills into system RAM (WDDM), which nearly froze machine B once.
             fracs = []
             for d in range(torch.cuda.device_count()):
                 free, total = torch.cuda.mem_get_info(d)

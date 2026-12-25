@@ -1,4 +1,4 @@
-"""DINOv2 for the food sense only (15 Dec 2026, CPU): same output as ask/world_model/dinov2_content.py, but only the frames that
+"""DINOv2 for the food sense only (CPU): same output as ask/world_model/dinov2_content.py, but only the frames that
 food_game.Eyes reads with --flag are encoded (eating with eat_phase >= 0.2, and every second walking frame); the other rows stay 0.
 The eating and walking banks are then the same as from a full encode.
 python experiments/first_person_pointmaze/cpu_run.py experiments/first_person_pointmaze/encode_food_banks.py data/first_person_pointmaze/<name>"""

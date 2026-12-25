@@ -1,5 +1,5 @@
 """Walks of the ant between the T-maze places with the level-3 planner scored in the fast SVReg head (--l3 fast) or in
-H-JEPA's own z3 (--l3 hjepa). Same walker, places, exemplars, seeds and routes (through H) as the 8 Dec games.
+H-JEPA's own z3 (--l3 hjepa). Same walker, places, exemplars, seeds and routes (through H) as the T-maze games.
 
   python experiments/ant_fast_walking_head/walk_fast.py --l3 fast --out results/ant_fast_walking_head/walks_fast
 -> walks.json (reached, steps, seconds per walk), walks.npz (frames + xy path), map.npz; same format as the games, so

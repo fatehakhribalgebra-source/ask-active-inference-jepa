@@ -1,4 +1,4 @@
-"""The content-geometry world model on Push-T: one transformer that predicts the next (content, geometry) step. 16 Dec 2026.
+"""The content-geometry world model on Push-T: one transformer that predicts the next (content, geometry) step.
 
 Per state (one frame every 5 env steps):
   content   frozen DINOv2 ViT-S/14 patch tokens as DINO-WM reads them (196 px -> 14 x 14 x 384); grid < 14 averages them

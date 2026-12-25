@@ -1,6 +1,6 @@
-"""AntMaze: all three levels trained jointly from scratch, end to end from pixels (9 Dec 2026).
+"""AntMaze: all three levels trained jointly from scratch, end to end from pixels.
 
-User decisions (9 Dec): level 1 = ResNet trained end to end (not frozen DINOv2); all levels trained together from the
+User decisions: level 1 = ResNet trained end to end (not frozen DINOv2); all levels trained together from the
 start, as H-JEPA does (paper App. C.1: "trains all levels jointly from scratch in one end-to-end run, with upper-level
 losses backpropagating through the encoders below"); two regularizer modes to compare:
   --mode slow_svreg   Slow SVReg at every level (content-geometry paper): SVReg floor + slowness on the last 1/8 +
@@ -12,7 +12,7 @@ Layout, as H-JEPA (config/train/base/ant.yaml, ant_hjepa_l3.yaml, models/jepa.py
            = the 5 x 8 = 40 env actions -> 10-d action embedding
   level 2  z2 = MLP(z1) on every 2nd level-1 state (stride 2, window 1); macro-action = small transformer over the
            2 level-1 ACTION EMBEDDINGS it spans -> 4 numbers + LayerNorm -> 10-d embedding. It never sees a latent,
-           so it cannot carry the next state (the 8 Dec leak came from feeding it latent chunks).
+           so it cannot carry the next state (the earlier leak came from feeding it latent chunks).
   level 3  the same on level 2.
   One clip = 13 level-1 states (61 env steps) -> 7 level-2 -> 4 level-3. Each level trains on a random 4-state crop of
   its own stream: 3 history states, 3 teacher-forced one-step targets. No stop-gradient anywhere.

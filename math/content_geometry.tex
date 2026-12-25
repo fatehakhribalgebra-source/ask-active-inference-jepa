@@ -34,12 +34,12 @@
 \newcommand{\checked}{\textup{\textsf{[Lean]}}\ }
 
 \title{Active inference over a content and geometry latent space}
-\date{16 December 2026}
+\date{}
 
 \begin{document}
 
 \begin{abstract}
-We give a precise formulation of an active inference agent whose states and outcomes are each split into a geometry part (where) and a content part (what). The model is a directed acyclic graph. A node is not a state or an outcome by kind: on every edge the parent plays the state and the child plays the outcome, so a node with both a parent and a child is an outcome on one edge and a state on the other. Each node carries a geometry part and a content part, and an edge between two nodes is made of up to four part-to-part edges: geometry to geometry, geometry to content, content to content and content to geometry. Acts are transitions of a node in time, from (content, geometry) to (content, geometry); going somewhere and opening a bottle are both acts. Below the discrete graph sits a latent space with a content part and a geometry part; we state the properties this space must have, not how it is built, and show what they give the discrete level. We state the assumptions, define inference, expected free energy and learning on this graph, and prove the basic properties. Statements marked \checked{} are machine-checked in Lean~4 with Mathlib; the rest are proved on paper. The cue and food game run on 14 December 2026 serves as a worked example.
+We give a precise formulation of an active inference agent whose states and outcomes are each split into a geometry part (where) and a content part (what). The model is a directed acyclic graph. A node is not a state or an outcome by kind: on every edge the parent plays the state and the child plays the outcome, so a node with both a parent and a child is an outcome on one edge and a state on the other. Each node carries a geometry part and a content part, and an edge between two nodes is made of up to four part-to-part edges: geometry to geometry, geometry to content, content to content and content to geometry. Acts are transitions of a node in time, from (content, geometry) to (content, geometry); going somewhere and opening a bottle are both acts. Below the discrete graph sits a latent space with a content part and a geometry part; we state the properties this space must have, not how it is built, and show what they give the discrete level. We state the assumptions, define inference, expected free energy and learning on this graph, and prove the basic properties. Statements marked \checked{} are machine-checked in Lean~4 with Mathlib; the rest are proved on paper. The first-person cue and food game serves as a worked example.
 \end{abstract}
 
 \maketitle
@@ -152,7 +152,7 @@ If $A^{\geo}$ and $A^{\con}$ are links from the parent space to $G_c$ and $C_c$,
 $\sum_{g',c'}A^{\geo}(g'\mid s)A^{\con}(c'\mid s)=\bigl(\sum_{g'}A^{\geo}(g'\mid s)\bigr)\bigl(\sum_{c'}A^{\con}(c'\mid s)\bigr)=1$.
 \end{proof}
 
-The kinds of edge present decide what can be predicted from what. The following is the case used in the experiments of 14 December, where there is no content-to-geometry edge.
+The kinds of edge present decide what can be predicted from what. The following is the case used in the first-person cue and food experiments, where there is no content-to-geometry edge.
 
 \begin{proposition}[Geometry closes on itself]\label{prop:geoclosed}\checked
 Let $c$ have a single parent $p$, and suppose $(\con,\geo)\notin E_{pc}$. Then for any belief $P$ over $s_p$, the geometry marginal of the predicted child is the geometry marginal of $P$ pushed through $A^{\geo}_c$:
@@ -399,7 +399,7 @@ $\sum_{o,s}Q_T(o)Q_T(s)=\bigl(\sum_oQ_T(o)\bigr)\bigl(\sum_sQ_T(s)\bigr)=1$.
 
 \section{Worked example: the cue and food game}\label{sec:example}
 
-The game of 14 December (white pyramid run) has one discrete root with $G=\{H,C,A,B\}$ (start, cue place, two arms) and $C=\{\text{food in }A,\ \text{food in }B\}$, above the latent node of Section~\ref{sec:latent} and the first-person image. A ball at $C$ means food in $A$; a pyramid means food in $B$. The part edges of the root link are $\geo\to\geo$ (the place read), $\geo\to\con$ and $\con\to\con$ (the cue is seen only at $C$, food only at an arm); there is no $\con\to\geo$ edge, so Proposition~\ref{prop:geoclosed} applies. Acts are geometry-only (``go to $u$''), so by Proposition~\ref{prop:geomove} the context cannot be changed, only found out. Geometry to geometry appears here in both roles of Remark~\ref{rem:geogeo}: as the move ``go to $u$'' on the root's places, and as the edge from the root's place to the latent geometry $\zg$, from which the place is read back on arrival. The outcome spaces are $o^{\mathrm{cue}}\in\{\text{none},1,2\}$ and $o^{\mathrm{food}}\in\{\text{none},\text{food},\text{no food}\}$, with $\ln C=(-3.05,-0.05,-6.05)$ over food outcomes, $\gamma=16$ and look-ahead depth $2$. The food link is set to $0.98$ at the arm the context names; the cue link is learned from counts starting at $1$.
+The white pyramid run of the cue and food game has one discrete root with $G=\{H,C,A,B\}$ (start, cue place, two arms) and $C=\{\text{food in }A,\ \text{food in }B\}$, above the latent node of Section~\ref{sec:latent} and the first-person image. A ball at $C$ means food in $A$; a pyramid means food in $B$. The part edges of the root link are $\geo\to\geo$ (the place read), $\geo\to\con$ and $\con\to\con$ (the cue is seen only at $C$, food only at an arm); there is no $\con\to\geo$ edge, so Proposition~\ref{prop:geoclosed} applies. Acts are geometry-only (``go to $u$''), so by Proposition~\ref{prop:geomove} the context cannot be changed, only found out. Geometry to geometry appears here in both roles of Remark~\ref{rem:geogeo}: as the move ``go to $u$'' on the root's places, and as the edge from the root's place to the latent geometry $\zg$, from which the place is read back on arrival. The outcome spaces are $o^{\mathrm{cue}}\in\{\text{none},1,2\}$ and $o^{\mathrm{food}}\in\{\text{none},\text{food},\text{no food}\}$, with $\ln C=(-3.05,-0.05,-6.05)$ over food outcomes, $\gamma=16$ and look-ahead depth $2$. The food link is set to $0.98$ at the arm the context names; the cue link is learned from counts starting at $1$.
 
 \begin{table}[h]
 \small

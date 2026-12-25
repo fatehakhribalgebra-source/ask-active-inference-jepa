@@ -1,5 +1,5 @@
 """Final checks (as eval_split.py) for the split models that read every 5th frame: the lab head (train_split_lab.py) and the
-paper's encoder from scratch (train_split_paper.py, --kind paper). 14 Dec 2026.
+paper's encoder from scratch (train_split_paper.py, --kind paper).
 
 Probes are fitted on 250 train episodes (20,000 states) and scored on all val states (8,000).
 python experiments/first_person_pointmaze/eval_split_lab.py --ckpt checkpoints/first_person_geometry_head/lab_sv10.pt [--kind lab|paper]

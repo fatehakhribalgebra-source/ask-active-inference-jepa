@@ -1,4 +1,4 @@
-"""Planning to goal images on Push-T: geometry only against geometry + content. 16 Dec 2026.
+"""Planning to goal images on Push-T: geometry only against geometry + content.
 
 Protocol of arXiv 2611.35007 (App. C.3, PushT) on DINO-WM's env and held-out episodes: the goal is the image 25 env steps after the
 start, reached by replaying the episode's own actions in the env. CEM (200 samples, 30 elites, 30 iterations), horizon 5 model

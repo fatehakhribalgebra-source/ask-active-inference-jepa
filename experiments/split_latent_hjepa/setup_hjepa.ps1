@@ -1,4 +1,4 @@
-# Set up H-JEPA for training on a fresh Windows machine without admin (11 Dec 2026).
+# Set up H-JEPA for training on a fresh Windows machine without admin.
 #   Python 3.11 (python.org installer, per user, into %USERPROFILE%\py311), upstream H-JEPA at BASE_COMMIT with our patch
 #   and new files, venv .venv-hjepa with torch cu128.   Run from the repo root:  pwsh tools\setup_hjepa.ps1
 $ErrorActionPreference = 'Stop'

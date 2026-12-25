@@ -1,4 +1,4 @@
-"""The content-geometry paper's first-person PointMaze (arXiv 2611.35007), one regulariser at a time: no split, no KL. 14 Dec 2026.
+"""The content-geometry paper's first-person PointMaze (arXiv 2611.35007), one regulariser at a time: no split, no KL.
 
   --method slow   Slow SVReg: pred + lam * SVReg_sliced(z) + (1/lam) * slowness(last 1/8 of z), gated residual predictor
                   (lam 10, encoder lr 1e-3: the paper's Medium column of Table 6)
@@ -36,7 +36,7 @@ D, SKIP, H, T = 128, lab.SKIP, lab.H, lab.T
 
 
 def set_dim(d):
-    """latent size of the models built after this call (128 = the paper's mazes; 15 Dec: 384 for the where head)."""
+    """latent size of the models built after this call (128 = the paper's mazes; 384 for the where head)."""
     global D
     D = lab.D = int(d)
 
@@ -173,7 +173,7 @@ class TokenTransformer(nn.Module):
 
 
 class DinoTransformer(DinoWhere):
-    """15 Dec: as DinoWhere, with a small transformer in place of the lab's convolutional projector."""
+    """As DinoWhere, with a small transformer in place of the lab's convolutional projector."""
 
     def __init__(self, method, c0=0.1):
         super().__init__(method, c0)

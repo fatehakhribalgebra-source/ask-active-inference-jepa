@@ -1,4 +1,4 @@
-"""The PointMaze "Rfast" reflex (eval_s2.level_objective, 3 Dec), on the TOP level only: H-JEPA's level-3 planner keeps
+"""The PointMaze "Rfast" reflex (eval_s2.level_objective), on the TOP level only: H-JEPA's level-3 planner keeps
 its own predictor and its own gradient descent, but scores a plan in the fast SVReg head's latent,
 |g(predicted z3) - g(goal z3)|^2, instead of |predicted z3 - goal z3|^2. Levels 2 and 1 are unchanged.
 

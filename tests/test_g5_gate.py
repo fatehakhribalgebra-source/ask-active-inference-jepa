@@ -1,4 +1,4 @@
-# Gate G5 (11 Dec): the T-maze agents give bit-identical trial records whether their outcomes come from the game
+# Gate G5: the T-maze agents give bit-identical trial records whether their outcomes come from the game
 # master (D) or from the perception module reading the MuJoCo ant T-maze (V), scripted perfect walker.
 # The full gate (48 runs + 192 R0 runs) is scripts/check_reproducible.py.
 import pytest

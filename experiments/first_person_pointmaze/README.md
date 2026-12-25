@@ -27,11 +27,11 @@ Food is read by comparing the view with remembered eating and walking views.
 
 | Run | Geometry head | Cue and layout | Games | Food, first half → second half | Walks reached | Place error (median) |
 |---|---|---|---|---|---|---|
-| 1, 14 Dec | DINOv2 + conv | white block | 8 | 0.61 → 0.86 | 99.1 % | 0.069 m |
-| 2, 14 Dec | DINOv2 + conv | white pyramid | 8 | 0.61 → 0.86 | 99.6 % | 0.064 m |
-| 3, 15 Dec | ResNet 128-d | white pyramid, cue low, cheese with a flag | 7 | 0.61 → 0.82 | 93 % | 0.14 m |
-| 4, 16 Dec | ResNet 128-d | white column, cue low, cheese with a flag | 1 | 0.50 → 0.88 | 98 % | 0.13 m |
-| 5, 16 Dec | ResNet 128-d | white pyramid, 14 Dec layout, cheese with a flag | 1 | 0.63 → 1.00 | 98 % | 0.074 m |
+| 1 | DINOv2 + conv | white block | 8 | 0.61 → 0.86 | 99.1 % | 0.069 m |
+| 2 | DINOv2 + conv | white pyramid | 8 | 0.61 → 0.86 | 99.6 % | 0.064 m |
+| 3 | ResNet 128-d | white pyramid, cue low, cheese with a flag | 7 | 0.61 → 0.82 | 93 % | 0.14 m |
+| 4 | ResNet 128-d | white column, cue low, cheese with a flag | 1 | 0.50 → 0.88 | 98 % | 0.13 m |
+| 5 | ResNet 128-d | white pyramid, layout of runs 1–2, cheese with a flag | 1 | 0.63 → 1.00 | 98 % | 0.074 m |
 
 In every run the cue groups kept one object each (purity 1.0), and in the second half the agent found the food every
 time it had read the cue first. Runs 1 and 2 share seeds, so System 2 made the same choices. In runs 3 and 4
@@ -55,5 +55,5 @@ python experiments/first_person_pointmaze/food_game_plan.py --games 8 --trials 1
     --head paper_resnet128_lam10_fp16 --food-data large_food_flag4 --out results/first_person_pointmaze/my_run
 python experiments/first_person_pointmaze/replay3d.py results/first_person_pointmaze/my_run 1
 ```
-`food_game.py` is the 14 Dec game (runs 1–2); `eval_split.py` and `check_coverage.py` give the map checks and the
+`food_game.py` is the first game (runs 1–2); `eval_split.py` and `check_coverage.py` give the map checks and the
 coverage of a drive; `game_split3d.py` draws both latents along a game.

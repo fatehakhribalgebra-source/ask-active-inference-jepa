@@ -1,6 +1,6 @@
 """The model walks the ant: level-1 H-JEPA model-predictive control toward an arm prototype (no expert).
 
-Goal (user, 11 Dec): the PROTOTYPE of an arm = mean level-1 z_sv of real validation frames at that arm (A or B, fixed
+Goal (user): the PROTOTYPE of an arm = mean level-1 z_sv of real validation frames at that arm (A or B, fixed
 T-maze layout). Every level-1 step (5 env steps): CEM over action chunks for H steps ahead; each candidate is rolled
 out with the model's own predictor from the last 3 encoded frames; cost = sum over the horizon of ||z_sv_pred - g||^2
 (z_sig ignored: cost weights a = 1, b = 0). The first chunk of the best plan is applied to the real env (raw joint

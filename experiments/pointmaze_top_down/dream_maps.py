@@ -1,4 +1,4 @@
-"""Step 1 of the play design (4 Dec 2026): are the many-maze JEPA's dreams of an UNSEEN maze good enough to be hypotheses?
+"""Step 1 of the play design: are the many-maze JEPA's dreams of an UNSEEN maze good enough to be hypotheses?
 
 No robot moves and no head h: the many-maze world model (checkpoints/ts_many/long_f05.pt) only imagines.
 One question per try: "from cell i, push towards cell j: do I get there?"  push = 0.35 for 10 env steps (2 model steps); in the simulator
@@ -42,7 +42,7 @@ rng = np.random.default_rng(0)
 
 def render(walls, bgs, mid=0.0):
     """ball patches for M starts in every free cell of every maze (before World(): one GL context at a time). mid: where the starts are centred; the true
-    middle of a corridor is -0.2 (walls sit 0.2 lower than the cell numbers). dream_maps.json of 4 Dec used 0."""
+    middle of a corridor is -0.2 (walls sit 0.2 lower than the cell numbers). The first dream_maps.json used 0."""
     sim, out = Sim(), []
     for w, bg in zip(walls, bgs):
         sim.set_maze(w); cells = np.argwhere(~w); P = {}

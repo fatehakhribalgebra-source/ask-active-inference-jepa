@@ -1,6 +1,6 @@
 """Three-arm ("psi") maze for the OGBench ant: the T-maze game and the colour game in one env.
 
-Protocol: docs/protocol/PROTOCOL_FINAL_cue_food_tmaze.md (11 Dec), section 2. Run sheet 11 Dec, T1.
+Protocol: docs/protocol/PROTOCOL_FINAL_cue_food_tmaze.md, section 2. Run sheet, T1.
 
     env = make_tmaze_env(size=64)                       # 64 for H-JEPA, 224 for DINO (later)
     ob, info = env.reset(seed=3, options=dict(game='tmaze', cue='red', context='A'))
@@ -162,7 +162,7 @@ class _TMazeMixin:
             return ET.SubElement(parent, "geom", contype="0", conaffinity="0", **kw)
 
         # The cue lies at C (end of the centre arm), CUE_BEYOND m past the cell centre like the centre ball: at the
-        # cell centre its far edge showed at the top of the view from H (T1 view sheet, 11 Dec).
+        # cell centre its far edge showed at the top of the view from H (T1 view sheet).
         cx, cy = ij_to_xy(PLACE_IJ["C"]) + CUE_BEYOND * np.array(ARM_DIR["centre"])
         vis(wb, name="cue_red", type="cylinder", size="1.0 .02", pos=f"{cx} {cy} .02", rgba=".9 .1 .1 0")
         vis(wb, name="cue_amber", type="box", size=".7 .7 .02", pos=f"{cx} {cy} .02", rgba="1 .65 0 0")
@@ -221,7 +221,7 @@ class _TMazeMixin:
 
     # ------------------------------------------------------------------------------------------------ object layout
     def _fixed_objects(self):
-        """The T-maze's fixed layout (protocol 11 Dec): cue at C, food at the arm ends A/B, balls past the arm ends."""
+        """The T-maze's fixed layout (protocol): cue at C, food at the arm ends A/B, balls past the arm ends."""
         self.model.geom_pos[:] = self._base_geom_pos
         self.random_objects = False
         self.cue_xy = ij_to_xy(PLACE_IJ["C"]) + CUE_BEYOND * np.array(ARM_DIR["centre"])
@@ -433,7 +433,7 @@ class _TMazeMixin:
         (unless absorb_terminate is False: then the ant stays in the arm and the outcome can show again, see
         repeat_outcome()).
 
-        If `self.food_draw` is set (a callable arm -> bool, e.g. the 8 Dec game's world draw with its own rng), it
+        If `self.food_draw` is set (a callable arm -> bool, e.g. the T-maze game's world draw with its own rng), it
         decides at this moment whether food shows in the entered arm, instead of the draw made at reset."""
         self.chosen_ball = arm                       # the arm entered (T-maze) or the ball touched (colour game)
         self.entered_arm = arm
@@ -454,7 +454,7 @@ class _TMazeMixin:
     def _outcome_over(self):
         if not self.absorb_terminate:
             # the episode goes on: T-maze, the ant stays in the arm and repeat_outcome() shows the outcome again;
-            # colour game, the ant can look and touch again (the 8 Dec agent can choose at several time points)
+            # colour game, the ant can look and touch again (the T-maze agent can choose at several time points)
             self.eating, self.wrong = False, False
             if self.game == "colour":
                 self.outcome = None

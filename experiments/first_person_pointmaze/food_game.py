@@ -1,4 +1,4 @@
-"""The cue and food game (Friston's T-maze) in first-person PointMaze Medium, seen through frozen DINOv2. 14 Dec 2026.
+"""The cue and food game (Friston's T-maze) in first-person PointMaze Medium, seen through frozen DINOv2.
 
 Places: H (start, middle corridor), C (cue, top-left room), A and B (arms, right side). Each trial the food is in A or B.
 At C stands a ball if it is in A, a block if it is in B. The agent has two moves per trial: look at the cue, then an arm.
@@ -44,13 +44,13 @@ SIDES = {2: np.array([0.0, 1.0]), 3: np.array([0.0, 1.0])}       # the feeding s
 
 
 def hide_food():
-    """15 Dec: arms in two cells that cannot be seen from anywhere in H (check_hidden_food.py), both 6 cells from H; the cheese
+    """Arms in two cells that cannot be seen from anywhere in H (check_hidden_food.py), both 6 cells from H; the cheese
     stands against the wall below, turned so that the agent meets the same side of it as before."""
     CELLS[2:], SIDES[2], SIDES[3] = [(6, 2), (6, 6)], np.array([1.0, 0.0]), np.array([1.0, 0.0])
 
 
 def cue_low():
-    """15 Dec, Fateh: cue in the lower left corner; arm A = the top left room (the old cue place), cheese against its left wall, which
+    """Fateh: cue in the lower left corner; arm A = the top left room (the old cue place), cheese against its left wall, which
     the agent faces when it comes in; arm B as before. (Walks to the old arm A failed with the 128-d and the 384-d head.)"""
     CELLS[1], CELLS[2], SIDES[2] = (6, 1), (1, 1), np.array([0.0, -1.0])
 
@@ -66,12 +66,12 @@ class Eyes:
         self.dino = load_dino("cuda")
         st = torch.load(ROOT / f"checkpoints/first_person_geometry_head/{head}.pt", map_location="cuda", weights_only=False)
         A.set_dim(st["args"].get("dim", 128))
-        self.pixels = not st["args"].get("impl", "ours").startswith("dino")     # 15 Dec: a ResNet head reads the picture itself, not DINOv2 patches
+        self.pixels = not st["args"].get("impl", "ours").startswith("dino")     # a ResNet head reads the picture itself, not DINOv2 patches
         self.head = A.KINDS[st["args"].get("impl", "ours")](st["args"]["method"]).cuda()
         self.head.load_state_dict({k: v.float() if v.is_floating_point() else v for k, v in st["model"].items()})
         self.head.eval()
         bank_f = ROOT / f"checkpoints/first_person_geometry_head/{head}_bank.npz"
-        if bank_f.exists():                                      # 16 Dec: reference views saved with the head, so its train set isn't needed here
+        if bank_f.exists():                                      # reference views saved with the head, so its train set isn't needed here
             b = np.load(bank_f)
             self.bank, self.bxy, self.byaw = torch.from_numpy(b["bank"]).float().cuda(), b["xy"], b["yaw"]
         else:
@@ -85,7 +85,7 @@ class Eyes:
         ph, ea, fd, vis = (np.concatenate([h5py.File(d / s, "r")[k][:n] for s, n in zip(meta["shards"], meta["sizes"])])
                            for k in ("eat_phase", "eating", "food_dist", "visible"))
         F = np.load(d / "dino_s14_g2.npy", mmap_mode="r")[:, :384].astype(np.float32)
-        if celebrate:                                            # 14 Dec: food = the celebration scene
+        if celebrate:                                            # food = the celebration scene
             eat, walk = (ea > 0) & (ph > 0.15), ea == 0
         elif flag:                                               # food = the flag is up over the cheese
             eat, walk = (ea > 0) & (ph >= 0.2), ea == 0
@@ -399,7 +399,7 @@ def main():
     for g in range(a.first_game, a.first_game + a.games):
         wr = np.random.default_rng(1000 + g)
         agent = tmaze.build(rng=np.random.default_rng(5000 + g), **TMAZE[a.cond])
-        w.record, w.film, w.rec, trials = True, [], [], []       # 15 Dec: every game is filmed, not only the first
+        w.record, w.film, w.rec, trials = True, [], [], []       # every game is filmed, not only the first
         for t in range(a.trials):
             ctx = int(wr.integers(2))
             w.trial = t + 1

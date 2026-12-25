@@ -1,1314 +1,1314 @@
 # Where every file comes from
 
-Everything here was copied from the working repo `fatehakhribalgebra-source/ask-system2-hjepa` (kept unchanged). Code was moved to new folders and its imports renamed to match; nothing else in it was changed except comments that named side experiments which are not part of this repo, and path strings that pointed at folders which were renamed. Result files are byte-for-byte copies.
+Everything here was copied from the working repo `fatehakhribalgebra-source/ask-system2-hjepa` (kept unchanged); the commit column gives the working repo commit each file was copied from. Code was moved to new folders and its imports renamed to match; nothing else in it was changed except comments that named side experiments which are not part of this repo or gave dates, and path strings that pointed at folders which were renamed. Result files are byte-for-byte copies.
 
-| new path | old path | old branch | commit |
-|---|---|---|---|
-| `ask/environments/__init__.py` | `envs/__init__.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/environments/ant_tmaze/__init__.py` | `envs/tmaze/__init__.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/environments/ant_tmaze/check_cue_visibility.py` | `envs/tmaze/check_cue_visibility.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/environments/ant_tmaze/collect.py` | `envs/tmaze/collect.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/environments/ant_tmaze/expert.py` | `envs/tmaze/expert.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/environments/ant_tmaze/gate_g1.py` | `envs/tmaze/gate_g1.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/environments/ant_tmaze/merge.py` | `envs/tmaze/merge.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/environments/ant_tmaze/sac_expert.py` | `envs/tmaze/sac_expert.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/environments/ant_tmaze/tmaze_env.py` | `envs/tmaze/tmaze_env.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/environments/colour_screen.py` | `system2/friston_games/colour_screen.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/environments/first_person_pointmaze/__init__.py` | `envs/pointmaze_ego/__init__.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `ask/environments/first_person_pointmaze/world.py` | `envs/pointmaze_ego/world.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `ask/environments/pointmaze_top_down/__init__.py` | `system2/ts_compat/__init__.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/environments/pointmaze_top_down/maze_model_mj3.py` | `system2/ts_compat/maze_model_mj3.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/environments/pointmaze_top_down/temporal-straightening_2c3c766.patch` | `scripts/runs_2026-12-02/patches/temporal-straightening_2c3c766.patch` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/environments/scene_objects.py` | `system2/friston_games/scene_objects.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/metrics/map3d.py` | `tools/map3d.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/metrics/map_checks_tmaze.py` | `tools/map_checks_tmaze.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/metrics/pred_split_tmaze.py` | `tools/pred_split_tmaze.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/system1/ant_walker.py` | `system2/friston_games/ant_walker.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system1/fast_l3_cost.py` | `system2/friston_games/fast_l3_cost.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system1/keeper_walker.py` | `system2/friston_games/keeper.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system1/model_walk.py` | `tools/model_walk.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/system1/pointmaze_walker.py` | `system2/friston_games/pointmaze_walker.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system1/reflex_ttt.py` | `system2/reflex_ttt.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system1/route_walker.py` | `system2/friston_games/route_walker.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system2/event_memory.py` | `system2/event_memory.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/system2/games/__init__.py` | `system2/friston_games/__init__.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system2/games/engine.py` | `system2/friston_games/engine.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system2/games/three_ball.py` | `system2/friston_games/three_ball.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system2/games/tmaze.py` | `system2/friston_games/tmaze.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system2/games/tmaze2016.py` | `system2/friston_games/tmaze2016.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system2/games/walker.py` | `system2/friston_games/walker.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system2/hjepa_bridge.py` | `system2/hjepa_bridge.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system2/patterns.py` | `system2/patterns.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system2/perception.py` | `system2/perception.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/system2/place_graph.py` | `system2/place_graph.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system2/play_vision.py` | `system2/play_vision.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/system2/rgm_paper.py` | `system2/rgm_paper.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/system2/rule_memory.py` | `system2/rule_memory.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/system2/safe_runtime.py` | `system2/safe_runtime.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/world_model/dinov2_content.py` | `encode_dino.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `ask/world_model/hjepa_patch/ant_games/BASE_COMMIT.txt` | `hjepa_changes/BASE_COMMIT.txt` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/world_model/hjepa_patch/ant_games/hjepa_modified_files.patch` | `hjepa_changes/hjepa_modified_files.patch` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/world_model/hjepa_patch/ant_games/new_files/h_jepa/config/eval/crafter_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/eval/crafter_l3.yaml` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/world_model/hjepa_patch/ant_games/new_files/h_jepa/config/train/ant_hjepa_l3_l3svreg.yaml` | `hjepa_changes/new_files/h_jepa/config/train/ant_hjepa_l3_l3svreg.yaml` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/world_model/hjepa_patch/ant_games/new_files/h_jepa/config/train/ant_hjepa_l3_v2.yaml` | `hjepa_changes/new_files/h_jepa/config/train/ant_hjepa_l3_v2.yaml` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/world_model/hjepa_patch/ant_games/new_files/h_jepa/config/train/base/crafter.yaml` | `hjepa_changes/new_files/h_jepa/config/train/base/crafter.yaml` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/world_model/hjepa_patch/ant_games/new_files/h_jepa/config/train/crafter_ft_hjepa_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/train/crafter_ft_hjepa_l3.yaml` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/world_model/hjepa_patch/ant_games/new_files/h_jepa/config/train/crafter_hjepa_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/train/crafter_hjepa_l3.yaml` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/world_model/hjepa_patch/ant_games/new_files/h_jepa/transfer_init.py` | `hjepa_changes/new_files/h_jepa/transfer_init.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `ask/world_model/hjepa_patch/split_latent/BASE_COMMIT.txt` | `hjepa_changes/BASE_COMMIT.txt` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/hjepa_patch/split_latent/hjepa_modified_files.patch` | `hjepa_changes/hjepa_modified_files.patch` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/eval/crafter_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/eval/crafter_l3.yaml` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/ant_hjepa_l3_svreg.yaml` | `hjepa_changes/new_files/h_jepa/config/train/ant_hjepa_l3_svreg.yaml` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/ant_hjepa_l3_v2.yaml` | `hjepa_changes/new_files/h_jepa/config/train/ant_hjepa_l3_v2.yaml` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/base/crafter.yaml` | `hjepa_changes/new_files/h_jepa/config/train/base/crafter.yaml` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/base/tmaze.yaml` | `hjepa_changes/new_files/h_jepa/config/train/base/tmaze.yaml` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/crafter_ft_hjepa_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/train/crafter_ft_hjepa_l3.yaml` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/crafter_hjepa_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/train/crafter_hjepa_l3.yaml` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/tmaze_split_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/train/tmaze_split_l3.yaml` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/tmaze_split_l3_cont.yaml` | `hjepa_changes/new_files/h_jepa/config/train/tmaze_split_l3_cont.yaml` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/tmaze_split_l3_nogamma.yaml` | `hjepa_changes/new_files/h_jepa/config/train/tmaze_split_l3_nogamma.yaml` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/tmaze_split_l3_seed1.yaml` | `hjepa_changes/new_files/h_jepa/config/train/tmaze_split_l3_seed1.yaml` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/tmaze_svreg_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/train/tmaze_svreg_l3.yaml` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/transfer_init.py` | `hjepa_changes/new_files/h_jepa/transfer_init.py` | `work-2026-12-11` | `fefd1ee` |
-| `ask/world_model/slow_svreg.py` | `system2/slow_svreg.py` | `pusht-content-geometry-2026-12-16` | `5b9e984` |
-| `checkpoints/ant_fast_walking_head/fast_l3_D384_lam30.pt` | `checkpoints/tmaze_colour/fast_l3_D384_lam30.pt` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `checkpoints/first_person_geometry_head/paper_resnet128_lam10_fp16.pt` | `checkpoints/pointmaze_split/paper_resnet128_lam10_fp16.pt` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `checkpoints/pointmaze_top_down_levels/fast_K1_D384_lam30.pt` | `checkpoints/ts_levels/fast_K1_D384_lam30.pt` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `checkpoints/pointmaze_top_down_levels/slow_K4_D384_lam30.pt` | `checkpoints/ts_levels/slow_K4_D384_lam30.pt` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/ant_fast_walking_head/build_z3_seqs.py` | `experiments/tmaze_colour/build_z3_seqs.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/ant_fast_walking_head/play_colour.py` | `experiments/tmaze_colour/play_colour.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/ant_fast_walking_head/train_fast_l3.py` | `experiments/tmaze_colour/train_fast_l3.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/ant_fast_walking_head/walk_fast.py` | `experiments/tmaze_colour/walk_fast.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/first_person_pointmaze/check_coverage.py` | `experiments/pointmaze_ego/check_coverage.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/check_hidden_food.py` | `experiments/pointmaze_ego/check_hidden_food.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/collect.py` | `experiments/pointmaze_ego/collect.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/cpu_run.py` | `scripts/runs_2026-12-15/cpu_run.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/diagnose_split.py` | `experiments/pointmaze_ego/diagnose_split.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/dino_what.py` | `experiments/pointmaze_ego/dino_what.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/dino_what_matched.py` | `experiments/pointmaze_ego/dino_what_matched.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/encode_food_banks.py` | `scripts/runs_2026-12-15/encode_food_banks.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/encode_patches.py` | `experiments/pointmaze_ego/encode_patches.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/eval_split.py` | `experiments/pointmaze_ego/eval_split.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/eval_split_lab.py` | `experiments/pointmaze_ego/eval_split_lab.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/fingerprint_data.py` | `scripts/runs_2026-12-15/fingerprint_data.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/food_game.py` | `experiments/pointmaze_ego/food_game.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/food_game_plan.py` | `experiments/pointmaze_ego/food_game_plan.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/game_split3d.py` | `scripts/runs_2026-12-15/game_split3d.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/game_split3d_template.html` | `scripts/runs_2026-12-15/game_split3d_template.html` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/pca3.py` | `experiments/pointmaze_ego/pca3.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/replay3d.py` | `scripts/runs_2026-12-15/replay3d.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/train_paper_alone.py` | `experiments/pointmaze_ego/train_paper_alone.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/train_split.py` | `experiments/pointmaze_ego/train_split.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/train_split_lab.py` | `experiments/pointmaze_ego/train_split_lab.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/train_split_paper.py` | `experiments/pointmaze_ego/train_split_paper.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/first_person_pointmaze/write_split_report.py` | `experiments/pointmaze_ego/write_split_report.py` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `experiments/friston_games/build_replay_page.py` | `experiments/friston_games/build_replay_page.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/friston_games/gate_g5_tmaze.py` | `system2/gate_g5_tmaze.py` | `work-2026-12-11` | `fefd1ee` |
-| `experiments/friston_games/play_game.py` | `experiments/friston_games/play_on_ant.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/friston_games/replay_template.html` | `experiments/friston_games/replay_template.html` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/friston_games/run_agents.py` | `experiments/friston_games/run_agents.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/friston_games/walk_test.py` | `experiments/friston_games/walk_test.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/pointmaze_top_down/dream_maps.py` | `experiments/pointmaze_ts/dream_maps.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/pointmaze_top_down/encode_split.py` | `experiments/pointmaze_ts/encode_split.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/pointmaze_top_down/eval_s2.py` | `experiments/pointmaze_ts/eval_s2.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/pointmaze_top_down/many_mazes.py` | `experiments/pointmaze_ts/many_mazes.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/pointmaze_top_down/mazes.py` | `experiments/pointmaze_ts/mazes.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/pointmaze_top_down/play_world.py` | `experiments/pointmaze_ts/play_world.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/pointmaze_top_down/summarize_s2.py` | `experiments/pointmaze_ts/summarize_s2.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/pointmaze_top_down/train_levels.py` | `experiments/pointmaze_ts/train_levels.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/pointmaze_top_down/ts_world.py` | `experiments/pointmaze_ts/ts_world.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/push_t_world_model/check_env.py` | `experiments/pusht/check_env.py` | `pusht-content-geometry-2026-12-16` | `5b9e984` |
-| `experiments/push_t_world_model/check_world_model.py` | `experiments/pusht/check_world_model.py` | `pusht-content-geometry-2026-12-16` | `5b9e984` |
-| `experiments/push_t_world_model/data.py` | `experiments/pusht/data.py` | `pusht-content-geometry-2026-12-16` | `5b9e984` |
-| `experiments/push_t_world_model/plan.py` | `experiments/pusht/plan.py` | `pusht-content-geometry-2026-12-16` | `5b9e984` |
-| `experiments/push_t_world_model/train_geometry.py` | `experiments/pusht/train_geometry.py` | `pusht-content-geometry-2026-12-16` | `5b9e984` |
-| `experiments/push_t_world_model/world_model.py` | `experiments/pusht/world_model.py` | `pusht-content-geometry-2026-12-16` | `5b9e984` |
-| `experiments/split_latent_hjepa/capped.py` | `tools/capped.py` | `work-2026-12-11` | `fefd1ee` |
-| `experiments/split_latent_hjepa/ram_guard.py` | `tools/ram_guard.py` | `work-2026-12-11` | `fefd1ee` |
-| `experiments/split_latent_hjepa/setup_hjepa.ps1` | `tools/setup_hjepa.ps1` | `work-2026-12-11` | `fefd1ee` |
-| `experiments/split_latent_hjepa/train_tmaze.ps1` | `tools/train_tmaze.ps1` | `work-2026-12-11` | `fefd1ee` |
-| `experiments/three_ball_in_pointmaze/check_dino_read.py` | `experiments/keeper_cloud/check_dino_read.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/check_scene_read.py` | `experiments/keeper_cloud/scene_read_test.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/encode_screens.py` | `experiments/keeper_cloud/encode_screens.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/game3d_template.html` | `experiments/keeper_cloud/game3d_template.html` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/game_scene_3d.py` | `experiments/keeper_cloud/game_scene_3d.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/latent_3d.py` | `experiments/keeper_cloud/latent_3d.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/latent_3d_play.py` | `experiments/keeper_cloud/latent_3d_play.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/latent_graph_viz.py` | `experiments/keeper_cloud/latent_graph_viz.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/latent_map_cols.py` | `experiments/keeper_cloud/latent_map_cols.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/objects3d_template.html` | `experiments/keeper_cloud/objects3d_template.html` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/place_split.py` | `experiments/keeper_cloud/place_split.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/place_split_3d.py` | `experiments/keeper_cloud/place_split_3d.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/place_split_objects.py` | `experiments/keeper_cloud/place_split_objects.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/place_split_objects_3d.py` | `experiments/keeper_cloud/place_split_objects_3d.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/replay_pm.py` | `experiments/keeper_cloud/replay_pm.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/replay_pm4.py` | `experiments/keeper_cloud/replay_pm4.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/run_game.sh` | `experiments/keeper_cloud/run_pm4.sh` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `experiments/three_ball_in_pointmaze/split3d_template.html` | `experiments/keeper_cloud/split3d_template.html` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/antmaze_joint_resnet/plan_ant_joint.py` | `experiments/antmaze/joint/plan_ant_joint.py` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `mistakes_and_noise/antmaze_joint_resnet/results/j_smoke.json` | `results/antmaze/joint/j_smoke.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `mistakes_and_noise/antmaze_joint_resnet/results/j_svreg_s0.json` | `results/antmaze/joint/j_svreg_s0.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_flat_s42/chunks/tasks_000-010.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_flat_s42/chunks/tasks_000-010.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_flat_s42/planning_compute.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_flat_s42/planning_compute.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_000-010.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_000-010.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_010-020.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_010-020.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_020-030.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_020-030.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_030-040.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_030-040.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_040-050.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_040-050.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s42/planning_compute.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s42/planning_compute.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s900/chunks/tasks_000-002.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s900/chunks/tasks_000-002.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s900/planning_compute.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s900/planning_compute.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `mistakes_and_noise/antmaze_joint_resnet/train_ant_joint.py` | `experiments/antmaze/joint/train_ant_joint.py` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `mistakes_and_noise/colour_screen_game/gate_g5_colour.py` | `system2/gate_g5_colour.py` | `work-2026-12-11` | `fefd1ee` |
-| `mistakes_and_noise/colour_screen_game/make_walk_replay.py` | `experiments/tmaze_colour/make_walk_replay.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/check/screen_check.json` | `results/tmaze_colour/check/screen_check.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/check_flash/screen_check.json` | `results/tmaze_colour/check_flash/screen_check.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/known/screen_check.json` | `results/tmaze_colour/known/screen_check.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/known/trials.json` | `results/tmaze_colour/known/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/known/walks.json` | `results/tmaze_colour/known/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/known_crashed_t5/screen_check.json` | `results/tmaze_colour/known_crashed_t5/screen_check.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/known_crashed_t5/trials.json` | `results/tmaze_colour/known_crashed_t5/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/known_crashed_t5/walks.json` | `results/tmaze_colour/known_crashed_t5/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/known_svreg/screen_check.json` | `results/tmaze_colour/known_svreg/screen_check.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/known_svreg/trials.json` | `results/tmaze_colour/known_svreg/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/known_svreg/walks.json` | `results/tmaze_colour/known_svreg/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/learn_soph_fast6k/screen_check.json` | `results/tmaze_colour/learn_soph_fast6k/screen_check.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/learn_soph_fast6k/trials.json` | `results/tmaze_colour/learn_soph_fast6k/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/learn_soph_fast6k/walks.json` | `results/tmaze_colour/learn_soph_fast6k/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/learn_soph_hjepa_cells/screen_check.json` | `results/tmaze_colour/learn_soph_hjepa_cells/screen_check.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/learn_soph_hjepa_cells/trials.json` | `results/tmaze_colour/learn_soph_hjepa_cells/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/learn_soph_hjepa_cells/walks.json` | `results/tmaze_colour/learn_soph_hjepa_cells/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/learn_soph_hjepa_stuck/screen_check.json` | `results/tmaze_colour/learn_soph_hjepa_stuck/screen_check.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/learn_soph_hjepa_stuck/trials.json` | `results/tmaze_colour/learn_soph_hjepa_stuck/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/learn_soph_hjepa_stuck/walks.json` | `results/tmaze_colour/learn_soph_hjepa_stuck/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/learn_soph_svreg_stopped_t2/screen_check.json` | `results/tmaze_colour/learn_soph_svreg_stopped_t2/screen_check.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/learn_soph_svreg_stopped_t2/trials.json` | `results/tmaze_colour/learn_soph_svreg_stopped_t2/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/colour_screen_game/runs/learn_soph_svreg_stopped_t2/walks.json` | `results/tmaze_colour/learn_soph_svreg_stopped_t2/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/first_food_game_violet_block/game1.mp4` | `results/pointmaze_ego/food_game/game1.mp4` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `mistakes_and_noise/first_food_game_violet_block/results.json` | `results/pointmaze_ego/food_game/results.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `mistakes_and_noise/food_game_resnet128_stopped_after_5_games/results.json` | `results/pointmaze_ego/food_game_resnet128/results.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `mistakes_and_noise/three_ball_64_places/pm_threeball_dev/edge_difference_test.json` | `results/keeper/pm_threeball_dev/edge_difference_test.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_64_places/pm_threeball_dev/g1_screens.json` | `results/keeper/pm_threeball_dev/g1_screens.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_64_places/pm_threeball_dev/legs.json` | `results/keeper/pm_threeball_dev/legs.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_64_places/pm_threeball_dev/screens.json` | `results/keeper/pm_threeball_dev/screens.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_64_places/pm_threeball_dev/trials.json` | `results/keeper/pm_threeball_dev/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_64_places/pm_threeball_dev/walks.json` | `results/keeper/pm_threeball_dev/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_64_places/pm_threeball_l1/legs.json` | `results/keeper/pm_threeball_l1/legs.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_64_places/pm_threeball_l1/screens.json` | `results/keeper/pm_threeball_l1/screens.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_64_places/pm_threeball_l1/trials.json` | `results/keeper/pm_threeball_l1/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_64_places/pm_threeball_l1/walks.json` | `results/keeper/pm_threeball_l1/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_64_places/replay_dec8.py` | `experiments/keeper_cloud/replay_dec8.py` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_64_places/run_dev_on_ant_cpu.sh` | `experiments/keeper_cloud/run_dev.sh` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_64_places/run_pm.sh` | `experiments/keeper_cloud/run_pm.sh` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball/edges.json` | `results/keeper/pm4_threeball/edges.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball/g1_screens.json` | `results/keeper/pm4_threeball/g1_screens.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball/kernel.json` | `results/keeper/pm4_threeball/kernel.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball/legs.json` | `results/keeper/pm4_threeball/legs.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball/screens.json` | `results/keeper/pm4_threeball/screens.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball/trials.json` | `results/keeper/pm4_threeball/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball/walks.json` | `results/keeper/pm4_threeball/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball_colour/edges.json` | `results/keeper/pm4_threeball_colour/edges.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball_colour/g1_screens.json` | `results/keeper/pm4_threeball_colour/g1_screens.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball_colour/kernel.json` | `results/keeper/pm4_threeball_colour/kernel.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball_colour/legs.json` | `results/keeper/pm4_threeball_colour/legs.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball_colour/screens.json` | `results/keeper/pm4_threeball_colour/screens.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball_colour/trials.json` | `results/keeper/pm4_threeball_colour/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball_colour/walks.json` | `results/keeper/pm4_threeball_colour/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/ant_fast_walking_head/fast_l3.json` | `results/tmaze_colour/fast_l3.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/ant_fast_walking_head/fast_l3_30k.json` | `results/tmaze_colour/fast_l3_30k.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/ant_fast_walking_head/fast_l3_6k.json` | `results/tmaze_colour/fast_l3_6k.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/ant_fast_walking_head/fast_l3_D384_lam30.json` | `results/tmaze_colour/fast_l3_D384_lam30.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/ant_fast_walking_head/slow_l3_D384_lam30_top10.json` | `results/tmaze_colour/slow_l3_D384_lam30_top10.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/ant_fast_walking_head/walks_cells_smoke/walks.json` | `results/tmaze_colour/walks_cells_smoke/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/ant_fast_walking_head/walks_fast/walks.json` | `results/tmaze_colour/walks_fast/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/ant_fast_walking_head/walks_fast_smoke/walks.json` | `results/tmaze_colour/walks_fast_smoke/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/ant_fast_walking_head/walks_hjepa/walks.json` | `results/tmaze_colour/walks_hjepa/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/ant_fast_walking_head/walks_l3svreg_long/walks.json` | `results/tmaze_colour/walks_l3svreg_long/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/ant_fast_walking_head/walks_l3svreg_one/walks.json` | `results/tmaze_colour/walks_l3svreg_one/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/first_person_pointmaze/content_geometry_heads/diagnose.json` | `results/pointmaze_ego/split/diagnose.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/dino_what.json` | `results/pointmaze_ego/split/dino_what.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/dino_what_matched.json` | `results/pointmaze_ego/split/dino_what_matched.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/lab_sv10.json` | `results/pointmaze_ego/split/lab_sv10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/lab_sv10_final.json` | `results/pointmaze_ego/split/lab_sv10_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/labcode_slow_lam10.json` | `results/pointmaze_ego/split/labcode_slow_lam10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/labcode_slow_lam10_final.json` | `results/pointmaze_ego/split/labcode_slow_lam10_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/labkl_sv10.json` | `results/pointmaze_ego/split/labkl_sv10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/med_sig_lam1.json` | `results/pointmaze_ego/split/med_sig_lam1.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/med_sig_lam10.json` | `results/pointmaze_ego/split/med_sig_lam10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/med_slow_lam10.json` | `results/pointmaze_ego/split/med_slow_lam10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/med_slow_lam10_final.json` | `results/pointmaze_ego/split/med_slow_lam10_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paper_dino128_lam10.json` | `results/pointmaze_ego/split/paper_dino128_lam10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paper_dino384_lam10.json` | `results/pointmaze_ego/split/paper_dino384_lam10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paper_dinotf128_lam10.json` | `results/pointmaze_ego/split/paper_dinotf128_lam10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paper_dinotf64_lam10.json` | `results/pointmaze_ego/split/paper_dinotf64_lam10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paper_resnet128_lam10.json` | `results/pointmaze_ego/split/paper_resnet128_lam10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paper_sig_lam10.json` | `results/pointmaze_ego/split/paper_sig_lam10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paper_sig_lam100.json` | `results/pointmaze_ego/split/paper_sig_lam100.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paper_sig_lam10_final.json` | `results/pointmaze_ego/split/paper_sig_lam10_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paper_slow_lam10.json` | `results/pointmaze_ego/split/paper_slow_lam10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paper_slow_lam10_final.json` | `results/pointmaze_ego/split/paper_slow_lam10_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paperkl_sv10.json` | `results/pointmaze_ego/split/paperkl_sv10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paperkl_sv100.json` | `results/pointmaze_ego/split/paperkl_sv100.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paperkl_sv100_final.json` | `results/pointmaze_ego/split/paperkl_sv100_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paperkl_sv10_final.json` | `results/pointmaze_ego/split/paperkl_sv10_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paperkl_sv30.json` | `results/pointmaze_ego/split/paperkl_sv30.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/paperkl_sv30_final.json` | `results/pointmaze_ego/split/paperkl_sv30_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/smoke_sv10.json` | `results/pointmaze_ego/split/smoke_sv10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/split_sv10.json` | `results/pointmaze_ego/split/split_sv10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/split_sv100.json` | `results/pointmaze_ego/split/split_sv100.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/split_sv100_final.json` | `results/pointmaze_ego/split/split_sv100_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/split_sv10_final.json` | `results/pointmaze_ego/split/split_sv10_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/split_sv30.json` | `results/pointmaze_ego/split/split_sv30.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/split_sv30_final.json` | `results/pointmaze_ego/split/split_sv30_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/theirs_dino_lam1.json` | `results/pointmaze_ego/split/theirs_dino_lam1.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/theirs_dino_lam1_final.json` | `results/pointmaze_ego/split/theirs_dino_lam1_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/theirs_dino_mix_lam1.json` | `results/pointmaze_ego/split/theirs_dino_mix_lam1.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/theirs_slow_lam1.json` | `results/pointmaze_ego/split/theirs_slow_lam1.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/theirs_slow_lam10.json` | `results/pointmaze_ego/split/theirs_slow_lam10.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/theirs_slow_lam10_final.json` | `results/pointmaze_ego/split/theirs_slow_lam10_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/theirs_slow_lam1_final.json` | `results/pointmaze_ego/split/theirs_slow_lam1_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/where128_15dec_lam1.json` | `results/pointmaze_ego/split/where128_15dec_lam1.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/where128_15dec_lam1_final.json` | `results/pointmaze_ego/split/where128_15dec_lam1_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/where384_15dec_lam1.json` | `results/pointmaze_ego/split/where384_15dec_lam1.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/where384_15dec_lam1_final.json` | `results/pointmaze_ego/split/where384_15dec_lam1_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/where_lam0.1.json` | `results/pointmaze_ego/split/where_lam0.1.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/where_lam1.json` | `results/pointmaze_ego/split/where_lam1.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/content_geometry_heads/where_lam1_final.json` | `results/pointmaze_ego/split/where_lam1_final.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/coverage/coverage.json` | `results/pointmaze_ego/test300/coverage.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/coverage/coverage.png` | `results/pointmaze_ego/test300/coverage.png` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/coverage/sheet.png` | `results/pointmaze_ego/test300/sheet.png` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/food_game_1_white_block_2026-12-14/game1.mp4` | `results/pointmaze_ego/food_game_white/game1.mp4` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/food_game_1_white_block_2026-12-14/results.json` | `results/pointmaze_ego/food_game_white/results.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/food_game_2_white_pyramid_2026-12-14/game1.mp4` | `results/pointmaze_ego/food_game_pyramid/game1.mp4` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/food_game_2_white_pyramid_2026-12-14/results.json` | `results/pointmaze_ego/food_game_pyramid/results.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/food_game_3_resnet_geometry_2026-12-15/game1.mp4` | `results/pointmaze_ego/food_game_resnet128_show/game1.mp4` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/food_game_3_resnet_geometry_2026-12-15/game2.mp4` | `results/pointmaze_ego/food_game_resnet128_show/game2.mp4` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/food_game_3_resnet_geometry_2026-12-15/results.json` | `results/pointmaze_ego/food_game_resnet128_show/results.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/food_game_4_white_column_2026-12-16/game1.mp4` | `results/pointmaze_ego/food_game_resnet128_column_cuelow/game1.mp4` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/food_game_4_white_column_2026-12-16/results.json` | `results/pointmaze_ego/food_game_resnet128_column_cuelow/results.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/food_game_5_flag_cheese_2026-12-16/game1.mp4` | `results/pointmaze_ego/food_game_assist_flag/game1.mp4` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/food_game_5_flag_cheese_2026-12-16/results.json` | `results/pointmaze_ego/food_game_assist_flag/results.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/geometry_map_resnet128/maps_3d.html` | `results/pointmaze_ego/maps_15dec_paper_recipe/maps_3d.html` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/geometry_map_resnet128/maps_paper_view.png` | `results/pointmaze_ego/maps_15dec_paper_recipe/maps_paper_view.png` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/views/coverage.json` | `results/pointmaze_ego/view224/coverage.json` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/views/coverage.png` | `results/pointmaze_ego/view224/coverage.png` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/first_person_pointmaze/views/sheet.png` | `results/pointmaze_ego/view224/sheet.png` | `column-cue-3d-replay-2026-12-15` | `ee760c1` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/colour_perfect/game00.json` | `results/friston_games/G5/colour_perfect/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/colour_perfect/game01.json` | `results/friston_games/G5/colour_perfect/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/colour_perfect/game02.json` | `results/friston_games/G5/colour_perfect/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/colour_perfect/game03.json` | `results/friston_games/G5/colour_perfect/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/colour_perfect/game04.json` | `results/friston_games/G5/colour_perfect/game04.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/colour_perfect/game05.json` | `results/friston_games/G5/colour_perfect/game05.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/colour_perfect/game06.json` | `results/friston_games/G5/colour_perfect/game06.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/colour_perfect/game07.json` | `results/friston_games/G5/colour_perfect/game07.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/colour_perfect/summary.json` | `results/friston_games/G5/colour_perfect/summary.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/summary.json` | `results/friston_games/G5/perfect/summary.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze2016/fig4/game00.json` | `results/friston_games/G5/perfect/tmaze2016/fig4/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze2016/fig4/game01.json` | `results/friston_games/G5/perfect/tmaze2016/fig4/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze2016/fig4/game02.json` | `results/friston_games/G5/perfect/tmaze2016/fig4/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze2016/fig4/game03.json` | `results/friston_games/G5/perfect/tmaze2016/fig4/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze2016/random/game00.json` | `results/friston_games/G5/perfect/tmaze2016/random/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze2016/random/game01.json` | `results/friston_games/G5/perfect/tmaze2016/random/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze2016/random/game02.json` | `results/friston_games/G5/perfect/tmaze2016/random/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze2016/random/game03.json` | `results/friston_games/G5/perfect/tmaze2016/random/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze2016/reversal/game00.json` | `results/friston_games/G5/perfect/tmaze2016/reversal/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze2016/reversal/game01.json` | `results/friston_games/G5/perfect/tmaze2016/reversal/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze2016/reversal/game02.json` | `results/friston_games/G5/perfect/tmaze2016/reversal/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze2016/reversal/game03.json` | `results/friston_games/G5/perfect/tmaze2016/reversal/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_known/fig4/game00.json` | `results/friston_games/G5/perfect/tmaze_known/fig4/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_known/fig4/game01.json` | `results/friston_games/G5/perfect/tmaze_known/fig4/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_known/fig4/game02.json` | `results/friston_games/G5/perfect/tmaze_known/fig4/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_known/fig4/game03.json` | `results/friston_games/G5/perfect/tmaze_known/fig4/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_known/random/game00.json` | `results/friston_games/G5/perfect/tmaze_known/random/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_known/random/game01.json` | `results/friston_games/G5/perfect/tmaze_known/random/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_known/random/game02.json` | `results/friston_games/G5/perfect/tmaze_known/random/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_known/random/game03.json` | `results/friston_games/G5/perfect/tmaze_known/random/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_known/reversal/game00.json` | `results/friston_games/G5/perfect/tmaze_known/reversal/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_known/reversal/game01.json` | `results/friston_games/G5/perfect/tmaze_known/reversal/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_known/reversal/game02.json` | `results/friston_games/G5/perfect/tmaze_known/reversal/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_known/reversal/game03.json` | `results/friston_games/G5/perfect/tmaze_known/reversal/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn/fig4/game00.json` | `results/friston_games/G5/perfect/tmaze_learn/fig4/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn/fig4/game01.json` | `results/friston_games/G5/perfect/tmaze_learn/fig4/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn/fig4/game02.json` | `results/friston_games/G5/perfect/tmaze_learn/fig4/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn/fig4/game03.json` | `results/friston_games/G5/perfect/tmaze_learn/fig4/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn/random/game00.json` | `results/friston_games/G5/perfect/tmaze_learn/random/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn/random/game01.json` | `results/friston_games/G5/perfect/tmaze_learn/random/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn/random/game02.json` | `results/friston_games/G5/perfect/tmaze_learn/random/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn/random/game03.json` | `results/friston_games/G5/perfect/tmaze_learn/random/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn/reversal/game00.json` | `results/friston_games/G5/perfect/tmaze_learn/reversal/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn/reversal/game01.json` | `results/friston_games/G5/perfect/tmaze_learn/reversal/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn/reversal/game02.json` | `results/friston_games/G5/perfect/tmaze_learn/reversal/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn/reversal/game03.json` | `results/friston_games/G5/perfect/tmaze_learn/reversal/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn_soph/fig4/game00.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/fig4/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn_soph/fig4/game01.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/fig4/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn_soph/fig4/game02.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/fig4/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn_soph/fig4/game03.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/fig4/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn_soph/random/game00.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/random/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn_soph/random/game01.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/random/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn_soph/random/game02.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/random/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn_soph/random/game03.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/random/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn_soph/reversal/game00.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/reversal/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn_soph/reversal/game01.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/reversal/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn_soph/reversal/game02.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/reversal/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect/tmaze_learn_soph/reversal/game03.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/reversal/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/summary.json` | `results/friston_games/G5/perfect_r0/summary.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game00.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game01.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game02.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game03.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game04.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game04.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game05.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game05.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game06.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game06.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game07.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game07.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game08.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game08.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game09.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game09.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game10.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game10.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game11.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game11.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game12.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game12.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game13.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game13.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game14.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game14.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game15.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game15.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game16.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game16.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game17.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game17.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game18.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game18.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game19.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game19.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game20.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game20.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game21.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game21.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game22.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game22.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game23.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game23.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game24.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game24.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game25.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game25.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game26.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game26.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game27.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game27.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game28.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game28.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game29.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game29.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game30.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game30.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game31.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game31.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game32.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game32.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game33.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game33.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game34.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game34.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game35.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game35.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game36.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game36.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game37.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game37.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game38.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game38.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game39.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game39.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game40.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game40.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game41.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game41.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game42.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game42.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game43.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game43.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game44.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game44.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game45.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game45.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game46.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game46.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game47.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game47.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game48.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game48.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game49.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game49.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game50.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game50.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game51.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game51.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game52.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game52.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game53.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game53.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game54.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game54.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game55.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game55.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game56.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game56.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game57.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game57.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game58.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game58.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game59.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game59.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game60.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game60.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game61.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game61.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game62.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game62.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_known/r0/game63.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game63.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game00.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game01.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game02.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game03.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game04.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game04.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game05.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game05.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game06.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game06.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game07.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game07.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game08.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game08.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game09.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game09.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game10.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game10.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game11.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game11.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game12.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game12.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game13.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game13.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game14.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game14.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game15.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game15.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game16.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game16.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game17.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game17.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game18.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game18.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game19.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game19.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game20.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game20.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game21.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game21.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game22.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game22.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game23.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game23.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game24.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game24.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game25.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game25.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game26.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game26.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game27.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game27.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game28.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game28.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game29.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game29.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game30.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game30.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game31.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game31.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game32.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game32.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game33.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game33.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game34.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game34.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game35.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game35.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game36.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game36.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game37.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game37.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game38.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game38.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game39.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game39.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game40.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game40.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game41.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game41.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game42.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game42.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game43.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game43.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game44.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game44.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game45.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game45.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game46.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game46.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game47.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game47.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game48.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game48.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game49.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game49.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game50.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game50.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game51.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game51.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game52.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game52.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game53.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game53.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game54.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game54.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game55.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game55.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game56.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game56.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game57.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game57.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game58.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game58.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game59.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game59.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game60.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game60.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game61.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game61.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game62.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game62.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn/r0/game63.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game63.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game00.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game00.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game01.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game01.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game02.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game02.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game03.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game03.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game04.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game04.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game05.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game05.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game06.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game06.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game07.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game07.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game08.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game08.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game09.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game09.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game10.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game10.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game11.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game11.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game12.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game12.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game13.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game13.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game14.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game14.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game15.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game15.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game16.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game16.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game17.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game17.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game18.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game18.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game19.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game19.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game20.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game20.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game21.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game21.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game22.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game22.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game23.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game23.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game24.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game24.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game25.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game25.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game26.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game26.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game27.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game27.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game28.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game28.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game29.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game29.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game30.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game30.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game31.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game31.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game32.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game32.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game33.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game33.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game34.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game34.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game35.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game35.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game36.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game36.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game37.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game37.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game38.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game38.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game39.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game39.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game40.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game40.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game41.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game41.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game42.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game42.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game43.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game43.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game44.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game44.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game45.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game45.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game46.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game46.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game47.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game47.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game48.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game48.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game49.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game49.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game50.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game50.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game51.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game51.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game52.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game52.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game53.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game53.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game54.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game54.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game55.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game55.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game56.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game56.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game57.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game57.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game58.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game58.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game59.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game59.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game60.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game60.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game61.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game61.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game62.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game62.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/G5_ant_camera_gate_2026-12-11/perfect_r0/tmaze_learn_soph/r0/game63.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game63.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game00.json` | `results/friston_games/R0/threeball_full_p0/game00.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game01.json` | `results/friston_games/R0/threeball_full_p0/game01.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game02.json` | `results/friston_games/R0/threeball_full_p0/game02.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game03.json` | `results/friston_games/R0/threeball_full_p0/game03.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game04.json` | `results/friston_games/R0/threeball_full_p0/game04.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game05.json` | `results/friston_games/R0/threeball_full_p0/game05.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game06.json` | `results/friston_games/R0/threeball_full_p0/game06.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game07.json` | `results/friston_games/R0/threeball_full_p0/game07.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game08.json` | `results/friston_games/R0/threeball_full_p0/game08.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game09.json` | `results/friston_games/R0/threeball_full_p0/game09.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game10.json` | `results/friston_games/R0/threeball_full_p0/game10.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game11.json` | `results/friston_games/R0/threeball_full_p0/game11.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game12.json` | `results/friston_games/R0/threeball_full_p0/game12.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game13.json` | `results/friston_games/R0/threeball_full_p0/game13.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game14.json` | `results/friston_games/R0/threeball_full_p0/game14.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game15.json` | `results/friston_games/R0/threeball_full_p0/game15.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game16.json` | `results/friston_games/R0/threeball_full_p0/game16.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game17.json` | `results/friston_games/R0/threeball_full_p0/game17.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game18.json` | `results/friston_games/R0/threeball_full_p0/game18.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game19.json` | `results/friston_games/R0/threeball_full_p0/game19.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game20.json` | `results/friston_games/R0/threeball_full_p0/game20.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game21.json` | `results/friston_games/R0/threeball_full_p0/game21.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game22.json` | `results/friston_games/R0/threeball_full_p0/game22.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game23.json` | `results/friston_games/R0/threeball_full_p0/game23.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game24.json` | `results/friston_games/R0/threeball_full_p0/game24.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game25.json` | `results/friston_games/R0/threeball_full_p0/game25.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game26.json` | `results/friston_games/R0/threeball_full_p0/game26.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game27.json` | `results/friston_games/R0/threeball_full_p0/game27.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game28.json` | `results/friston_games/R0/threeball_full_p0/game28.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game29.json` | `results/friston_games/R0/threeball_full_p0/game29.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game30.json` | `results/friston_games/R0/threeball_full_p0/game30.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game31.json` | `results/friston_games/R0/threeball_full_p0/game31.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game32.json` | `results/friston_games/R0/threeball_full_p0/game32.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game33.json` | `results/friston_games/R0/threeball_full_p0/game33.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game34.json` | `results/friston_games/R0/threeball_full_p0/game34.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game35.json` | `results/friston_games/R0/threeball_full_p0/game35.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game36.json` | `results/friston_games/R0/threeball_full_p0/game36.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game37.json` | `results/friston_games/R0/threeball_full_p0/game37.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game38.json` | `results/friston_games/R0/threeball_full_p0/game38.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game39.json` | `results/friston_games/R0/threeball_full_p0/game39.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game40.json` | `results/friston_games/R0/threeball_full_p0/game40.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game41.json` | `results/friston_games/R0/threeball_full_p0/game41.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game42.json` | `results/friston_games/R0/threeball_full_p0/game42.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game43.json` | `results/friston_games/R0/threeball_full_p0/game43.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game44.json` | `results/friston_games/R0/threeball_full_p0/game44.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game45.json` | `results/friston_games/R0/threeball_full_p0/game45.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game46.json` | `results/friston_games/R0/threeball_full_p0/game46.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game47.json` | `results/friston_games/R0/threeball_full_p0/game47.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game48.json` | `results/friston_games/R0/threeball_full_p0/game48.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game49.json` | `results/friston_games/R0/threeball_full_p0/game49.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game50.json` | `results/friston_games/R0/threeball_full_p0/game50.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game51.json` | `results/friston_games/R0/threeball_full_p0/game51.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game52.json` | `results/friston_games/R0/threeball_full_p0/game52.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game53.json` | `results/friston_games/R0/threeball_full_p0/game53.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game54.json` | `results/friston_games/R0/threeball_full_p0/game54.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game55.json` | `results/friston_games/R0/threeball_full_p0/game55.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game56.json` | `results/friston_games/R0/threeball_full_p0/game56.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game57.json` | `results/friston_games/R0/threeball_full_p0/game57.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game58.json` | `results/friston_games/R0/threeball_full_p0/game58.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game59.json` | `results/friston_games/R0/threeball_full_p0/game59.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game60.json` | `results/friston_games/R0/threeball_full_p0/game60.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game61.json` | `results/friston_games/R0/threeball_full_p0/game61.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game62.json` | `results/friston_games/R0/threeball_full_p0/game62.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/game63.json` | `results/friston_games/R0/threeball_full_p0/game63.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_full_p0/summary.json` | `results/friston_games/R0/threeball_full_p0/summary.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game00.json` | `results/friston_games/R0/threeball_no_models_p0/game00.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game01.json` | `results/friston_games/R0/threeball_no_models_p0/game01.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game02.json` | `results/friston_games/R0/threeball_no_models_p0/game02.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game03.json` | `results/friston_games/R0/threeball_no_models_p0/game03.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game04.json` | `results/friston_games/R0/threeball_no_models_p0/game04.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game05.json` | `results/friston_games/R0/threeball_no_models_p0/game05.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game06.json` | `results/friston_games/R0/threeball_no_models_p0/game06.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game07.json` | `results/friston_games/R0/threeball_no_models_p0/game07.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game08.json` | `results/friston_games/R0/threeball_no_models_p0/game08.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game09.json` | `results/friston_games/R0/threeball_no_models_p0/game09.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game10.json` | `results/friston_games/R0/threeball_no_models_p0/game10.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game11.json` | `results/friston_games/R0/threeball_no_models_p0/game11.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game12.json` | `results/friston_games/R0/threeball_no_models_p0/game12.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game13.json` | `results/friston_games/R0/threeball_no_models_p0/game13.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game14.json` | `results/friston_games/R0/threeball_no_models_p0/game14.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game15.json` | `results/friston_games/R0/threeball_no_models_p0/game15.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game16.json` | `results/friston_games/R0/threeball_no_models_p0/game16.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game17.json` | `results/friston_games/R0/threeball_no_models_p0/game17.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game18.json` | `results/friston_games/R0/threeball_no_models_p0/game18.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game19.json` | `results/friston_games/R0/threeball_no_models_p0/game19.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game20.json` | `results/friston_games/R0/threeball_no_models_p0/game20.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game21.json` | `results/friston_games/R0/threeball_no_models_p0/game21.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game22.json` | `results/friston_games/R0/threeball_no_models_p0/game22.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game23.json` | `results/friston_games/R0/threeball_no_models_p0/game23.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game24.json` | `results/friston_games/R0/threeball_no_models_p0/game24.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game25.json` | `results/friston_games/R0/threeball_no_models_p0/game25.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game26.json` | `results/friston_games/R0/threeball_no_models_p0/game26.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game27.json` | `results/friston_games/R0/threeball_no_models_p0/game27.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game28.json` | `results/friston_games/R0/threeball_no_models_p0/game28.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game29.json` | `results/friston_games/R0/threeball_no_models_p0/game29.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game30.json` | `results/friston_games/R0/threeball_no_models_p0/game30.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game31.json` | `results/friston_games/R0/threeball_no_models_p0/game31.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game32.json` | `results/friston_games/R0/threeball_no_models_p0/game32.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game33.json` | `results/friston_games/R0/threeball_no_models_p0/game33.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game34.json` | `results/friston_games/R0/threeball_no_models_p0/game34.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game35.json` | `results/friston_games/R0/threeball_no_models_p0/game35.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game36.json` | `results/friston_games/R0/threeball_no_models_p0/game36.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game37.json` | `results/friston_games/R0/threeball_no_models_p0/game37.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game38.json` | `results/friston_games/R0/threeball_no_models_p0/game38.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game39.json` | `results/friston_games/R0/threeball_no_models_p0/game39.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game40.json` | `results/friston_games/R0/threeball_no_models_p0/game40.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game41.json` | `results/friston_games/R0/threeball_no_models_p0/game41.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game42.json` | `results/friston_games/R0/threeball_no_models_p0/game42.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game43.json` | `results/friston_games/R0/threeball_no_models_p0/game43.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game44.json` | `results/friston_games/R0/threeball_no_models_p0/game44.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game45.json` | `results/friston_games/R0/threeball_no_models_p0/game45.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game46.json` | `results/friston_games/R0/threeball_no_models_p0/game46.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game47.json` | `results/friston_games/R0/threeball_no_models_p0/game47.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game48.json` | `results/friston_games/R0/threeball_no_models_p0/game48.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game49.json` | `results/friston_games/R0/threeball_no_models_p0/game49.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game50.json` | `results/friston_games/R0/threeball_no_models_p0/game50.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game51.json` | `results/friston_games/R0/threeball_no_models_p0/game51.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game52.json` | `results/friston_games/R0/threeball_no_models_p0/game52.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game53.json` | `results/friston_games/R0/threeball_no_models_p0/game53.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game54.json` | `results/friston_games/R0/threeball_no_models_p0/game54.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game55.json` | `results/friston_games/R0/threeball_no_models_p0/game55.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game56.json` | `results/friston_games/R0/threeball_no_models_p0/game56.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game57.json` | `results/friston_games/R0/threeball_no_models_p0/game57.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game58.json` | `results/friston_games/R0/threeball_no_models_p0/game58.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game59.json` | `results/friston_games/R0/threeball_no_models_p0/game59.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game60.json` | `results/friston_games/R0/threeball_no_models_p0/game60.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game61.json` | `results/friston_games/R0/threeball_no_models_p0/game61.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game62.json` | `results/friston_games/R0/threeball_no_models_p0/game62.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/game63.json` | `results/friston_games/R0/threeball_no_models_p0/game63.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_no_models_p0/summary.json` | `results/friston_games/R0/threeball_no_models_p0/summary.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game00.json` | `results/friston_games/R0/threeball_none_p0/game00.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game01.json` | `results/friston_games/R0/threeball_none_p0/game01.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game02.json` | `results/friston_games/R0/threeball_none_p0/game02.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game03.json` | `results/friston_games/R0/threeball_none_p0/game03.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game04.json` | `results/friston_games/R0/threeball_none_p0/game04.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game05.json` | `results/friston_games/R0/threeball_none_p0/game05.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game06.json` | `results/friston_games/R0/threeball_none_p0/game06.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game07.json` | `results/friston_games/R0/threeball_none_p0/game07.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game08.json` | `results/friston_games/R0/threeball_none_p0/game08.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game09.json` | `results/friston_games/R0/threeball_none_p0/game09.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game10.json` | `results/friston_games/R0/threeball_none_p0/game10.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game11.json` | `results/friston_games/R0/threeball_none_p0/game11.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game12.json` | `results/friston_games/R0/threeball_none_p0/game12.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game13.json` | `results/friston_games/R0/threeball_none_p0/game13.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game14.json` | `results/friston_games/R0/threeball_none_p0/game14.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game15.json` | `results/friston_games/R0/threeball_none_p0/game15.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game16.json` | `results/friston_games/R0/threeball_none_p0/game16.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game17.json` | `results/friston_games/R0/threeball_none_p0/game17.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game18.json` | `results/friston_games/R0/threeball_none_p0/game18.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game19.json` | `results/friston_games/R0/threeball_none_p0/game19.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game20.json` | `results/friston_games/R0/threeball_none_p0/game20.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game21.json` | `results/friston_games/R0/threeball_none_p0/game21.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game22.json` | `results/friston_games/R0/threeball_none_p0/game22.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game23.json` | `results/friston_games/R0/threeball_none_p0/game23.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game24.json` | `results/friston_games/R0/threeball_none_p0/game24.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game25.json` | `results/friston_games/R0/threeball_none_p0/game25.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game26.json` | `results/friston_games/R0/threeball_none_p0/game26.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game27.json` | `results/friston_games/R0/threeball_none_p0/game27.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game28.json` | `results/friston_games/R0/threeball_none_p0/game28.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game29.json` | `results/friston_games/R0/threeball_none_p0/game29.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game30.json` | `results/friston_games/R0/threeball_none_p0/game30.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game31.json` | `results/friston_games/R0/threeball_none_p0/game31.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game32.json` | `results/friston_games/R0/threeball_none_p0/game32.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game33.json` | `results/friston_games/R0/threeball_none_p0/game33.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game34.json` | `results/friston_games/R0/threeball_none_p0/game34.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game35.json` | `results/friston_games/R0/threeball_none_p0/game35.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game36.json` | `results/friston_games/R0/threeball_none_p0/game36.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game37.json` | `results/friston_games/R0/threeball_none_p0/game37.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game38.json` | `results/friston_games/R0/threeball_none_p0/game38.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game39.json` | `results/friston_games/R0/threeball_none_p0/game39.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game40.json` | `results/friston_games/R0/threeball_none_p0/game40.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game41.json` | `results/friston_games/R0/threeball_none_p0/game41.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game42.json` | `results/friston_games/R0/threeball_none_p0/game42.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game43.json` | `results/friston_games/R0/threeball_none_p0/game43.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game44.json` | `results/friston_games/R0/threeball_none_p0/game44.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game45.json` | `results/friston_games/R0/threeball_none_p0/game45.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game46.json` | `results/friston_games/R0/threeball_none_p0/game46.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game47.json` | `results/friston_games/R0/threeball_none_p0/game47.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game48.json` | `results/friston_games/R0/threeball_none_p0/game48.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game49.json` | `results/friston_games/R0/threeball_none_p0/game49.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game50.json` | `results/friston_games/R0/threeball_none_p0/game50.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game51.json` | `results/friston_games/R0/threeball_none_p0/game51.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game52.json` | `results/friston_games/R0/threeball_none_p0/game52.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game53.json` | `results/friston_games/R0/threeball_none_p0/game53.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game54.json` | `results/friston_games/R0/threeball_none_p0/game54.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game55.json` | `results/friston_games/R0/threeball_none_p0/game55.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game56.json` | `results/friston_games/R0/threeball_none_p0/game56.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game57.json` | `results/friston_games/R0/threeball_none_p0/game57.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game58.json` | `results/friston_games/R0/threeball_none_p0/game58.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game59.json` | `results/friston_games/R0/threeball_none_p0/game59.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game60.json` | `results/friston_games/R0/threeball_none_p0/game60.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game61.json` | `results/friston_games/R0/threeball_none_p0/game61.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game62.json` | `results/friston_games/R0/threeball_none_p0/game62.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/game63.json` | `results/friston_games/R0/threeball_none_p0/game63.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_none_p0/summary.json` | `results/friston_games/R0/threeball_none_p0/summary.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game00.json` | `results/friston_games/R0/threeball_states_only_p0/game00.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game01.json` | `results/friston_games/R0/threeball_states_only_p0/game01.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game02.json` | `results/friston_games/R0/threeball_states_only_p0/game02.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game03.json` | `results/friston_games/R0/threeball_states_only_p0/game03.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game04.json` | `results/friston_games/R0/threeball_states_only_p0/game04.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game05.json` | `results/friston_games/R0/threeball_states_only_p0/game05.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game06.json` | `results/friston_games/R0/threeball_states_only_p0/game06.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game07.json` | `results/friston_games/R0/threeball_states_only_p0/game07.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game08.json` | `results/friston_games/R0/threeball_states_only_p0/game08.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game09.json` | `results/friston_games/R0/threeball_states_only_p0/game09.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game10.json` | `results/friston_games/R0/threeball_states_only_p0/game10.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game11.json` | `results/friston_games/R0/threeball_states_only_p0/game11.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game12.json` | `results/friston_games/R0/threeball_states_only_p0/game12.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game13.json` | `results/friston_games/R0/threeball_states_only_p0/game13.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game14.json` | `results/friston_games/R0/threeball_states_only_p0/game14.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game15.json` | `results/friston_games/R0/threeball_states_only_p0/game15.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game16.json` | `results/friston_games/R0/threeball_states_only_p0/game16.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game17.json` | `results/friston_games/R0/threeball_states_only_p0/game17.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game18.json` | `results/friston_games/R0/threeball_states_only_p0/game18.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game19.json` | `results/friston_games/R0/threeball_states_only_p0/game19.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game20.json` | `results/friston_games/R0/threeball_states_only_p0/game20.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game21.json` | `results/friston_games/R0/threeball_states_only_p0/game21.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game22.json` | `results/friston_games/R0/threeball_states_only_p0/game22.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game23.json` | `results/friston_games/R0/threeball_states_only_p0/game23.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game24.json` | `results/friston_games/R0/threeball_states_only_p0/game24.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game25.json` | `results/friston_games/R0/threeball_states_only_p0/game25.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game26.json` | `results/friston_games/R0/threeball_states_only_p0/game26.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game27.json` | `results/friston_games/R0/threeball_states_only_p0/game27.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game28.json` | `results/friston_games/R0/threeball_states_only_p0/game28.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game29.json` | `results/friston_games/R0/threeball_states_only_p0/game29.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game30.json` | `results/friston_games/R0/threeball_states_only_p0/game30.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game31.json` | `results/friston_games/R0/threeball_states_only_p0/game31.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game32.json` | `results/friston_games/R0/threeball_states_only_p0/game32.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game33.json` | `results/friston_games/R0/threeball_states_only_p0/game33.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game34.json` | `results/friston_games/R0/threeball_states_only_p0/game34.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game35.json` | `results/friston_games/R0/threeball_states_only_p0/game35.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game36.json` | `results/friston_games/R0/threeball_states_only_p0/game36.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game37.json` | `results/friston_games/R0/threeball_states_only_p0/game37.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game38.json` | `results/friston_games/R0/threeball_states_only_p0/game38.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game39.json` | `results/friston_games/R0/threeball_states_only_p0/game39.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game40.json` | `results/friston_games/R0/threeball_states_only_p0/game40.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game41.json` | `results/friston_games/R0/threeball_states_only_p0/game41.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game42.json` | `results/friston_games/R0/threeball_states_only_p0/game42.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game43.json` | `results/friston_games/R0/threeball_states_only_p0/game43.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game44.json` | `results/friston_games/R0/threeball_states_only_p0/game44.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game45.json` | `results/friston_games/R0/threeball_states_only_p0/game45.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game46.json` | `results/friston_games/R0/threeball_states_only_p0/game46.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game47.json` | `results/friston_games/R0/threeball_states_only_p0/game47.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game48.json` | `results/friston_games/R0/threeball_states_only_p0/game48.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game49.json` | `results/friston_games/R0/threeball_states_only_p0/game49.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game50.json` | `results/friston_games/R0/threeball_states_only_p0/game50.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game51.json` | `results/friston_games/R0/threeball_states_only_p0/game51.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game52.json` | `results/friston_games/R0/threeball_states_only_p0/game52.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game53.json` | `results/friston_games/R0/threeball_states_only_p0/game53.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game54.json` | `results/friston_games/R0/threeball_states_only_p0/game54.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game55.json` | `results/friston_games/R0/threeball_states_only_p0/game55.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game56.json` | `results/friston_games/R0/threeball_states_only_p0/game56.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game57.json` | `results/friston_games/R0/threeball_states_only_p0/game57.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game58.json` | `results/friston_games/R0/threeball_states_only_p0/game58.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game59.json` | `results/friston_games/R0/threeball_states_only_p0/game59.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game60.json` | `results/friston_games/R0/threeball_states_only_p0/game60.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game61.json` | `results/friston_games/R0/threeball_states_only_p0/game61.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game62.json` | `results/friston_games/R0/threeball_states_only_p0/game62.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/game63.json` | `results/friston_games/R0/threeball_states_only_p0/game63.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/threeball_states_only_p0/summary.json` | `results/friston_games/R0/threeball_states_only_p0/summary.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game00.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game00.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game01.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game01.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game02.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game02.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game03.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game03.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game04.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game04.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game05.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game05.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game06.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game06.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game07.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game07.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game08.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game08.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game09.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game09.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game10.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game10.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game11.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game11.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game12.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game12.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game13.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game13.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game14.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game14.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game15.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game15.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game16.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game16.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game17.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game17.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game18.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game18.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game19.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game19.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game20.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game20.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game21.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game21.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game22.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game22.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game23.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game23.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game24.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game24.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game25.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game25.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game26.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game26.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game27.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game27.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game28.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game28.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game29.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game29.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game30.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game30.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game31.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game31.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game32.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game32.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game33.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game33.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game34.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game34.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game35.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game35.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game36.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game36.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game37.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game37.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game38.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game38.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game39.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game39.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game40.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game40.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game41.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game41.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game42.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game42.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game43.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game43.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game44.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game44.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game45.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game45.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game46.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game46.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game47.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game47.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game48.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game48.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game49.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game49.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game50.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game50.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game51.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game51.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game52.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game52.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game53.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game53.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game54.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game54.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game55.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game55.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game56.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game56.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game57.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game57.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game58.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game58.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game59.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game59.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game60.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game60.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game61.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game61.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game62.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game62.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/game63.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game63.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn90_p0/summary.json` | `results/friston_games/R0/tmaze_dlearn90_p0/summary.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game00.json` | `results/friston_games/R0/tmaze_dlearn_p0/game00.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game01.json` | `results/friston_games/R0/tmaze_dlearn_p0/game01.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game02.json` | `results/friston_games/R0/tmaze_dlearn_p0/game02.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game03.json` | `results/friston_games/R0/tmaze_dlearn_p0/game03.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game04.json` | `results/friston_games/R0/tmaze_dlearn_p0/game04.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game05.json` | `results/friston_games/R0/tmaze_dlearn_p0/game05.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game06.json` | `results/friston_games/R0/tmaze_dlearn_p0/game06.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game07.json` | `results/friston_games/R0/tmaze_dlearn_p0/game07.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game08.json` | `results/friston_games/R0/tmaze_dlearn_p0/game08.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game09.json` | `results/friston_games/R0/tmaze_dlearn_p0/game09.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game10.json` | `results/friston_games/R0/tmaze_dlearn_p0/game10.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game11.json` | `results/friston_games/R0/tmaze_dlearn_p0/game11.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game12.json` | `results/friston_games/R0/tmaze_dlearn_p0/game12.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game13.json` | `results/friston_games/R0/tmaze_dlearn_p0/game13.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game14.json` | `results/friston_games/R0/tmaze_dlearn_p0/game14.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game15.json` | `results/friston_games/R0/tmaze_dlearn_p0/game15.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game16.json` | `results/friston_games/R0/tmaze_dlearn_p0/game16.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game17.json` | `results/friston_games/R0/tmaze_dlearn_p0/game17.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game18.json` | `results/friston_games/R0/tmaze_dlearn_p0/game18.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game19.json` | `results/friston_games/R0/tmaze_dlearn_p0/game19.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game20.json` | `results/friston_games/R0/tmaze_dlearn_p0/game20.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game21.json` | `results/friston_games/R0/tmaze_dlearn_p0/game21.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game22.json` | `results/friston_games/R0/tmaze_dlearn_p0/game22.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game23.json` | `results/friston_games/R0/tmaze_dlearn_p0/game23.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game24.json` | `results/friston_games/R0/tmaze_dlearn_p0/game24.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game25.json` | `results/friston_games/R0/tmaze_dlearn_p0/game25.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game26.json` | `results/friston_games/R0/tmaze_dlearn_p0/game26.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game27.json` | `results/friston_games/R0/tmaze_dlearn_p0/game27.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game28.json` | `results/friston_games/R0/tmaze_dlearn_p0/game28.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game29.json` | `results/friston_games/R0/tmaze_dlearn_p0/game29.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game30.json` | `results/friston_games/R0/tmaze_dlearn_p0/game30.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game31.json` | `results/friston_games/R0/tmaze_dlearn_p0/game31.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game32.json` | `results/friston_games/R0/tmaze_dlearn_p0/game32.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game33.json` | `results/friston_games/R0/tmaze_dlearn_p0/game33.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game34.json` | `results/friston_games/R0/tmaze_dlearn_p0/game34.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game35.json` | `results/friston_games/R0/tmaze_dlearn_p0/game35.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game36.json` | `results/friston_games/R0/tmaze_dlearn_p0/game36.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game37.json` | `results/friston_games/R0/tmaze_dlearn_p0/game37.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game38.json` | `results/friston_games/R0/tmaze_dlearn_p0/game38.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game39.json` | `results/friston_games/R0/tmaze_dlearn_p0/game39.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game40.json` | `results/friston_games/R0/tmaze_dlearn_p0/game40.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game41.json` | `results/friston_games/R0/tmaze_dlearn_p0/game41.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game42.json` | `results/friston_games/R0/tmaze_dlearn_p0/game42.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game43.json` | `results/friston_games/R0/tmaze_dlearn_p0/game43.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game44.json` | `results/friston_games/R0/tmaze_dlearn_p0/game44.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game45.json` | `results/friston_games/R0/tmaze_dlearn_p0/game45.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game46.json` | `results/friston_games/R0/tmaze_dlearn_p0/game46.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game47.json` | `results/friston_games/R0/tmaze_dlearn_p0/game47.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game48.json` | `results/friston_games/R0/tmaze_dlearn_p0/game48.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game49.json` | `results/friston_games/R0/tmaze_dlearn_p0/game49.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game50.json` | `results/friston_games/R0/tmaze_dlearn_p0/game50.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game51.json` | `results/friston_games/R0/tmaze_dlearn_p0/game51.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game52.json` | `results/friston_games/R0/tmaze_dlearn_p0/game52.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game53.json` | `results/friston_games/R0/tmaze_dlearn_p0/game53.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game54.json` | `results/friston_games/R0/tmaze_dlearn_p0/game54.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game55.json` | `results/friston_games/R0/tmaze_dlearn_p0/game55.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game56.json` | `results/friston_games/R0/tmaze_dlearn_p0/game56.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game57.json` | `results/friston_games/R0/tmaze_dlearn_p0/game57.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game58.json` | `results/friston_games/R0/tmaze_dlearn_p0/game58.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game59.json` | `results/friston_games/R0/tmaze_dlearn_p0/game59.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game60.json` | `results/friston_games/R0/tmaze_dlearn_p0/game60.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game61.json` | `results/friston_games/R0/tmaze_dlearn_p0/game61.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game62.json` | `results/friston_games/R0/tmaze_dlearn_p0/game62.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/game63.json` | `results/friston_games/R0/tmaze_dlearn_p0/game63.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_dlearn_p0/summary.json` | `results/friston_games/R0/tmaze_dlearn_p0/summary.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game00.json` | `results/friston_games/R0/tmaze_known_p0/game00.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game01.json` | `results/friston_games/R0/tmaze_known_p0/game01.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game02.json` | `results/friston_games/R0/tmaze_known_p0/game02.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game03.json` | `results/friston_games/R0/tmaze_known_p0/game03.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game04.json` | `results/friston_games/R0/tmaze_known_p0/game04.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game05.json` | `results/friston_games/R0/tmaze_known_p0/game05.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game06.json` | `results/friston_games/R0/tmaze_known_p0/game06.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game07.json` | `results/friston_games/R0/tmaze_known_p0/game07.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game08.json` | `results/friston_games/R0/tmaze_known_p0/game08.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game09.json` | `results/friston_games/R0/tmaze_known_p0/game09.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game10.json` | `results/friston_games/R0/tmaze_known_p0/game10.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game11.json` | `results/friston_games/R0/tmaze_known_p0/game11.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game12.json` | `results/friston_games/R0/tmaze_known_p0/game12.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game13.json` | `results/friston_games/R0/tmaze_known_p0/game13.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game14.json` | `results/friston_games/R0/tmaze_known_p0/game14.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game15.json` | `results/friston_games/R0/tmaze_known_p0/game15.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game16.json` | `results/friston_games/R0/tmaze_known_p0/game16.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game17.json` | `results/friston_games/R0/tmaze_known_p0/game17.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game18.json` | `results/friston_games/R0/tmaze_known_p0/game18.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game19.json` | `results/friston_games/R0/tmaze_known_p0/game19.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game20.json` | `results/friston_games/R0/tmaze_known_p0/game20.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game21.json` | `results/friston_games/R0/tmaze_known_p0/game21.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game22.json` | `results/friston_games/R0/tmaze_known_p0/game22.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game23.json` | `results/friston_games/R0/tmaze_known_p0/game23.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game24.json` | `results/friston_games/R0/tmaze_known_p0/game24.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game25.json` | `results/friston_games/R0/tmaze_known_p0/game25.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game26.json` | `results/friston_games/R0/tmaze_known_p0/game26.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game27.json` | `results/friston_games/R0/tmaze_known_p0/game27.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game28.json` | `results/friston_games/R0/tmaze_known_p0/game28.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game29.json` | `results/friston_games/R0/tmaze_known_p0/game29.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game30.json` | `results/friston_games/R0/tmaze_known_p0/game30.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game31.json` | `results/friston_games/R0/tmaze_known_p0/game31.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game32.json` | `results/friston_games/R0/tmaze_known_p0/game32.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game33.json` | `results/friston_games/R0/tmaze_known_p0/game33.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game34.json` | `results/friston_games/R0/tmaze_known_p0/game34.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game35.json` | `results/friston_games/R0/tmaze_known_p0/game35.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game36.json` | `results/friston_games/R0/tmaze_known_p0/game36.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game37.json` | `results/friston_games/R0/tmaze_known_p0/game37.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game38.json` | `results/friston_games/R0/tmaze_known_p0/game38.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game39.json` | `results/friston_games/R0/tmaze_known_p0/game39.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game40.json` | `results/friston_games/R0/tmaze_known_p0/game40.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game41.json` | `results/friston_games/R0/tmaze_known_p0/game41.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game42.json` | `results/friston_games/R0/tmaze_known_p0/game42.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game43.json` | `results/friston_games/R0/tmaze_known_p0/game43.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game44.json` | `results/friston_games/R0/tmaze_known_p0/game44.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game45.json` | `results/friston_games/R0/tmaze_known_p0/game45.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game46.json` | `results/friston_games/R0/tmaze_known_p0/game46.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game47.json` | `results/friston_games/R0/tmaze_known_p0/game47.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game48.json` | `results/friston_games/R0/tmaze_known_p0/game48.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game49.json` | `results/friston_games/R0/tmaze_known_p0/game49.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game50.json` | `results/friston_games/R0/tmaze_known_p0/game50.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game51.json` | `results/friston_games/R0/tmaze_known_p0/game51.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game52.json` | `results/friston_games/R0/tmaze_known_p0/game52.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game53.json` | `results/friston_games/R0/tmaze_known_p0/game53.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game54.json` | `results/friston_games/R0/tmaze_known_p0/game54.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game55.json` | `results/friston_games/R0/tmaze_known_p0/game55.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game56.json` | `results/friston_games/R0/tmaze_known_p0/game56.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game57.json` | `results/friston_games/R0/tmaze_known_p0/game57.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game58.json` | `results/friston_games/R0/tmaze_known_p0/game58.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game59.json` | `results/friston_games/R0/tmaze_known_p0/game59.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game60.json` | `results/friston_games/R0/tmaze_known_p0/game60.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game61.json` | `results/friston_games/R0/tmaze_known_p0/game61.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game62.json` | `results/friston_games/R0/tmaze_known_p0/game62.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/game63.json` | `results/friston_games/R0/tmaze_known_p0/game63.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_known_p0/summary.json` | `results/friston_games/R0/tmaze_known_p0/summary.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game00.json` | `results/friston_games/R0/tmaze_learn_p0/game00.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game01.json` | `results/friston_games/R0/tmaze_learn_p0/game01.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game02.json` | `results/friston_games/R0/tmaze_learn_p0/game02.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game03.json` | `results/friston_games/R0/tmaze_learn_p0/game03.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game04.json` | `results/friston_games/R0/tmaze_learn_p0/game04.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game05.json` | `results/friston_games/R0/tmaze_learn_p0/game05.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game06.json` | `results/friston_games/R0/tmaze_learn_p0/game06.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game07.json` | `results/friston_games/R0/tmaze_learn_p0/game07.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game08.json` | `results/friston_games/R0/tmaze_learn_p0/game08.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game09.json` | `results/friston_games/R0/tmaze_learn_p0/game09.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game10.json` | `results/friston_games/R0/tmaze_learn_p0/game10.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game11.json` | `results/friston_games/R0/tmaze_learn_p0/game11.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game12.json` | `results/friston_games/R0/tmaze_learn_p0/game12.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game13.json` | `results/friston_games/R0/tmaze_learn_p0/game13.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game14.json` | `results/friston_games/R0/tmaze_learn_p0/game14.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game15.json` | `results/friston_games/R0/tmaze_learn_p0/game15.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game16.json` | `results/friston_games/R0/tmaze_learn_p0/game16.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game17.json` | `results/friston_games/R0/tmaze_learn_p0/game17.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game18.json` | `results/friston_games/R0/tmaze_learn_p0/game18.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game19.json` | `results/friston_games/R0/tmaze_learn_p0/game19.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game20.json` | `results/friston_games/R0/tmaze_learn_p0/game20.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game21.json` | `results/friston_games/R0/tmaze_learn_p0/game21.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game22.json` | `results/friston_games/R0/tmaze_learn_p0/game22.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game23.json` | `results/friston_games/R0/tmaze_learn_p0/game23.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game24.json` | `results/friston_games/R0/tmaze_learn_p0/game24.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game25.json` | `results/friston_games/R0/tmaze_learn_p0/game25.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game26.json` | `results/friston_games/R0/tmaze_learn_p0/game26.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game27.json` | `results/friston_games/R0/tmaze_learn_p0/game27.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game28.json` | `results/friston_games/R0/tmaze_learn_p0/game28.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game29.json` | `results/friston_games/R0/tmaze_learn_p0/game29.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game30.json` | `results/friston_games/R0/tmaze_learn_p0/game30.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game31.json` | `results/friston_games/R0/tmaze_learn_p0/game31.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game32.json` | `results/friston_games/R0/tmaze_learn_p0/game32.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game33.json` | `results/friston_games/R0/tmaze_learn_p0/game33.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game34.json` | `results/friston_games/R0/tmaze_learn_p0/game34.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game35.json` | `results/friston_games/R0/tmaze_learn_p0/game35.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game36.json` | `results/friston_games/R0/tmaze_learn_p0/game36.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game37.json` | `results/friston_games/R0/tmaze_learn_p0/game37.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game38.json` | `results/friston_games/R0/tmaze_learn_p0/game38.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game39.json` | `results/friston_games/R0/tmaze_learn_p0/game39.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game40.json` | `results/friston_games/R0/tmaze_learn_p0/game40.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game41.json` | `results/friston_games/R0/tmaze_learn_p0/game41.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game42.json` | `results/friston_games/R0/tmaze_learn_p0/game42.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game43.json` | `results/friston_games/R0/tmaze_learn_p0/game43.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game44.json` | `results/friston_games/R0/tmaze_learn_p0/game44.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game45.json` | `results/friston_games/R0/tmaze_learn_p0/game45.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game46.json` | `results/friston_games/R0/tmaze_learn_p0/game46.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game47.json` | `results/friston_games/R0/tmaze_learn_p0/game47.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game48.json` | `results/friston_games/R0/tmaze_learn_p0/game48.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game49.json` | `results/friston_games/R0/tmaze_learn_p0/game49.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game50.json` | `results/friston_games/R0/tmaze_learn_p0/game50.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game51.json` | `results/friston_games/R0/tmaze_learn_p0/game51.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game52.json` | `results/friston_games/R0/tmaze_learn_p0/game52.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game53.json` | `results/friston_games/R0/tmaze_learn_p0/game53.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game54.json` | `results/friston_games/R0/tmaze_learn_p0/game54.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game55.json` | `results/friston_games/R0/tmaze_learn_p0/game55.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game56.json` | `results/friston_games/R0/tmaze_learn_p0/game56.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game57.json` | `results/friston_games/R0/tmaze_learn_p0/game57.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game58.json` | `results/friston_games/R0/tmaze_learn_p0/game58.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game59.json` | `results/friston_games/R0/tmaze_learn_p0/game59.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game60.json` | `results/friston_games/R0/tmaze_learn_p0/game60.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game61.json` | `results/friston_games/R0/tmaze_learn_p0/game61.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game62.json` | `results/friston_games/R0/tmaze_learn_p0/game62.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/game63.json` | `results/friston_games/R0/tmaze_learn_p0/game63.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_p0/summary.json` | `results/friston_games/R0/tmaze_learn_p0/summary.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game00.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game00.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game01.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game01.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game02.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game02.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game03.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game03.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game04.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game04.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game05.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game05.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game06.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game06.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game07.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game07.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game08.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game08.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game09.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game09.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game10.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game10.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game11.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game11.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game12.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game12.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game13.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game13.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game14.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game14.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game15.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game15.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game16.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game16.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game17.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game17.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game18.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game18.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game19.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game19.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game20.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game20.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game21.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game21.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game22.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game22.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game23.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game23.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game24.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game24.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game25.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game25.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game26.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game26.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game27.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game27.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game28.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game28.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game29.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game29.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game30.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game30.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game31.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game31.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game32.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game32.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game33.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game33.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game34.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game34.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game35.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game35.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game36.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game36.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game37.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game37.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game38.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game38.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game39.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game39.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game40.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game40.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game41.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game41.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game42.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game42.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game43.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game43.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game44.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game44.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game45.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game45.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game46.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game46.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game47.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game47.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game48.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game48.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game49.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game49.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game50.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game50.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game51.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game51.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game52.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game52.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game53.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game53.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game54.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game54.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game55.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game55.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game56.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game56.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game57.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game57.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game58.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game58.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game59.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game59.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game60.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game60.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game61.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game61.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game62.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game62.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/game63.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game63.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_learn_soph_p0/summary.json` | `results/friston_games/R0/tmaze_learn_soph_p0/summary.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game00.json` | `results/friston_games/R0/tmaze_noig_p0/game00.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game01.json` | `results/friston_games/R0/tmaze_noig_p0/game01.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game02.json` | `results/friston_games/R0/tmaze_noig_p0/game02.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game03.json` | `results/friston_games/R0/tmaze_noig_p0/game03.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game04.json` | `results/friston_games/R0/tmaze_noig_p0/game04.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game05.json` | `results/friston_games/R0/tmaze_noig_p0/game05.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game06.json` | `results/friston_games/R0/tmaze_noig_p0/game06.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game07.json` | `results/friston_games/R0/tmaze_noig_p0/game07.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game08.json` | `results/friston_games/R0/tmaze_noig_p0/game08.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game09.json` | `results/friston_games/R0/tmaze_noig_p0/game09.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game10.json` | `results/friston_games/R0/tmaze_noig_p0/game10.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game11.json` | `results/friston_games/R0/tmaze_noig_p0/game11.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game12.json` | `results/friston_games/R0/tmaze_noig_p0/game12.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game13.json` | `results/friston_games/R0/tmaze_noig_p0/game13.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game14.json` | `results/friston_games/R0/tmaze_noig_p0/game14.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game15.json` | `results/friston_games/R0/tmaze_noig_p0/game15.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game16.json` | `results/friston_games/R0/tmaze_noig_p0/game16.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game17.json` | `results/friston_games/R0/tmaze_noig_p0/game17.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game18.json` | `results/friston_games/R0/tmaze_noig_p0/game18.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game19.json` | `results/friston_games/R0/tmaze_noig_p0/game19.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game20.json` | `results/friston_games/R0/tmaze_noig_p0/game20.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game21.json` | `results/friston_games/R0/tmaze_noig_p0/game21.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game22.json` | `results/friston_games/R0/tmaze_noig_p0/game22.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game23.json` | `results/friston_games/R0/tmaze_noig_p0/game23.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game24.json` | `results/friston_games/R0/tmaze_noig_p0/game24.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game25.json` | `results/friston_games/R0/tmaze_noig_p0/game25.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game26.json` | `results/friston_games/R0/tmaze_noig_p0/game26.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game27.json` | `results/friston_games/R0/tmaze_noig_p0/game27.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game28.json` | `results/friston_games/R0/tmaze_noig_p0/game28.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game29.json` | `results/friston_games/R0/tmaze_noig_p0/game29.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game30.json` | `results/friston_games/R0/tmaze_noig_p0/game30.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game31.json` | `results/friston_games/R0/tmaze_noig_p0/game31.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game32.json` | `results/friston_games/R0/tmaze_noig_p0/game32.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game33.json` | `results/friston_games/R0/tmaze_noig_p0/game33.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game34.json` | `results/friston_games/R0/tmaze_noig_p0/game34.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game35.json` | `results/friston_games/R0/tmaze_noig_p0/game35.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game36.json` | `results/friston_games/R0/tmaze_noig_p0/game36.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game37.json` | `results/friston_games/R0/tmaze_noig_p0/game37.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game38.json` | `results/friston_games/R0/tmaze_noig_p0/game38.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game39.json` | `results/friston_games/R0/tmaze_noig_p0/game39.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game40.json` | `results/friston_games/R0/tmaze_noig_p0/game40.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game41.json` | `results/friston_games/R0/tmaze_noig_p0/game41.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game42.json` | `results/friston_games/R0/tmaze_noig_p0/game42.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game43.json` | `results/friston_games/R0/tmaze_noig_p0/game43.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game44.json` | `results/friston_games/R0/tmaze_noig_p0/game44.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game45.json` | `results/friston_games/R0/tmaze_noig_p0/game45.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game46.json` | `results/friston_games/R0/tmaze_noig_p0/game46.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game47.json` | `results/friston_games/R0/tmaze_noig_p0/game47.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game48.json` | `results/friston_games/R0/tmaze_noig_p0/game48.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game49.json` | `results/friston_games/R0/tmaze_noig_p0/game49.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game50.json` | `results/friston_games/R0/tmaze_noig_p0/game50.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game51.json` | `results/friston_games/R0/tmaze_noig_p0/game51.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game52.json` | `results/friston_games/R0/tmaze_noig_p0/game52.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game53.json` | `results/friston_games/R0/tmaze_noig_p0/game53.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game54.json` | `results/friston_games/R0/tmaze_noig_p0/game54.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game55.json` | `results/friston_games/R0/tmaze_noig_p0/game55.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game56.json` | `results/friston_games/R0/tmaze_noig_p0/game56.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game57.json` | `results/friston_games/R0/tmaze_noig_p0/game57.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game58.json` | `results/friston_games/R0/tmaze_noig_p0/game58.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game59.json` | `results/friston_games/R0/tmaze_noig_p0/game59.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game60.json` | `results/friston_games/R0/tmaze_noig_p0/game60.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game61.json` | `results/friston_games/R0/tmaze_noig_p0/game61.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game62.json` | `results/friston_games/R0/tmaze_noig_p0/game62.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/game63.json` | `results/friston_games/R0/tmaze_noig_p0/game63.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_p0/summary.json` | `results/friston_games/R0/tmaze_noig_p0/summary.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game00.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game00.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game01.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game01.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game02.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game02.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game03.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game03.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game04.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game04.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game05.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game05.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game06.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game06.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game07.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game07.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game08.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game08.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game09.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game09.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game10.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game10.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game11.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game11.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game12.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game12.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game13.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game13.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game14.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game14.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game15.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game15.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game16.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game16.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game17.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game17.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game18.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game18.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game19.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game19.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game20.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game20.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game21.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game21.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game22.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game22.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game23.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game23.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game24.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game24.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game25.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game25.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game26.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game26.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game27.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game27.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game28.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game28.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game29.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game29.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game30.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game30.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game31.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game31.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game32.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game32.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game33.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game33.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game34.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game34.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game35.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game35.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game36.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game36.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game37.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game37.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game38.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game38.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game39.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game39.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game40.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game40.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game41.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game41.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game42.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game42.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game43.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game43.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game44.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game44.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game45.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game45.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game46.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game46.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game47.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game47.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game48.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game48.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game49.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game49.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game50.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game50.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game51.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game51.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game52.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game52.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game53.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game53.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game54.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game54.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game55.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game55.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game56.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game56.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game57.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game57.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game58.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game58.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game59.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game59.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game60.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game60.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game61.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game61.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game62.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game62.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/game63.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game63.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/friston_games/R0_agents_alone_2026-12-08/tmaze_noig_soph_p0/summary.json` | `results/friston_games/R0/tmaze_noig_soph_p0/summary.json` | `antmaze-resnet-2026-12-09` | `2356bdb` |
-| `results/split_latent_hjepa/full_metrics.csv` | `results/train_tmaze/full_metrics.csv` | `work-2026-12-11` | `fefd1ee` |
-| `results/split_latent_hjepa/map_checks_A2_newdata.json` | `results/train_tmaze/map_checks_A2_newdata.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/split_latent_hjepa/map_checks_A2_olddata.json` | `results/train_tmaze/map_checks_A2_olddata.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/split_latent_hjepa/map_checks_epoch1.json` | `results/train_tmaze/map_checks_epoch1.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/split_latent_hjepa/map_checks_final.json` | `results/train_tmaze/map_checks_final.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/split_latent_hjepa/model_walk_A_success.json` | `results/train_tmaze/model_walk_A_success.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/split_latent_hjepa/pred_split_epoch3.json` | `results/train_tmaze/pred_split_epoch3.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/split_latent_hjepa/route_CHA_both_b1_s0.json` | `results/train_tmaze/route_CHA_both_b1_s0.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/split_latent_hjepa/route_CHA_s0.json` | `results/train_tmaze/route_CHA_s0.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/split_latent_hjepa/route_h3_350_s0.json` | `results/train_tmaze/route_h3_350_s0.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/split_latent_hjepa/route_h3_350_s1.json` | `results/train_tmaze/route_h3_350_s1.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/split_latent_hjepa/route_h3_s1.json` | `results/train_tmaze/route_h3_s1.json` | `work-2026-12-11` | `fefd1ee` |
-| `results/split_latent_hjepa/smoke_metrics.csv` | `results/train_tmaze/smoke_metrics.csv` | `work-2026-12-11` | `fefd1ee` |
-| `results/three_ball_in_pointmaze/1_lab_latent_2026-12-13/edges.json` | `results/keeper/pm4_fast_direct/edges.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/1_lab_latent_2026-12-13/kernel.json` | `results/keeper/pm4_fast_direct/kernel.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/1_lab_latent_2026-12-13/legs.json` | `results/keeper/pm4_fast_direct/legs.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/1_lab_latent_2026-12-13/trials.json` | `results/keeper/pm4_fast_direct/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/2_dinov2_content_read_2026-12-14/edges.json` | `results/keeper/pm4_dino_read/edges.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/2_dinov2_content_read_2026-12-14/g1_screens.json` | `results/keeper/pm4_dino_read/g1_screens.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/2_dinov2_content_read_2026-12-14/kernel.json` | `results/keeper/pm4_dino_read/kernel.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/2_dinov2_content_read_2026-12-14/legs.json` | `results/keeper/pm4_dino_read/legs.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/2_dinov2_content_read_2026-12-14/read_check.json` | `results/keeper/pm4_dino_read/read_check.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/2_dinov2_content_read_2026-12-14/screens.json` | `results/keeper/pm4_dino_read/screens.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/2_dinov2_content_read_2026-12-14/trials.json` | `results/keeper/pm4_dino_read/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/2_dinov2_content_read_2026-12-14/walks.json` | `results/keeper/pm4_dino_read/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/3_ball_in_scene_2026-12-15/edges.json` | `results/keeper/pm4_scene_ball/edges.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/3_ball_in_scene_2026-12-15/g1_screens.json` | `results/keeper/pm4_scene_ball/g1_screens.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/3_ball_in_scene_2026-12-15/kernel.json` | `results/keeper/pm4_scene_ball/kernel.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/3_ball_in_scene_2026-12-15/legs.json` | `results/keeper/pm4_scene_ball/legs.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/3_ball_in_scene_2026-12-15/screens.json` | `results/keeper/pm4_scene_ball/screens.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/3_ball_in_scene_2026-12-15/trials.json` | `results/keeper/pm4_scene_ball/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/3_ball_in_scene_2026-12-15/viz/edge_difference_test.json` | `results/keeper/pm4_scene_ball/viz/edge_difference_test.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/3_ball_in_scene_2026-12-15/walks.json` | `results/keeper/pm4_scene_ball/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/4_shapes_in_scene_2026-12-15/edges.json` | `results/keeper/pm4_scene_shapes/edges.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/4_shapes_in_scene_2026-12-15/g1_screens.json` | `results/keeper/pm4_scene_shapes/g1_screens.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/4_shapes_in_scene_2026-12-15/kernel.json` | `results/keeper/pm4_scene_shapes/kernel.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/4_shapes_in_scene_2026-12-15/legs.json` | `results/keeper/pm4_scene_shapes/legs.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/4_shapes_in_scene_2026-12-15/screens.json` | `results/keeper/pm4_scene_shapes/screens.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/4_shapes_in_scene_2026-12-15/trials.json` | `results/keeper/pm4_scene_shapes/trials.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/4_shapes_in_scene_2026-12-15/viz/edge_difference_test.json` | `results/keeper/pm4_scene_shapes/viz/edge_difference_test.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/4_shapes_in_scene_2026-12-15/walks.json` | `results/keeper/pm4_scene_shapes/walks.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/place_split/place_split.json` | `results/keeper/place_split/place_split.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/place_split/place_split.png` | `results/keeper/place_split/place_split.png` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `results/three_ball_in_pointmaze/place_split_objects/place_split_objects.json` | `results/keeper/place_split_objects/place_split_objects.json` | `keeper-cloud-2026-12-12` | `ce18c77` |
-| `scripts/check_reproducible.py` | `scripts/check_g4.py` | `keeper-clean-repo-2026-12-12` | `40a4b52` |
-| `tests/conftest.py` | `tests/conftest.py` | `keeper-clean-repo-2026-12-12` | `40a4b52` |
-| `tests/test_event_memory.py` | `tests/test_event_memory.py` | `work-2026-12-11` | `fefd1ee` |
-| `tests/test_first_person_pointmaze.py` | `tests/test_pointmaze_ego.py` | `keeper-clean-repo-2026-12-12` | `40a4b52` |
-| `tests/test_g5_gate.py` | `tests/test_g5_gate.py` | `keeper-clean-repo-2026-12-12` | `40a4b52` |
-| `tests/test_r0_agents.py` | `tests/test_r0_agents.py` | `keeper-clean-repo-2026-12-12` | `40a4b52` |
-| `tests/test_random_objects.py` | `tests/test_random_objects.py` | `work-2026-12-11` | `fefd1ee` |
-| `tests/test_rule_memory.py` | `tests/test_rule_memory.py` | `work-2026-12-11` | `fefd1ee` |
-| `tests/test_tmaze_env.py` | `tests/test_tmaze_env.py` | `work-2026-12-11` | `fefd1ee` |
+| new path | old path | commit |
+|---|---|---|
+| `ask/environments/__init__.py` | `envs/__init__.py` | `fefd1ee` |
+| `ask/environments/ant_tmaze/__init__.py` | `envs/tmaze/__init__.py` | `fefd1ee` |
+| `ask/environments/ant_tmaze/check_cue_visibility.py` | `envs/tmaze/check_cue_visibility.py` | `fefd1ee` |
+| `ask/environments/ant_tmaze/collect.py` | `envs/tmaze/collect.py` | `fefd1ee` |
+| `ask/environments/ant_tmaze/expert.py` | `envs/tmaze/expert.py` | `fefd1ee` |
+| `ask/environments/ant_tmaze/gate_g1.py` | `envs/tmaze/gate_g1.py` | `fefd1ee` |
+| `ask/environments/ant_tmaze/merge.py` | `envs/tmaze/merge.py` | `fefd1ee` |
+| `ask/environments/ant_tmaze/sac_expert.py` | `envs/tmaze/sac_expert.py` | `fefd1ee` |
+| `ask/environments/ant_tmaze/tmaze_env.py` | `envs/tmaze/tmaze_env.py` | `fefd1ee` |
+| `ask/environments/colour_screen.py` | `system2/friston_games/colour_screen.py` | `ce18c77` |
+| `ask/environments/first_person_pointmaze/__init__.py` | `envs/pointmaze_ego/__init__.py` | `ee760c1` |
+| `ask/environments/first_person_pointmaze/world.py` | `envs/pointmaze_ego/world.py` | `ee760c1` |
+| `ask/environments/pointmaze_top_down/__init__.py` | `system2/ts_compat/__init__.py` | `ce18c77` |
+| `ask/environments/pointmaze_top_down/maze_model_mj3.py` | `system2/ts_compat/maze_model_mj3.py` | `ce18c77` |
+| `ask/environments/pointmaze_top_down/temporal-straightening_2c3c766.patch` | `scripts/runs/patches/temporal-straightening_2c3c766.patch` | `ce18c77` |
+| `ask/environments/scene_objects.py` | `system2/friston_games/scene_objects.py` | `ce18c77` |
+| `ask/metrics/map3d.py` | `tools/map3d.py` | `fefd1ee` |
+| `ask/metrics/map_checks_tmaze.py` | `tools/map_checks_tmaze.py` | `fefd1ee` |
+| `ask/metrics/pred_split_tmaze.py` | `tools/pred_split_tmaze.py` | `fefd1ee` |
+| `ask/system1/ant_walker.py` | `system2/friston_games/ant_walker.py` | `ce18c77` |
+| `ask/system1/fast_l3_cost.py` | `system2/friston_games/fast_l3_cost.py` | `ce18c77` |
+| `ask/system1/keeper_walker.py` | `system2/friston_games/keeper.py` | `ce18c77` |
+| `ask/system1/model_walk.py` | `tools/model_walk.py` | `fefd1ee` |
+| `ask/system1/pointmaze_walker.py` | `system2/friston_games/pointmaze_walker.py` | `ce18c77` |
+| `ask/system1/reflex_ttt.py` | `system2/reflex_ttt.py` | `ce18c77` |
+| `ask/system1/route_walker.py` | `system2/friston_games/route_walker.py` | `ce18c77` |
+| `ask/system2/event_memory.py` | `system2/event_memory.py` | `fefd1ee` |
+| `ask/system2/games/__init__.py` | `system2/friston_games/__init__.py` | `ce18c77` |
+| `ask/system2/games/engine.py` | `system2/friston_games/engine.py` | `ce18c77` |
+| `ask/system2/games/three_ball.py` | `system2/friston_games/three_ball.py` | `ce18c77` |
+| `ask/system2/games/tmaze.py` | `system2/friston_games/tmaze.py` | `ce18c77` |
+| `ask/system2/games/tmaze2016.py` | `system2/friston_games/tmaze2016.py` | `ce18c77` |
+| `ask/system2/games/walker.py` | `system2/friston_games/walker.py` | `ce18c77` |
+| `ask/system2/hjepa_bridge.py` | `system2/hjepa_bridge.py` | `ce18c77` |
+| `ask/system2/patterns.py` | `system2/patterns.py` | `ce18c77` |
+| `ask/system2/perception.py` | `system2/perception.py` | `fefd1ee` |
+| `ask/system2/place_graph.py` | `system2/place_graph.py` | `ce18c77` |
+| `ask/system2/play_vision.py` | `system2/play_vision.py` | `fefd1ee` |
+| `ask/system2/rgm_paper.py` | `system2/rgm_paper.py` | `ce18c77` |
+| `ask/system2/rule_memory.py` | `system2/rule_memory.py` | `fefd1ee` |
+| `ask/system2/safe_runtime.py` | `system2/safe_runtime.py` | `ce18c77` |
+| `ask/world_model/dinov2_content.py` | `encode_dino.py` | `ee760c1` |
+| `ask/world_model/hjepa_patch/ant_games/BASE_COMMIT.txt` | `hjepa_changes/BASE_COMMIT.txt` | `ce18c77` |
+| `ask/world_model/hjepa_patch/ant_games/hjepa_modified_files.patch` | `hjepa_changes/hjepa_modified_files.patch` | `ce18c77` |
+| `ask/world_model/hjepa_patch/ant_games/new_files/h_jepa/config/eval/crafter_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/eval/crafter_l3.yaml` | `ce18c77` |
+| `ask/world_model/hjepa_patch/ant_games/new_files/h_jepa/config/train/ant_hjepa_l3_l3svreg.yaml` | `hjepa_changes/new_files/h_jepa/config/train/ant_hjepa_l3_l3svreg.yaml` | `ce18c77` |
+| `ask/world_model/hjepa_patch/ant_games/new_files/h_jepa/config/train/ant_hjepa_l3_v2.yaml` | `hjepa_changes/new_files/h_jepa/config/train/ant_hjepa_l3_v2.yaml` | `ce18c77` |
+| `ask/world_model/hjepa_patch/ant_games/new_files/h_jepa/config/train/base/crafter.yaml` | `hjepa_changes/new_files/h_jepa/config/train/base/crafter.yaml` | `ce18c77` |
+| `ask/world_model/hjepa_patch/ant_games/new_files/h_jepa/config/train/crafter_ft_hjepa_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/train/crafter_ft_hjepa_l3.yaml` | `ce18c77` |
+| `ask/world_model/hjepa_patch/ant_games/new_files/h_jepa/config/train/crafter_hjepa_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/train/crafter_hjepa_l3.yaml` | `ce18c77` |
+| `ask/world_model/hjepa_patch/ant_games/new_files/h_jepa/transfer_init.py` | `hjepa_changes/new_files/h_jepa/transfer_init.py` | `ce18c77` |
+| `ask/world_model/hjepa_patch/split_latent/BASE_COMMIT.txt` | `hjepa_changes/BASE_COMMIT.txt` | `fefd1ee` |
+| `ask/world_model/hjepa_patch/split_latent/hjepa_modified_files.patch` | `hjepa_changes/hjepa_modified_files.patch` | `fefd1ee` |
+| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/eval/crafter_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/eval/crafter_l3.yaml` | `fefd1ee` |
+| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/ant_hjepa_l3_svreg.yaml` | `hjepa_changes/new_files/h_jepa/config/train/ant_hjepa_l3_svreg.yaml` | `fefd1ee` |
+| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/ant_hjepa_l3_v2.yaml` | `hjepa_changes/new_files/h_jepa/config/train/ant_hjepa_l3_v2.yaml` | `fefd1ee` |
+| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/base/crafter.yaml` | `hjepa_changes/new_files/h_jepa/config/train/base/crafter.yaml` | `fefd1ee` |
+| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/base/tmaze.yaml` | `hjepa_changes/new_files/h_jepa/config/train/base/tmaze.yaml` | `fefd1ee` |
+| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/crafter_ft_hjepa_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/train/crafter_ft_hjepa_l3.yaml` | `fefd1ee` |
+| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/crafter_hjepa_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/train/crafter_hjepa_l3.yaml` | `fefd1ee` |
+| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/tmaze_split_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/train/tmaze_split_l3.yaml` | `fefd1ee` |
+| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/tmaze_split_l3_cont.yaml` | `hjepa_changes/new_files/h_jepa/config/train/tmaze_split_l3_cont.yaml` | `fefd1ee` |
+| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/tmaze_split_l3_nogamma.yaml` | `hjepa_changes/new_files/h_jepa/config/train/tmaze_split_l3_nogamma.yaml` | `fefd1ee` |
+| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/tmaze_split_l3_seed1.yaml` | `hjepa_changes/new_files/h_jepa/config/train/tmaze_split_l3_seed1.yaml` | `fefd1ee` |
+| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/config/train/tmaze_svreg_l3.yaml` | `hjepa_changes/new_files/h_jepa/config/train/tmaze_svreg_l3.yaml` | `fefd1ee` |
+| `ask/world_model/hjepa_patch/split_latent/new_files/h_jepa/transfer_init.py` | `hjepa_changes/new_files/h_jepa/transfer_init.py` | `fefd1ee` |
+| `ask/world_model/slow_svreg.py` | `system2/slow_svreg.py` | `5b9e984` |
+| `checkpoints/ant_fast_walking_head/fast_l3_D384_lam30.pt` | `checkpoints/tmaze_colour/fast_l3_D384_lam30.pt` | `ce18c77` |
+| `checkpoints/first_person_geometry_head/paper_resnet128_lam10_fp16.pt` | `checkpoints/pointmaze_split/paper_resnet128_lam10_fp16.pt` | `ee760c1` |
+| `checkpoints/pointmaze_top_down_levels/fast_K1_D384_lam30.pt` | `checkpoints/ts_levels/fast_K1_D384_lam30.pt` | `ce18c77` |
+| `checkpoints/pointmaze_top_down_levels/slow_K4_D384_lam30.pt` | `checkpoints/ts_levels/slow_K4_D384_lam30.pt` | `ce18c77` |
+| `experiments/ant_fast_walking_head/build_z3_seqs.py` | `experiments/tmaze_colour/build_z3_seqs.py` | `ce18c77` |
+| `experiments/ant_fast_walking_head/play_colour.py` | `experiments/tmaze_colour/play_colour.py` | `ce18c77` |
+| `experiments/ant_fast_walking_head/train_fast_l3.py` | `experiments/tmaze_colour/train_fast_l3.py` | `ce18c77` |
+| `experiments/ant_fast_walking_head/walk_fast.py` | `experiments/tmaze_colour/walk_fast.py` | `ce18c77` |
+| `experiments/first_person_pointmaze/check_coverage.py` | `experiments/pointmaze_ego/check_coverage.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/check_hidden_food.py` | `experiments/pointmaze_ego/check_hidden_food.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/collect.py` | `experiments/pointmaze_ego/collect.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/cpu_run.py` | `scripts/runs/cpu_run.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/diagnose_split.py` | `experiments/pointmaze_ego/diagnose_split.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/dino_what.py` | `experiments/pointmaze_ego/dino_what.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/dino_what_matched.py` | `experiments/pointmaze_ego/dino_what_matched.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/encode_food_banks.py` | `scripts/runs/encode_food_banks.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/encode_patches.py` | `experiments/pointmaze_ego/encode_patches.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/eval_split.py` | `experiments/pointmaze_ego/eval_split.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/eval_split_lab.py` | `experiments/pointmaze_ego/eval_split_lab.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/fingerprint_data.py` | `scripts/runs/fingerprint_data.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/food_game.py` | `experiments/pointmaze_ego/food_game.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/food_game_plan.py` | `experiments/pointmaze_ego/food_game_plan.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/game_split3d.py` | `scripts/runs/game_split3d.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/game_split3d_template.html` | `scripts/runs/game_split3d_template.html` | `ee760c1` |
+| `experiments/first_person_pointmaze/pca3.py` | `experiments/pointmaze_ego/pca3.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/replay3d.py` | `scripts/runs/replay3d.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/train_paper_alone.py` | `experiments/pointmaze_ego/train_paper_alone.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/train_split.py` | `experiments/pointmaze_ego/train_split.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/train_split_lab.py` | `experiments/pointmaze_ego/train_split_lab.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/train_split_paper.py` | `experiments/pointmaze_ego/train_split_paper.py` | `ee760c1` |
+| `experiments/first_person_pointmaze/write_split_report.py` | `experiments/pointmaze_ego/write_split_report.py` | `ee760c1` |
+| `experiments/friston_games/build_replay_page.py` | `experiments/friston_games/build_replay_page.py` | `ce18c77` |
+| `experiments/friston_games/gate_g5_tmaze.py` | `system2/gate_g5_tmaze.py` | `fefd1ee` |
+| `experiments/friston_games/play_game.py` | `experiments/friston_games/play_on_ant.py` | `ce18c77` |
+| `experiments/friston_games/replay_template.html` | `experiments/friston_games/replay_template.html` | `ce18c77` |
+| `experiments/friston_games/run_agents.py` | `experiments/friston_games/run_agents.py` | `ce18c77` |
+| `experiments/friston_games/walk_test.py` | `experiments/friston_games/walk_test.py` | `ce18c77` |
+| `experiments/pointmaze_top_down/dream_maps.py` | `experiments/pointmaze_ts/dream_maps.py` | `ce18c77` |
+| `experiments/pointmaze_top_down/encode_split.py` | `experiments/pointmaze_ts/encode_split.py` | `ce18c77` |
+| `experiments/pointmaze_top_down/eval_s2.py` | `experiments/pointmaze_ts/eval_s2.py` | `ce18c77` |
+| `experiments/pointmaze_top_down/many_mazes.py` | `experiments/pointmaze_ts/many_mazes.py` | `ce18c77` |
+| `experiments/pointmaze_top_down/mazes.py` | `experiments/pointmaze_ts/mazes.py` | `ce18c77` |
+| `experiments/pointmaze_top_down/play_world.py` | `experiments/pointmaze_ts/play_world.py` | `ce18c77` |
+| `experiments/pointmaze_top_down/summarize_s2.py` | `experiments/pointmaze_ts/summarize_s2.py` | `ce18c77` |
+| `experiments/pointmaze_top_down/train_levels.py` | `experiments/pointmaze_ts/train_levels.py` | `ce18c77` |
+| `experiments/pointmaze_top_down/ts_world.py` | `experiments/pointmaze_ts/ts_world.py` | `ce18c77` |
+| `experiments/push_t_world_model/check_env.py` | `experiments/pusht/check_env.py` | `5b9e984` |
+| `experiments/push_t_world_model/check_world_model.py` | `experiments/pusht/check_world_model.py` | `5b9e984` |
+| `experiments/push_t_world_model/data.py` | `experiments/pusht/data.py` | `5b9e984` |
+| `experiments/push_t_world_model/plan.py` | `experiments/pusht/plan.py` | `5b9e984` |
+| `experiments/push_t_world_model/train_geometry.py` | `experiments/pusht/train_geometry.py` | `5b9e984` |
+| `experiments/push_t_world_model/world_model.py` | `experiments/pusht/world_model.py` | `5b9e984` |
+| `experiments/split_latent_hjepa/capped.py` | `tools/capped.py` | `fefd1ee` |
+| `experiments/split_latent_hjepa/ram_guard.py` | `tools/ram_guard.py` | `fefd1ee` |
+| `experiments/split_latent_hjepa/setup_hjepa.ps1` | `tools/setup_hjepa.ps1` | `fefd1ee` |
+| `experiments/split_latent_hjepa/train_tmaze.ps1` | `tools/train_tmaze.ps1` | `fefd1ee` |
+| `experiments/three_ball_in_pointmaze/check_dino_read.py` | `experiments/keeper_cloud/check_dino_read.py` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/check_scene_read.py` | `experiments/keeper_cloud/scene_read_test.py` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/encode_screens.py` | `experiments/keeper_cloud/encode_screens.py` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/game3d_template.html` | `experiments/keeper_cloud/game3d_template.html` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/game_scene_3d.py` | `experiments/keeper_cloud/game_scene_3d.py` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/latent_3d.py` | `experiments/keeper_cloud/latent_3d.py` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/latent_3d_play.py` | `experiments/keeper_cloud/latent_3d_play.py` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/latent_graph_viz.py` | `experiments/keeper_cloud/latent_graph_viz.py` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/latent_map_cols.py` | `experiments/keeper_cloud/latent_map_cols.py` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/objects3d_template.html` | `experiments/keeper_cloud/objects3d_template.html` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/place_split.py` | `experiments/keeper_cloud/place_split.py` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/place_split_3d.py` | `experiments/keeper_cloud/place_split_3d.py` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/place_split_objects.py` | `experiments/keeper_cloud/place_split_objects.py` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/place_split_objects_3d.py` | `experiments/keeper_cloud/place_split_objects_3d.py` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/replay_pm.py` | `experiments/keeper_cloud/replay_pm.py` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/replay_pm4.py` | `experiments/keeper_cloud/replay_pm4.py` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/run_game.sh` | `experiments/keeper_cloud/run_pm4.sh` | `ce18c77` |
+| `experiments/three_ball_in_pointmaze/split3d_template.html` | `experiments/keeper_cloud/split3d_template.html` | `ce18c77` |
+| `mistakes_and_noise/antmaze_joint_resnet/plan_ant_joint.py` | `experiments/antmaze/joint/plan_ant_joint.py` | `2356bdb` |
+| `mistakes_and_noise/antmaze_joint_resnet/results/j_smoke.json` | `results/antmaze/joint/j_smoke.json` | `2356bdb` |
+| `mistakes_and_noise/antmaze_joint_resnet/results/j_svreg_s0.json` | `results/antmaze/joint/j_svreg_s0.json` | `2356bdb` |
+| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_flat_s42/chunks/tasks_000-010.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_flat_s42/chunks/tasks_000-010.json` | `2356bdb` |
+| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_flat_s42/planning_compute.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_flat_s42/planning_compute.json` | `2356bdb` |
+| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_000-010.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_000-010.json` | `2356bdb` |
+| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_010-020.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_010-020.json` | `2356bdb` |
+| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_020-030.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_020-030.json` | `2356bdb` |
+| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_030-040.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_030-040.json` | `2356bdb` |
+| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_040-050.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s42/chunks/tasks_040-050.json` | `2356bdb` |
+| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s42/planning_compute.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s42/planning_compute.json` | `2356bdb` |
+| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s900/chunks/tasks_000-002.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s900/chunks/tasks_000-002.json` | `2356bdb` |
+| `mistakes_and_noise/antmaze_joint_resnet/results/plan_j_svreg_s0_ant_l3_s900/planning_compute.json` | `results/antmaze/joint/plan_j_svreg_s0_ant_l3_s900/planning_compute.json` | `2356bdb` |
+| `mistakes_and_noise/antmaze_joint_resnet/train_ant_joint.py` | `experiments/antmaze/joint/train_ant_joint.py` | `2356bdb` |
+| `mistakes_and_noise/colour_screen_game/gate_g5_colour.py` | `system2/gate_g5_colour.py` | `fefd1ee` |
+| `mistakes_and_noise/colour_screen_game/make_walk_replay.py` | `experiments/tmaze_colour/make_walk_replay.py` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/check/screen_check.json` | `results/tmaze_colour/check/screen_check.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/check_flash/screen_check.json` | `results/tmaze_colour/check_flash/screen_check.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/known/screen_check.json` | `results/tmaze_colour/known/screen_check.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/known/trials.json` | `results/tmaze_colour/known/trials.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/known/walks.json` | `results/tmaze_colour/known/walks.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/known_crashed_t5/screen_check.json` | `results/tmaze_colour/known_crashed_t5/screen_check.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/known_crashed_t5/trials.json` | `results/tmaze_colour/known_crashed_t5/trials.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/known_crashed_t5/walks.json` | `results/tmaze_colour/known_crashed_t5/walks.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/known_svreg/screen_check.json` | `results/tmaze_colour/known_svreg/screen_check.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/known_svreg/trials.json` | `results/tmaze_colour/known_svreg/trials.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/known_svreg/walks.json` | `results/tmaze_colour/known_svreg/walks.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/learn_soph_fast6k/screen_check.json` | `results/tmaze_colour/learn_soph_fast6k/screen_check.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/learn_soph_fast6k/trials.json` | `results/tmaze_colour/learn_soph_fast6k/trials.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/learn_soph_fast6k/walks.json` | `results/tmaze_colour/learn_soph_fast6k/walks.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/learn_soph_hjepa_cells/screen_check.json` | `results/tmaze_colour/learn_soph_hjepa_cells/screen_check.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/learn_soph_hjepa_cells/trials.json` | `results/tmaze_colour/learn_soph_hjepa_cells/trials.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/learn_soph_hjepa_cells/walks.json` | `results/tmaze_colour/learn_soph_hjepa_cells/walks.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/learn_soph_hjepa_stuck/screen_check.json` | `results/tmaze_colour/learn_soph_hjepa_stuck/screen_check.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/learn_soph_hjepa_stuck/trials.json` | `results/tmaze_colour/learn_soph_hjepa_stuck/trials.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/learn_soph_hjepa_stuck/walks.json` | `results/tmaze_colour/learn_soph_hjepa_stuck/walks.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/learn_soph_svreg_stopped_t2/screen_check.json` | `results/tmaze_colour/learn_soph_svreg_stopped_t2/screen_check.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/learn_soph_svreg_stopped_t2/trials.json` | `results/tmaze_colour/learn_soph_svreg_stopped_t2/trials.json` | `ce18c77` |
+| `mistakes_and_noise/colour_screen_game/runs/learn_soph_svreg_stopped_t2/walks.json` | `results/tmaze_colour/learn_soph_svreg_stopped_t2/walks.json` | `ce18c77` |
+| `mistakes_and_noise/first_food_game_violet_block/game1.mp4` | `results/pointmaze_ego/food_game/game1.mp4` | `ee760c1` |
+| `mistakes_and_noise/first_food_game_violet_block/results.json` | `results/pointmaze_ego/food_game/results.json` | `ee760c1` |
+| `mistakes_and_noise/food_game_resnet128_stopped_after_5_games/results.json` | `results/pointmaze_ego/food_game_resnet128/results.json` | `ee760c1` |
+| `mistakes_and_noise/three_ball_64_places/pm_threeball_dev/edge_difference_test.json` | `results/keeper/pm_threeball_dev/edge_difference_test.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_64_places/pm_threeball_dev/g1_screens.json` | `results/keeper/pm_threeball_dev/g1_screens.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_64_places/pm_threeball_dev/legs.json` | `results/keeper/pm_threeball_dev/legs.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_64_places/pm_threeball_dev/screens.json` | `results/keeper/pm_threeball_dev/screens.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_64_places/pm_threeball_dev/trials.json` | `results/keeper/pm_threeball_dev/trials.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_64_places/pm_threeball_dev/walks.json` | `results/keeper/pm_threeball_dev/walks.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_64_places/pm_threeball_l1/legs.json` | `results/keeper/pm_threeball_l1/legs.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_64_places/pm_threeball_l1/screens.json` | `results/keeper/pm_threeball_l1/screens.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_64_places/pm_threeball_l1/trials.json` | `results/keeper/pm_threeball_l1/trials.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_64_places/pm_threeball_l1/walks.json` | `results/keeper/pm_threeball_l1/walks.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_64_places/replay_dec8.py` | `experiments/keeper_cloud/replay_dec8.py` | `ce18c77` |
+| `mistakes_and_noise/three_ball_64_places/run_dev_on_ant_cpu.sh` | `experiments/keeper_cloud/run_dev.sh` | `ce18c77` |
+| `mistakes_and_noise/three_ball_64_places/run_pm.sh` | `experiments/keeper_cloud/run_pm.sh` | `ce18c77` |
+| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball/edges.json` | `results/keeper/pm4_threeball/edges.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball/g1_screens.json` | `results/keeper/pm4_threeball/g1_screens.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball/kernel.json` | `results/keeper/pm4_threeball/kernel.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball/legs.json` | `results/keeper/pm4_threeball/legs.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball/screens.json` | `results/keeper/pm4_threeball/screens.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball/trials.json` | `results/keeper/pm4_threeball/trials.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball/walks.json` | `results/keeper/pm4_threeball/walks.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball_colour/edges.json` | `results/keeper/pm4_threeball_colour/edges.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball_colour/g1_screens.json` | `results/keeper/pm4_threeball_colour/g1_screens.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball_colour/kernel.json` | `results/keeper/pm4_threeball_colour/kernel.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball_colour/legs.json` | `results/keeper/pm4_threeball_colour/legs.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball_colour/screens.json` | `results/keeper/pm4_threeball_colour/screens.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball_colour/trials.json` | `results/keeper/pm4_threeball_colour/trials.json` | `ce18c77` |
+| `mistakes_and_noise/three_ball_first_4_place_runs/pm4_threeball_colour/walks.json` | `results/keeper/pm4_threeball_colour/walks.json` | `ce18c77` |
+| `results/ant_fast_walking_head/fast_l3.json` | `results/tmaze_colour/fast_l3.json` | `ce18c77` |
+| `results/ant_fast_walking_head/fast_l3_30k.json` | `results/tmaze_colour/fast_l3_30k.json` | `ce18c77` |
+| `results/ant_fast_walking_head/fast_l3_6k.json` | `results/tmaze_colour/fast_l3_6k.json` | `ce18c77` |
+| `results/ant_fast_walking_head/fast_l3_D384_lam30.json` | `results/tmaze_colour/fast_l3_D384_lam30.json` | `ce18c77` |
+| `results/ant_fast_walking_head/slow_l3_D384_lam30_top10.json` | `results/tmaze_colour/slow_l3_D384_lam30_top10.json` | `ce18c77` |
+| `results/ant_fast_walking_head/walks_cells_smoke/walks.json` | `results/tmaze_colour/walks_cells_smoke/walks.json` | `ce18c77` |
+| `results/ant_fast_walking_head/walks_fast/walks.json` | `results/tmaze_colour/walks_fast/walks.json` | `ce18c77` |
+| `results/ant_fast_walking_head/walks_fast_smoke/walks.json` | `results/tmaze_colour/walks_fast_smoke/walks.json` | `ce18c77` |
+| `results/ant_fast_walking_head/walks_hjepa/walks.json` | `results/tmaze_colour/walks_hjepa/walks.json` | `ce18c77` |
+| `results/ant_fast_walking_head/walks_l3svreg_long/walks.json` | `results/tmaze_colour/walks_l3svreg_long/walks.json` | `ce18c77` |
+| `results/ant_fast_walking_head/walks_l3svreg_one/walks.json` | `results/tmaze_colour/walks_l3svreg_one/walks.json` | `ce18c77` |
+| `results/first_person_pointmaze/content_geometry_heads/diagnose.json` | `results/pointmaze_ego/split/diagnose.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/dino_what.json` | `results/pointmaze_ego/split/dino_what.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/dino_what_matched.json` | `results/pointmaze_ego/split/dino_what_matched.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/lab_sv10.json` | `results/pointmaze_ego/split/lab_sv10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/lab_sv10_final.json` | `results/pointmaze_ego/split/lab_sv10_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/labcode_slow_lam10.json` | `results/pointmaze_ego/split/labcode_slow_lam10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/labcode_slow_lam10_final.json` | `results/pointmaze_ego/split/labcode_slow_lam10_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/labkl_sv10.json` | `results/pointmaze_ego/split/labkl_sv10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/med_sig_lam1.json` | `results/pointmaze_ego/split/med_sig_lam1.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/med_sig_lam10.json` | `results/pointmaze_ego/split/med_sig_lam10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/med_slow_lam10.json` | `results/pointmaze_ego/split/med_slow_lam10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/med_slow_lam10_final.json` | `results/pointmaze_ego/split/med_slow_lam10_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paper_dino128_lam10.json` | `results/pointmaze_ego/split/paper_dino128_lam10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paper_dino384_lam10.json` | `results/pointmaze_ego/split/paper_dino384_lam10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paper_dinotf128_lam10.json` | `results/pointmaze_ego/split/paper_dinotf128_lam10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paper_dinotf64_lam10.json` | `results/pointmaze_ego/split/paper_dinotf64_lam10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paper_resnet128_lam10.json` | `results/pointmaze_ego/split/paper_resnet128_lam10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paper_sig_lam10.json` | `results/pointmaze_ego/split/paper_sig_lam10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paper_sig_lam100.json` | `results/pointmaze_ego/split/paper_sig_lam100.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paper_sig_lam10_final.json` | `results/pointmaze_ego/split/paper_sig_lam10_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paper_slow_lam10.json` | `results/pointmaze_ego/split/paper_slow_lam10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paper_slow_lam10_final.json` | `results/pointmaze_ego/split/paper_slow_lam10_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paperkl_sv10.json` | `results/pointmaze_ego/split/paperkl_sv10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paperkl_sv100.json` | `results/pointmaze_ego/split/paperkl_sv100.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paperkl_sv100_final.json` | `results/pointmaze_ego/split/paperkl_sv100_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paperkl_sv10_final.json` | `results/pointmaze_ego/split/paperkl_sv10_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paperkl_sv30.json` | `results/pointmaze_ego/split/paperkl_sv30.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/paperkl_sv30_final.json` | `results/pointmaze_ego/split/paperkl_sv30_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/smoke_sv10.json` | `results/pointmaze_ego/split/smoke_sv10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/split_sv10.json` | `results/pointmaze_ego/split/split_sv10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/split_sv100.json` | `results/pointmaze_ego/split/split_sv100.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/split_sv100_final.json` | `results/pointmaze_ego/split/split_sv100_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/split_sv10_final.json` | `results/pointmaze_ego/split/split_sv10_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/split_sv30.json` | `results/pointmaze_ego/split/split_sv30.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/split_sv30_final.json` | `results/pointmaze_ego/split/split_sv30_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/theirs_dino_lam1.json` | `results/pointmaze_ego/split/theirs_dino_lam1.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/theirs_dino_lam1_final.json` | `results/pointmaze_ego/split/theirs_dino_lam1_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/theirs_dino_mix_lam1.json` | `results/pointmaze_ego/split/theirs_dino_mix_lam1.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/theirs_slow_lam1.json` | `results/pointmaze_ego/split/theirs_slow_lam1.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/theirs_slow_lam10.json` | `results/pointmaze_ego/split/theirs_slow_lam10.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/theirs_slow_lam10_final.json` | `results/pointmaze_ego/split/theirs_slow_lam10_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/theirs_slow_lam1_final.json` | `results/pointmaze_ego/split/theirs_slow_lam1_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/where128_15dec_lam1.json` | `results/pointmaze_ego/split/where128_15dec_lam1.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/where128_15dec_lam1_final.json` | `results/pointmaze_ego/split/where128_15dec_lam1_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/where384_15dec_lam1.json` | `results/pointmaze_ego/split/where384_15dec_lam1.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/where384_15dec_lam1_final.json` | `results/pointmaze_ego/split/where384_15dec_lam1_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/where_lam0.1.json` | `results/pointmaze_ego/split/where_lam0.1.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/where_lam1.json` | `results/pointmaze_ego/split/where_lam1.json` | `ee760c1` |
+| `results/first_person_pointmaze/content_geometry_heads/where_lam1_final.json` | `results/pointmaze_ego/split/where_lam1_final.json` | `ee760c1` |
+| `results/first_person_pointmaze/coverage/coverage.json` | `results/pointmaze_ego/test300/coverage.json` | `ee760c1` |
+| `results/first_person_pointmaze/coverage/coverage.png` | `results/pointmaze_ego/test300/coverage.png` | `ee760c1` |
+| `results/first_person_pointmaze/coverage/sheet.png` | `results/pointmaze_ego/test300/sheet.png` | `ee760c1` |
+| `results/first_person_pointmaze/food_game_1_white_block/game1.mp4` | `results/pointmaze_ego/food_game_white/game1.mp4` | `ee760c1` |
+| `results/first_person_pointmaze/food_game_1_white_block/results.json` | `results/pointmaze_ego/food_game_white/results.json` | `ee760c1` |
+| `results/first_person_pointmaze/food_game_2_white_pyramid/game1.mp4` | `results/pointmaze_ego/food_game_pyramid/game1.mp4` | `ee760c1` |
+| `results/first_person_pointmaze/food_game_2_white_pyramid/results.json` | `results/pointmaze_ego/food_game_pyramid/results.json` | `ee760c1` |
+| `results/first_person_pointmaze/food_game_3_resnet_geometry/game1.mp4` | `results/pointmaze_ego/food_game_resnet128_show/game1.mp4` | `ee760c1` |
+| `results/first_person_pointmaze/food_game_3_resnet_geometry/game2.mp4` | `results/pointmaze_ego/food_game_resnet128_show/game2.mp4` | `ee760c1` |
+| `results/first_person_pointmaze/food_game_3_resnet_geometry/results.json` | `results/pointmaze_ego/food_game_resnet128_show/results.json` | `ee760c1` |
+| `results/first_person_pointmaze/food_game_4_white_column/game1.mp4` | `results/pointmaze_ego/food_game_resnet128_column_cuelow/game1.mp4` | `ee760c1` |
+| `results/first_person_pointmaze/food_game_4_white_column/results.json` | `results/pointmaze_ego/food_game_resnet128_column_cuelow/results.json` | `ee760c1` |
+| `results/first_person_pointmaze/food_game_5_flag_cheese/game1.mp4` | `results/pointmaze_ego/food_game_assist_flag/game1.mp4` | `ee760c1` |
+| `results/first_person_pointmaze/food_game_5_flag_cheese/results.json` | `results/pointmaze_ego/food_game_assist_flag/results.json` | `ee760c1` |
+| `results/first_person_pointmaze/geometry_map_resnet128/maps_3d.html` | `results/pointmaze_ego/maps_15dec_paper_recipe/maps_3d.html` | `ee760c1` |
+| `results/first_person_pointmaze/geometry_map_resnet128/maps_paper_view.png` | `results/pointmaze_ego/maps_15dec_paper_recipe/maps_paper_view.png` | `ee760c1` |
+| `results/first_person_pointmaze/views/coverage.json` | `results/pointmaze_ego/view224/coverage.json` | `ee760c1` |
+| `results/first_person_pointmaze/views/coverage.png` | `results/pointmaze_ego/view224/coverage.png` | `ee760c1` |
+| `results/first_person_pointmaze/views/sheet.png` | `results/pointmaze_ego/view224/sheet.png` | `ee760c1` |
+| `results/friston_games/G5_ant_camera_gate/colour_perfect/game00.json` | `results/friston_games/G5/colour_perfect/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/colour_perfect/game01.json` | `results/friston_games/G5/colour_perfect/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/colour_perfect/game02.json` | `results/friston_games/G5/colour_perfect/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/colour_perfect/game03.json` | `results/friston_games/G5/colour_perfect/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/colour_perfect/game04.json` | `results/friston_games/G5/colour_perfect/game04.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/colour_perfect/game05.json` | `results/friston_games/G5/colour_perfect/game05.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/colour_perfect/game06.json` | `results/friston_games/G5/colour_perfect/game06.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/colour_perfect/game07.json` | `results/friston_games/G5/colour_perfect/game07.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/colour_perfect/summary.json` | `results/friston_games/G5/colour_perfect/summary.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/summary.json` | `results/friston_games/G5/perfect/summary.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze2016/fig4/game00.json` | `results/friston_games/G5/perfect/tmaze2016/fig4/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze2016/fig4/game01.json` | `results/friston_games/G5/perfect/tmaze2016/fig4/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze2016/fig4/game02.json` | `results/friston_games/G5/perfect/tmaze2016/fig4/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze2016/fig4/game03.json` | `results/friston_games/G5/perfect/tmaze2016/fig4/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze2016/random/game00.json` | `results/friston_games/G5/perfect/tmaze2016/random/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze2016/random/game01.json` | `results/friston_games/G5/perfect/tmaze2016/random/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze2016/random/game02.json` | `results/friston_games/G5/perfect/tmaze2016/random/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze2016/random/game03.json` | `results/friston_games/G5/perfect/tmaze2016/random/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze2016/reversal/game00.json` | `results/friston_games/G5/perfect/tmaze2016/reversal/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze2016/reversal/game01.json` | `results/friston_games/G5/perfect/tmaze2016/reversal/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze2016/reversal/game02.json` | `results/friston_games/G5/perfect/tmaze2016/reversal/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze2016/reversal/game03.json` | `results/friston_games/G5/perfect/tmaze2016/reversal/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_known/fig4/game00.json` | `results/friston_games/G5/perfect/tmaze_known/fig4/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_known/fig4/game01.json` | `results/friston_games/G5/perfect/tmaze_known/fig4/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_known/fig4/game02.json` | `results/friston_games/G5/perfect/tmaze_known/fig4/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_known/fig4/game03.json` | `results/friston_games/G5/perfect/tmaze_known/fig4/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_known/random/game00.json` | `results/friston_games/G5/perfect/tmaze_known/random/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_known/random/game01.json` | `results/friston_games/G5/perfect/tmaze_known/random/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_known/random/game02.json` | `results/friston_games/G5/perfect/tmaze_known/random/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_known/random/game03.json` | `results/friston_games/G5/perfect/tmaze_known/random/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_known/reversal/game00.json` | `results/friston_games/G5/perfect/tmaze_known/reversal/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_known/reversal/game01.json` | `results/friston_games/G5/perfect/tmaze_known/reversal/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_known/reversal/game02.json` | `results/friston_games/G5/perfect/tmaze_known/reversal/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_known/reversal/game03.json` | `results/friston_games/G5/perfect/tmaze_known/reversal/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn/fig4/game00.json` | `results/friston_games/G5/perfect/tmaze_learn/fig4/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn/fig4/game01.json` | `results/friston_games/G5/perfect/tmaze_learn/fig4/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn/fig4/game02.json` | `results/friston_games/G5/perfect/tmaze_learn/fig4/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn/fig4/game03.json` | `results/friston_games/G5/perfect/tmaze_learn/fig4/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn/random/game00.json` | `results/friston_games/G5/perfect/tmaze_learn/random/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn/random/game01.json` | `results/friston_games/G5/perfect/tmaze_learn/random/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn/random/game02.json` | `results/friston_games/G5/perfect/tmaze_learn/random/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn/random/game03.json` | `results/friston_games/G5/perfect/tmaze_learn/random/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn/reversal/game00.json` | `results/friston_games/G5/perfect/tmaze_learn/reversal/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn/reversal/game01.json` | `results/friston_games/G5/perfect/tmaze_learn/reversal/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn/reversal/game02.json` | `results/friston_games/G5/perfect/tmaze_learn/reversal/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn/reversal/game03.json` | `results/friston_games/G5/perfect/tmaze_learn/reversal/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn_soph/fig4/game00.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/fig4/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn_soph/fig4/game01.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/fig4/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn_soph/fig4/game02.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/fig4/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn_soph/fig4/game03.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/fig4/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn_soph/random/game00.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/random/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn_soph/random/game01.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/random/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn_soph/random/game02.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/random/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn_soph/random/game03.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/random/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn_soph/reversal/game00.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/reversal/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn_soph/reversal/game01.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/reversal/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn_soph/reversal/game02.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/reversal/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect/tmaze_learn_soph/reversal/game03.json` | `results/friston_games/G5/perfect/tmaze_learn_soph/reversal/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/summary.json` | `results/friston_games/G5/perfect_r0/summary.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game00.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game01.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game02.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game03.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game04.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game04.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game05.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game05.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game06.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game06.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game07.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game07.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game08.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game08.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game09.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game09.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game10.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game10.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game11.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game11.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game12.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game12.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game13.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game13.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game14.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game14.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game15.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game15.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game16.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game16.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game17.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game17.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game18.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game18.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game19.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game19.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game20.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game20.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game21.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game21.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game22.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game22.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game23.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game23.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game24.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game24.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game25.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game25.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game26.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game26.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game27.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game27.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game28.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game28.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game29.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game29.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game30.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game30.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game31.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game31.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game32.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game32.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game33.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game33.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game34.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game34.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game35.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game35.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game36.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game36.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game37.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game37.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game38.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game38.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game39.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game39.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game40.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game40.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game41.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game41.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game42.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game42.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game43.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game43.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game44.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game44.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game45.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game45.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game46.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game46.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game47.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game47.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game48.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game48.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game49.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game49.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game50.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game50.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game51.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game51.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game52.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game52.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game53.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game53.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game54.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game54.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game55.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game55.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game56.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game56.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game57.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game57.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game58.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game58.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game59.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game59.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game60.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game60.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game61.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game61.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game62.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game62.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_known/r0/game63.json` | `results/friston_games/G5/perfect_r0/tmaze_known/r0/game63.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game00.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game01.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game02.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game03.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game04.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game04.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game05.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game05.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game06.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game06.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game07.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game07.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game08.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game08.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game09.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game09.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game10.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game10.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game11.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game11.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game12.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game12.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game13.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game13.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game14.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game14.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game15.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game15.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game16.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game16.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game17.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game17.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game18.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game18.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game19.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game19.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game20.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game20.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game21.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game21.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game22.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game22.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game23.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game23.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game24.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game24.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game25.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game25.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game26.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game26.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game27.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game27.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game28.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game28.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game29.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game29.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game30.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game30.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game31.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game31.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game32.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game32.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game33.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game33.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game34.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game34.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game35.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game35.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game36.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game36.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game37.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game37.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game38.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game38.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game39.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game39.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game40.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game40.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game41.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game41.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game42.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game42.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game43.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game43.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game44.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game44.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game45.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game45.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game46.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game46.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game47.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game47.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game48.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game48.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game49.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game49.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game50.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game50.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game51.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game51.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game52.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game52.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game53.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game53.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game54.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game54.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game55.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game55.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game56.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game56.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game57.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game57.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game58.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game58.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game59.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game59.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game60.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game60.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game61.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game61.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game62.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game62.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn/r0/game63.json` | `results/friston_games/G5/perfect_r0/tmaze_learn/r0/game63.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game00.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game00.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game01.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game01.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game02.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game02.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game03.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game03.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game04.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game04.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game05.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game05.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game06.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game06.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game07.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game07.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game08.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game08.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game09.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game09.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game10.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game10.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game11.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game11.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game12.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game12.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game13.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game13.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game14.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game14.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game15.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game15.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game16.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game16.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game17.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game17.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game18.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game18.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game19.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game19.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game20.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game20.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game21.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game21.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game22.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game22.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game23.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game23.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game24.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game24.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game25.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game25.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game26.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game26.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game27.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game27.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game28.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game28.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game29.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game29.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game30.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game30.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game31.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game31.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game32.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game32.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game33.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game33.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game34.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game34.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game35.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game35.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game36.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game36.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game37.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game37.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game38.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game38.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game39.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game39.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game40.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game40.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game41.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game41.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game42.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game42.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game43.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game43.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game44.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game44.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game45.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game45.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game46.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game46.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game47.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game47.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game48.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game48.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game49.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game49.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game50.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game50.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game51.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game51.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game52.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game52.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game53.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game53.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game54.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game54.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game55.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game55.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game56.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game56.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game57.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game57.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game58.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game58.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game59.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game59.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game60.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game60.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game61.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game61.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game62.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game62.json` | `fefd1ee` |
+| `results/friston_games/G5_ant_camera_gate/perfect_r0/tmaze_learn_soph/r0/game63.json` | `results/friston_games/G5/perfect_r0/tmaze_learn_soph/r0/game63.json` | `fefd1ee` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game00.json` | `results/friston_games/R0/threeball_full_p0/game00.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game01.json` | `results/friston_games/R0/threeball_full_p0/game01.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game02.json` | `results/friston_games/R0/threeball_full_p0/game02.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game03.json` | `results/friston_games/R0/threeball_full_p0/game03.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game04.json` | `results/friston_games/R0/threeball_full_p0/game04.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game05.json` | `results/friston_games/R0/threeball_full_p0/game05.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game06.json` | `results/friston_games/R0/threeball_full_p0/game06.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game07.json` | `results/friston_games/R0/threeball_full_p0/game07.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game08.json` | `results/friston_games/R0/threeball_full_p0/game08.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game09.json` | `results/friston_games/R0/threeball_full_p0/game09.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game10.json` | `results/friston_games/R0/threeball_full_p0/game10.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game11.json` | `results/friston_games/R0/threeball_full_p0/game11.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game12.json` | `results/friston_games/R0/threeball_full_p0/game12.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game13.json` | `results/friston_games/R0/threeball_full_p0/game13.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game14.json` | `results/friston_games/R0/threeball_full_p0/game14.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game15.json` | `results/friston_games/R0/threeball_full_p0/game15.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game16.json` | `results/friston_games/R0/threeball_full_p0/game16.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game17.json` | `results/friston_games/R0/threeball_full_p0/game17.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game18.json` | `results/friston_games/R0/threeball_full_p0/game18.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game19.json` | `results/friston_games/R0/threeball_full_p0/game19.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game20.json` | `results/friston_games/R0/threeball_full_p0/game20.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game21.json` | `results/friston_games/R0/threeball_full_p0/game21.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game22.json` | `results/friston_games/R0/threeball_full_p0/game22.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game23.json` | `results/friston_games/R0/threeball_full_p0/game23.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game24.json` | `results/friston_games/R0/threeball_full_p0/game24.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game25.json` | `results/friston_games/R0/threeball_full_p0/game25.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game26.json` | `results/friston_games/R0/threeball_full_p0/game26.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game27.json` | `results/friston_games/R0/threeball_full_p0/game27.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game28.json` | `results/friston_games/R0/threeball_full_p0/game28.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game29.json` | `results/friston_games/R0/threeball_full_p0/game29.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game30.json` | `results/friston_games/R0/threeball_full_p0/game30.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game31.json` | `results/friston_games/R0/threeball_full_p0/game31.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game32.json` | `results/friston_games/R0/threeball_full_p0/game32.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game33.json` | `results/friston_games/R0/threeball_full_p0/game33.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game34.json` | `results/friston_games/R0/threeball_full_p0/game34.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game35.json` | `results/friston_games/R0/threeball_full_p0/game35.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game36.json` | `results/friston_games/R0/threeball_full_p0/game36.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game37.json` | `results/friston_games/R0/threeball_full_p0/game37.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game38.json` | `results/friston_games/R0/threeball_full_p0/game38.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game39.json` | `results/friston_games/R0/threeball_full_p0/game39.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game40.json` | `results/friston_games/R0/threeball_full_p0/game40.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game41.json` | `results/friston_games/R0/threeball_full_p0/game41.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game42.json` | `results/friston_games/R0/threeball_full_p0/game42.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game43.json` | `results/friston_games/R0/threeball_full_p0/game43.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game44.json` | `results/friston_games/R0/threeball_full_p0/game44.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game45.json` | `results/friston_games/R0/threeball_full_p0/game45.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game46.json` | `results/friston_games/R0/threeball_full_p0/game46.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game47.json` | `results/friston_games/R0/threeball_full_p0/game47.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game48.json` | `results/friston_games/R0/threeball_full_p0/game48.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game49.json` | `results/friston_games/R0/threeball_full_p0/game49.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game50.json` | `results/friston_games/R0/threeball_full_p0/game50.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game51.json` | `results/friston_games/R0/threeball_full_p0/game51.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game52.json` | `results/friston_games/R0/threeball_full_p0/game52.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game53.json` | `results/friston_games/R0/threeball_full_p0/game53.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game54.json` | `results/friston_games/R0/threeball_full_p0/game54.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game55.json` | `results/friston_games/R0/threeball_full_p0/game55.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game56.json` | `results/friston_games/R0/threeball_full_p0/game56.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game57.json` | `results/friston_games/R0/threeball_full_p0/game57.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game58.json` | `results/friston_games/R0/threeball_full_p0/game58.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game59.json` | `results/friston_games/R0/threeball_full_p0/game59.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game60.json` | `results/friston_games/R0/threeball_full_p0/game60.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game61.json` | `results/friston_games/R0/threeball_full_p0/game61.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game62.json` | `results/friston_games/R0/threeball_full_p0/game62.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/game63.json` | `results/friston_games/R0/threeball_full_p0/game63.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_full_p0/summary.json` | `results/friston_games/R0/threeball_full_p0/summary.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game00.json` | `results/friston_games/R0/threeball_no_models_p0/game00.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game01.json` | `results/friston_games/R0/threeball_no_models_p0/game01.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game02.json` | `results/friston_games/R0/threeball_no_models_p0/game02.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game03.json` | `results/friston_games/R0/threeball_no_models_p0/game03.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game04.json` | `results/friston_games/R0/threeball_no_models_p0/game04.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game05.json` | `results/friston_games/R0/threeball_no_models_p0/game05.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game06.json` | `results/friston_games/R0/threeball_no_models_p0/game06.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game07.json` | `results/friston_games/R0/threeball_no_models_p0/game07.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game08.json` | `results/friston_games/R0/threeball_no_models_p0/game08.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game09.json` | `results/friston_games/R0/threeball_no_models_p0/game09.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game10.json` | `results/friston_games/R0/threeball_no_models_p0/game10.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game11.json` | `results/friston_games/R0/threeball_no_models_p0/game11.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game12.json` | `results/friston_games/R0/threeball_no_models_p0/game12.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game13.json` | `results/friston_games/R0/threeball_no_models_p0/game13.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game14.json` | `results/friston_games/R0/threeball_no_models_p0/game14.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game15.json` | `results/friston_games/R0/threeball_no_models_p0/game15.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game16.json` | `results/friston_games/R0/threeball_no_models_p0/game16.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game17.json` | `results/friston_games/R0/threeball_no_models_p0/game17.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game18.json` | `results/friston_games/R0/threeball_no_models_p0/game18.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game19.json` | `results/friston_games/R0/threeball_no_models_p0/game19.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game20.json` | `results/friston_games/R0/threeball_no_models_p0/game20.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game21.json` | `results/friston_games/R0/threeball_no_models_p0/game21.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game22.json` | `results/friston_games/R0/threeball_no_models_p0/game22.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game23.json` | `results/friston_games/R0/threeball_no_models_p0/game23.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game24.json` | `results/friston_games/R0/threeball_no_models_p0/game24.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game25.json` | `results/friston_games/R0/threeball_no_models_p0/game25.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game26.json` | `results/friston_games/R0/threeball_no_models_p0/game26.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game27.json` | `results/friston_games/R0/threeball_no_models_p0/game27.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game28.json` | `results/friston_games/R0/threeball_no_models_p0/game28.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game29.json` | `results/friston_games/R0/threeball_no_models_p0/game29.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game30.json` | `results/friston_games/R0/threeball_no_models_p0/game30.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game31.json` | `results/friston_games/R0/threeball_no_models_p0/game31.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game32.json` | `results/friston_games/R0/threeball_no_models_p0/game32.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game33.json` | `results/friston_games/R0/threeball_no_models_p0/game33.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game34.json` | `results/friston_games/R0/threeball_no_models_p0/game34.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game35.json` | `results/friston_games/R0/threeball_no_models_p0/game35.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game36.json` | `results/friston_games/R0/threeball_no_models_p0/game36.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game37.json` | `results/friston_games/R0/threeball_no_models_p0/game37.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game38.json` | `results/friston_games/R0/threeball_no_models_p0/game38.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game39.json` | `results/friston_games/R0/threeball_no_models_p0/game39.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game40.json` | `results/friston_games/R0/threeball_no_models_p0/game40.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game41.json` | `results/friston_games/R0/threeball_no_models_p0/game41.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game42.json` | `results/friston_games/R0/threeball_no_models_p0/game42.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game43.json` | `results/friston_games/R0/threeball_no_models_p0/game43.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game44.json` | `results/friston_games/R0/threeball_no_models_p0/game44.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game45.json` | `results/friston_games/R0/threeball_no_models_p0/game45.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game46.json` | `results/friston_games/R0/threeball_no_models_p0/game46.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game47.json` | `results/friston_games/R0/threeball_no_models_p0/game47.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game48.json` | `results/friston_games/R0/threeball_no_models_p0/game48.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game49.json` | `results/friston_games/R0/threeball_no_models_p0/game49.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game50.json` | `results/friston_games/R0/threeball_no_models_p0/game50.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game51.json` | `results/friston_games/R0/threeball_no_models_p0/game51.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game52.json` | `results/friston_games/R0/threeball_no_models_p0/game52.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game53.json` | `results/friston_games/R0/threeball_no_models_p0/game53.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game54.json` | `results/friston_games/R0/threeball_no_models_p0/game54.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game55.json` | `results/friston_games/R0/threeball_no_models_p0/game55.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game56.json` | `results/friston_games/R0/threeball_no_models_p0/game56.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game57.json` | `results/friston_games/R0/threeball_no_models_p0/game57.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game58.json` | `results/friston_games/R0/threeball_no_models_p0/game58.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game59.json` | `results/friston_games/R0/threeball_no_models_p0/game59.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game60.json` | `results/friston_games/R0/threeball_no_models_p0/game60.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game61.json` | `results/friston_games/R0/threeball_no_models_p0/game61.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game62.json` | `results/friston_games/R0/threeball_no_models_p0/game62.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/game63.json` | `results/friston_games/R0/threeball_no_models_p0/game63.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_no_models_p0/summary.json` | `results/friston_games/R0/threeball_no_models_p0/summary.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game00.json` | `results/friston_games/R0/threeball_none_p0/game00.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game01.json` | `results/friston_games/R0/threeball_none_p0/game01.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game02.json` | `results/friston_games/R0/threeball_none_p0/game02.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game03.json` | `results/friston_games/R0/threeball_none_p0/game03.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game04.json` | `results/friston_games/R0/threeball_none_p0/game04.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game05.json` | `results/friston_games/R0/threeball_none_p0/game05.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game06.json` | `results/friston_games/R0/threeball_none_p0/game06.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game07.json` | `results/friston_games/R0/threeball_none_p0/game07.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game08.json` | `results/friston_games/R0/threeball_none_p0/game08.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game09.json` | `results/friston_games/R0/threeball_none_p0/game09.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game10.json` | `results/friston_games/R0/threeball_none_p0/game10.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game11.json` | `results/friston_games/R0/threeball_none_p0/game11.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game12.json` | `results/friston_games/R0/threeball_none_p0/game12.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game13.json` | `results/friston_games/R0/threeball_none_p0/game13.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game14.json` | `results/friston_games/R0/threeball_none_p0/game14.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game15.json` | `results/friston_games/R0/threeball_none_p0/game15.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game16.json` | `results/friston_games/R0/threeball_none_p0/game16.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game17.json` | `results/friston_games/R0/threeball_none_p0/game17.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game18.json` | `results/friston_games/R0/threeball_none_p0/game18.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game19.json` | `results/friston_games/R0/threeball_none_p0/game19.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game20.json` | `results/friston_games/R0/threeball_none_p0/game20.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game21.json` | `results/friston_games/R0/threeball_none_p0/game21.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game22.json` | `results/friston_games/R0/threeball_none_p0/game22.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game23.json` | `results/friston_games/R0/threeball_none_p0/game23.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game24.json` | `results/friston_games/R0/threeball_none_p0/game24.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game25.json` | `results/friston_games/R0/threeball_none_p0/game25.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game26.json` | `results/friston_games/R0/threeball_none_p0/game26.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game27.json` | `results/friston_games/R0/threeball_none_p0/game27.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game28.json` | `results/friston_games/R0/threeball_none_p0/game28.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game29.json` | `results/friston_games/R0/threeball_none_p0/game29.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game30.json` | `results/friston_games/R0/threeball_none_p0/game30.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game31.json` | `results/friston_games/R0/threeball_none_p0/game31.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game32.json` | `results/friston_games/R0/threeball_none_p0/game32.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game33.json` | `results/friston_games/R0/threeball_none_p0/game33.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game34.json` | `results/friston_games/R0/threeball_none_p0/game34.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game35.json` | `results/friston_games/R0/threeball_none_p0/game35.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game36.json` | `results/friston_games/R0/threeball_none_p0/game36.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game37.json` | `results/friston_games/R0/threeball_none_p0/game37.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game38.json` | `results/friston_games/R0/threeball_none_p0/game38.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game39.json` | `results/friston_games/R0/threeball_none_p0/game39.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game40.json` | `results/friston_games/R0/threeball_none_p0/game40.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game41.json` | `results/friston_games/R0/threeball_none_p0/game41.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game42.json` | `results/friston_games/R0/threeball_none_p0/game42.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game43.json` | `results/friston_games/R0/threeball_none_p0/game43.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game44.json` | `results/friston_games/R0/threeball_none_p0/game44.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game45.json` | `results/friston_games/R0/threeball_none_p0/game45.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game46.json` | `results/friston_games/R0/threeball_none_p0/game46.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game47.json` | `results/friston_games/R0/threeball_none_p0/game47.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game48.json` | `results/friston_games/R0/threeball_none_p0/game48.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game49.json` | `results/friston_games/R0/threeball_none_p0/game49.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game50.json` | `results/friston_games/R0/threeball_none_p0/game50.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game51.json` | `results/friston_games/R0/threeball_none_p0/game51.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game52.json` | `results/friston_games/R0/threeball_none_p0/game52.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game53.json` | `results/friston_games/R0/threeball_none_p0/game53.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game54.json` | `results/friston_games/R0/threeball_none_p0/game54.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game55.json` | `results/friston_games/R0/threeball_none_p0/game55.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game56.json` | `results/friston_games/R0/threeball_none_p0/game56.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game57.json` | `results/friston_games/R0/threeball_none_p0/game57.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game58.json` | `results/friston_games/R0/threeball_none_p0/game58.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game59.json` | `results/friston_games/R0/threeball_none_p0/game59.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game60.json` | `results/friston_games/R0/threeball_none_p0/game60.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game61.json` | `results/friston_games/R0/threeball_none_p0/game61.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game62.json` | `results/friston_games/R0/threeball_none_p0/game62.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/game63.json` | `results/friston_games/R0/threeball_none_p0/game63.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_none_p0/summary.json` | `results/friston_games/R0/threeball_none_p0/summary.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game00.json` | `results/friston_games/R0/threeball_states_only_p0/game00.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game01.json` | `results/friston_games/R0/threeball_states_only_p0/game01.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game02.json` | `results/friston_games/R0/threeball_states_only_p0/game02.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game03.json` | `results/friston_games/R0/threeball_states_only_p0/game03.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game04.json` | `results/friston_games/R0/threeball_states_only_p0/game04.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game05.json` | `results/friston_games/R0/threeball_states_only_p0/game05.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game06.json` | `results/friston_games/R0/threeball_states_only_p0/game06.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game07.json` | `results/friston_games/R0/threeball_states_only_p0/game07.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game08.json` | `results/friston_games/R0/threeball_states_only_p0/game08.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game09.json` | `results/friston_games/R0/threeball_states_only_p0/game09.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game10.json` | `results/friston_games/R0/threeball_states_only_p0/game10.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game11.json` | `results/friston_games/R0/threeball_states_only_p0/game11.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game12.json` | `results/friston_games/R0/threeball_states_only_p0/game12.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game13.json` | `results/friston_games/R0/threeball_states_only_p0/game13.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game14.json` | `results/friston_games/R0/threeball_states_only_p0/game14.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game15.json` | `results/friston_games/R0/threeball_states_only_p0/game15.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game16.json` | `results/friston_games/R0/threeball_states_only_p0/game16.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game17.json` | `results/friston_games/R0/threeball_states_only_p0/game17.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game18.json` | `results/friston_games/R0/threeball_states_only_p0/game18.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game19.json` | `results/friston_games/R0/threeball_states_only_p0/game19.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game20.json` | `results/friston_games/R0/threeball_states_only_p0/game20.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game21.json` | `results/friston_games/R0/threeball_states_only_p0/game21.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game22.json` | `results/friston_games/R0/threeball_states_only_p0/game22.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game23.json` | `results/friston_games/R0/threeball_states_only_p0/game23.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game24.json` | `results/friston_games/R0/threeball_states_only_p0/game24.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game25.json` | `results/friston_games/R0/threeball_states_only_p0/game25.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game26.json` | `results/friston_games/R0/threeball_states_only_p0/game26.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game27.json` | `results/friston_games/R0/threeball_states_only_p0/game27.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game28.json` | `results/friston_games/R0/threeball_states_only_p0/game28.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game29.json` | `results/friston_games/R0/threeball_states_only_p0/game29.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game30.json` | `results/friston_games/R0/threeball_states_only_p0/game30.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game31.json` | `results/friston_games/R0/threeball_states_only_p0/game31.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game32.json` | `results/friston_games/R0/threeball_states_only_p0/game32.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game33.json` | `results/friston_games/R0/threeball_states_only_p0/game33.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game34.json` | `results/friston_games/R0/threeball_states_only_p0/game34.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game35.json` | `results/friston_games/R0/threeball_states_only_p0/game35.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game36.json` | `results/friston_games/R0/threeball_states_only_p0/game36.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game37.json` | `results/friston_games/R0/threeball_states_only_p0/game37.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game38.json` | `results/friston_games/R0/threeball_states_only_p0/game38.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game39.json` | `results/friston_games/R0/threeball_states_only_p0/game39.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game40.json` | `results/friston_games/R0/threeball_states_only_p0/game40.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game41.json` | `results/friston_games/R0/threeball_states_only_p0/game41.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game42.json` | `results/friston_games/R0/threeball_states_only_p0/game42.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game43.json` | `results/friston_games/R0/threeball_states_only_p0/game43.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game44.json` | `results/friston_games/R0/threeball_states_only_p0/game44.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game45.json` | `results/friston_games/R0/threeball_states_only_p0/game45.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game46.json` | `results/friston_games/R0/threeball_states_only_p0/game46.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game47.json` | `results/friston_games/R0/threeball_states_only_p0/game47.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game48.json` | `results/friston_games/R0/threeball_states_only_p0/game48.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game49.json` | `results/friston_games/R0/threeball_states_only_p0/game49.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game50.json` | `results/friston_games/R0/threeball_states_only_p0/game50.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game51.json` | `results/friston_games/R0/threeball_states_only_p0/game51.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game52.json` | `results/friston_games/R0/threeball_states_only_p0/game52.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game53.json` | `results/friston_games/R0/threeball_states_only_p0/game53.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game54.json` | `results/friston_games/R0/threeball_states_only_p0/game54.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game55.json` | `results/friston_games/R0/threeball_states_only_p0/game55.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game56.json` | `results/friston_games/R0/threeball_states_only_p0/game56.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game57.json` | `results/friston_games/R0/threeball_states_only_p0/game57.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game58.json` | `results/friston_games/R0/threeball_states_only_p0/game58.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game59.json` | `results/friston_games/R0/threeball_states_only_p0/game59.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game60.json` | `results/friston_games/R0/threeball_states_only_p0/game60.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game61.json` | `results/friston_games/R0/threeball_states_only_p0/game61.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game62.json` | `results/friston_games/R0/threeball_states_only_p0/game62.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/game63.json` | `results/friston_games/R0/threeball_states_only_p0/game63.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/threeball_states_only_p0/summary.json` | `results/friston_games/R0/threeball_states_only_p0/summary.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game00.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game00.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game01.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game01.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game02.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game02.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game03.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game03.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game04.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game04.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game05.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game05.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game06.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game06.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game07.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game07.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game08.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game08.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game09.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game09.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game10.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game10.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game11.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game11.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game12.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game12.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game13.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game13.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game14.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game14.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game15.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game15.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game16.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game16.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game17.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game17.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game18.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game18.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game19.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game19.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game20.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game20.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game21.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game21.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game22.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game22.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game23.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game23.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game24.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game24.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game25.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game25.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game26.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game26.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game27.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game27.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game28.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game28.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game29.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game29.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game30.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game30.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game31.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game31.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game32.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game32.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game33.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game33.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game34.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game34.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game35.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game35.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game36.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game36.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game37.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game37.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game38.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game38.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game39.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game39.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game40.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game40.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game41.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game41.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game42.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game42.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game43.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game43.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game44.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game44.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game45.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game45.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game46.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game46.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game47.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game47.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game48.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game48.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game49.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game49.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game50.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game50.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game51.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game51.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game52.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game52.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game53.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game53.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game54.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game54.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game55.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game55.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game56.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game56.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game57.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game57.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game58.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game58.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game59.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game59.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game60.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game60.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game61.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game61.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game62.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game62.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/game63.json` | `results/friston_games/R0/tmaze_dlearn90_p0/game63.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn90_p0/summary.json` | `results/friston_games/R0/tmaze_dlearn90_p0/summary.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game00.json` | `results/friston_games/R0/tmaze_dlearn_p0/game00.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game01.json` | `results/friston_games/R0/tmaze_dlearn_p0/game01.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game02.json` | `results/friston_games/R0/tmaze_dlearn_p0/game02.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game03.json` | `results/friston_games/R0/tmaze_dlearn_p0/game03.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game04.json` | `results/friston_games/R0/tmaze_dlearn_p0/game04.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game05.json` | `results/friston_games/R0/tmaze_dlearn_p0/game05.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game06.json` | `results/friston_games/R0/tmaze_dlearn_p0/game06.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game07.json` | `results/friston_games/R0/tmaze_dlearn_p0/game07.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game08.json` | `results/friston_games/R0/tmaze_dlearn_p0/game08.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game09.json` | `results/friston_games/R0/tmaze_dlearn_p0/game09.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game10.json` | `results/friston_games/R0/tmaze_dlearn_p0/game10.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game11.json` | `results/friston_games/R0/tmaze_dlearn_p0/game11.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game12.json` | `results/friston_games/R0/tmaze_dlearn_p0/game12.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game13.json` | `results/friston_games/R0/tmaze_dlearn_p0/game13.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game14.json` | `results/friston_games/R0/tmaze_dlearn_p0/game14.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game15.json` | `results/friston_games/R0/tmaze_dlearn_p0/game15.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game16.json` | `results/friston_games/R0/tmaze_dlearn_p0/game16.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game17.json` | `results/friston_games/R0/tmaze_dlearn_p0/game17.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game18.json` | `results/friston_games/R0/tmaze_dlearn_p0/game18.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game19.json` | `results/friston_games/R0/tmaze_dlearn_p0/game19.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game20.json` | `results/friston_games/R0/tmaze_dlearn_p0/game20.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game21.json` | `results/friston_games/R0/tmaze_dlearn_p0/game21.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game22.json` | `results/friston_games/R0/tmaze_dlearn_p0/game22.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game23.json` | `results/friston_games/R0/tmaze_dlearn_p0/game23.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game24.json` | `results/friston_games/R0/tmaze_dlearn_p0/game24.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game25.json` | `results/friston_games/R0/tmaze_dlearn_p0/game25.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game26.json` | `results/friston_games/R0/tmaze_dlearn_p0/game26.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game27.json` | `results/friston_games/R0/tmaze_dlearn_p0/game27.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game28.json` | `results/friston_games/R0/tmaze_dlearn_p0/game28.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game29.json` | `results/friston_games/R0/tmaze_dlearn_p0/game29.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game30.json` | `results/friston_games/R0/tmaze_dlearn_p0/game30.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game31.json` | `results/friston_games/R0/tmaze_dlearn_p0/game31.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game32.json` | `results/friston_games/R0/tmaze_dlearn_p0/game32.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game33.json` | `results/friston_games/R0/tmaze_dlearn_p0/game33.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game34.json` | `results/friston_games/R0/tmaze_dlearn_p0/game34.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game35.json` | `results/friston_games/R0/tmaze_dlearn_p0/game35.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game36.json` | `results/friston_games/R0/tmaze_dlearn_p0/game36.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game37.json` | `results/friston_games/R0/tmaze_dlearn_p0/game37.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game38.json` | `results/friston_games/R0/tmaze_dlearn_p0/game38.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game39.json` | `results/friston_games/R0/tmaze_dlearn_p0/game39.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game40.json` | `results/friston_games/R0/tmaze_dlearn_p0/game40.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game41.json` | `results/friston_games/R0/tmaze_dlearn_p0/game41.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game42.json` | `results/friston_games/R0/tmaze_dlearn_p0/game42.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game43.json` | `results/friston_games/R0/tmaze_dlearn_p0/game43.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game44.json` | `results/friston_games/R0/tmaze_dlearn_p0/game44.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game45.json` | `results/friston_games/R0/tmaze_dlearn_p0/game45.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game46.json` | `results/friston_games/R0/tmaze_dlearn_p0/game46.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game47.json` | `results/friston_games/R0/tmaze_dlearn_p0/game47.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game48.json` | `results/friston_games/R0/tmaze_dlearn_p0/game48.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game49.json` | `results/friston_games/R0/tmaze_dlearn_p0/game49.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game50.json` | `results/friston_games/R0/tmaze_dlearn_p0/game50.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game51.json` | `results/friston_games/R0/tmaze_dlearn_p0/game51.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game52.json` | `results/friston_games/R0/tmaze_dlearn_p0/game52.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game53.json` | `results/friston_games/R0/tmaze_dlearn_p0/game53.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game54.json` | `results/friston_games/R0/tmaze_dlearn_p0/game54.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game55.json` | `results/friston_games/R0/tmaze_dlearn_p0/game55.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game56.json` | `results/friston_games/R0/tmaze_dlearn_p0/game56.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game57.json` | `results/friston_games/R0/tmaze_dlearn_p0/game57.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game58.json` | `results/friston_games/R0/tmaze_dlearn_p0/game58.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game59.json` | `results/friston_games/R0/tmaze_dlearn_p0/game59.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game60.json` | `results/friston_games/R0/tmaze_dlearn_p0/game60.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game61.json` | `results/friston_games/R0/tmaze_dlearn_p0/game61.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game62.json` | `results/friston_games/R0/tmaze_dlearn_p0/game62.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/game63.json` | `results/friston_games/R0/tmaze_dlearn_p0/game63.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_dlearn_p0/summary.json` | `results/friston_games/R0/tmaze_dlearn_p0/summary.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game00.json` | `results/friston_games/R0/tmaze_known_p0/game00.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game01.json` | `results/friston_games/R0/tmaze_known_p0/game01.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game02.json` | `results/friston_games/R0/tmaze_known_p0/game02.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game03.json` | `results/friston_games/R0/tmaze_known_p0/game03.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game04.json` | `results/friston_games/R0/tmaze_known_p0/game04.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game05.json` | `results/friston_games/R0/tmaze_known_p0/game05.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game06.json` | `results/friston_games/R0/tmaze_known_p0/game06.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game07.json` | `results/friston_games/R0/tmaze_known_p0/game07.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game08.json` | `results/friston_games/R0/tmaze_known_p0/game08.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game09.json` | `results/friston_games/R0/tmaze_known_p0/game09.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game10.json` | `results/friston_games/R0/tmaze_known_p0/game10.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game11.json` | `results/friston_games/R0/tmaze_known_p0/game11.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game12.json` | `results/friston_games/R0/tmaze_known_p0/game12.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game13.json` | `results/friston_games/R0/tmaze_known_p0/game13.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game14.json` | `results/friston_games/R0/tmaze_known_p0/game14.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game15.json` | `results/friston_games/R0/tmaze_known_p0/game15.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game16.json` | `results/friston_games/R0/tmaze_known_p0/game16.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game17.json` | `results/friston_games/R0/tmaze_known_p0/game17.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game18.json` | `results/friston_games/R0/tmaze_known_p0/game18.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game19.json` | `results/friston_games/R0/tmaze_known_p0/game19.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game20.json` | `results/friston_games/R0/tmaze_known_p0/game20.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game21.json` | `results/friston_games/R0/tmaze_known_p0/game21.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game22.json` | `results/friston_games/R0/tmaze_known_p0/game22.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game23.json` | `results/friston_games/R0/tmaze_known_p0/game23.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game24.json` | `results/friston_games/R0/tmaze_known_p0/game24.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game25.json` | `results/friston_games/R0/tmaze_known_p0/game25.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game26.json` | `results/friston_games/R0/tmaze_known_p0/game26.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game27.json` | `results/friston_games/R0/tmaze_known_p0/game27.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game28.json` | `results/friston_games/R0/tmaze_known_p0/game28.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game29.json` | `results/friston_games/R0/tmaze_known_p0/game29.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game30.json` | `results/friston_games/R0/tmaze_known_p0/game30.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game31.json` | `results/friston_games/R0/tmaze_known_p0/game31.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game32.json` | `results/friston_games/R0/tmaze_known_p0/game32.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game33.json` | `results/friston_games/R0/tmaze_known_p0/game33.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game34.json` | `results/friston_games/R0/tmaze_known_p0/game34.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game35.json` | `results/friston_games/R0/tmaze_known_p0/game35.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game36.json` | `results/friston_games/R0/tmaze_known_p0/game36.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game37.json` | `results/friston_games/R0/tmaze_known_p0/game37.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game38.json` | `results/friston_games/R0/tmaze_known_p0/game38.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game39.json` | `results/friston_games/R0/tmaze_known_p0/game39.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game40.json` | `results/friston_games/R0/tmaze_known_p0/game40.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game41.json` | `results/friston_games/R0/tmaze_known_p0/game41.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game42.json` | `results/friston_games/R0/tmaze_known_p0/game42.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game43.json` | `results/friston_games/R0/tmaze_known_p0/game43.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game44.json` | `results/friston_games/R0/tmaze_known_p0/game44.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game45.json` | `results/friston_games/R0/tmaze_known_p0/game45.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game46.json` | `results/friston_games/R0/tmaze_known_p0/game46.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game47.json` | `results/friston_games/R0/tmaze_known_p0/game47.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game48.json` | `results/friston_games/R0/tmaze_known_p0/game48.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game49.json` | `results/friston_games/R0/tmaze_known_p0/game49.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game50.json` | `results/friston_games/R0/tmaze_known_p0/game50.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game51.json` | `results/friston_games/R0/tmaze_known_p0/game51.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game52.json` | `results/friston_games/R0/tmaze_known_p0/game52.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game53.json` | `results/friston_games/R0/tmaze_known_p0/game53.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game54.json` | `results/friston_games/R0/tmaze_known_p0/game54.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game55.json` | `results/friston_games/R0/tmaze_known_p0/game55.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game56.json` | `results/friston_games/R0/tmaze_known_p0/game56.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game57.json` | `results/friston_games/R0/tmaze_known_p0/game57.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game58.json` | `results/friston_games/R0/tmaze_known_p0/game58.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game59.json` | `results/friston_games/R0/tmaze_known_p0/game59.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game60.json` | `results/friston_games/R0/tmaze_known_p0/game60.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game61.json` | `results/friston_games/R0/tmaze_known_p0/game61.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game62.json` | `results/friston_games/R0/tmaze_known_p0/game62.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/game63.json` | `results/friston_games/R0/tmaze_known_p0/game63.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_known_p0/summary.json` | `results/friston_games/R0/tmaze_known_p0/summary.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game00.json` | `results/friston_games/R0/tmaze_learn_p0/game00.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game01.json` | `results/friston_games/R0/tmaze_learn_p0/game01.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game02.json` | `results/friston_games/R0/tmaze_learn_p0/game02.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game03.json` | `results/friston_games/R0/tmaze_learn_p0/game03.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game04.json` | `results/friston_games/R0/tmaze_learn_p0/game04.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game05.json` | `results/friston_games/R0/tmaze_learn_p0/game05.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game06.json` | `results/friston_games/R0/tmaze_learn_p0/game06.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game07.json` | `results/friston_games/R0/tmaze_learn_p0/game07.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game08.json` | `results/friston_games/R0/tmaze_learn_p0/game08.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game09.json` | `results/friston_games/R0/tmaze_learn_p0/game09.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game10.json` | `results/friston_games/R0/tmaze_learn_p0/game10.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game11.json` | `results/friston_games/R0/tmaze_learn_p0/game11.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game12.json` | `results/friston_games/R0/tmaze_learn_p0/game12.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game13.json` | `results/friston_games/R0/tmaze_learn_p0/game13.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game14.json` | `results/friston_games/R0/tmaze_learn_p0/game14.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game15.json` | `results/friston_games/R0/tmaze_learn_p0/game15.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game16.json` | `results/friston_games/R0/tmaze_learn_p0/game16.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game17.json` | `results/friston_games/R0/tmaze_learn_p0/game17.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game18.json` | `results/friston_games/R0/tmaze_learn_p0/game18.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game19.json` | `results/friston_games/R0/tmaze_learn_p0/game19.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game20.json` | `results/friston_games/R0/tmaze_learn_p0/game20.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game21.json` | `results/friston_games/R0/tmaze_learn_p0/game21.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game22.json` | `results/friston_games/R0/tmaze_learn_p0/game22.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game23.json` | `results/friston_games/R0/tmaze_learn_p0/game23.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game24.json` | `results/friston_games/R0/tmaze_learn_p0/game24.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game25.json` | `results/friston_games/R0/tmaze_learn_p0/game25.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game26.json` | `results/friston_games/R0/tmaze_learn_p0/game26.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game27.json` | `results/friston_games/R0/tmaze_learn_p0/game27.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game28.json` | `results/friston_games/R0/tmaze_learn_p0/game28.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game29.json` | `results/friston_games/R0/tmaze_learn_p0/game29.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game30.json` | `results/friston_games/R0/tmaze_learn_p0/game30.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game31.json` | `results/friston_games/R0/tmaze_learn_p0/game31.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game32.json` | `results/friston_games/R0/tmaze_learn_p0/game32.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game33.json` | `results/friston_games/R0/tmaze_learn_p0/game33.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game34.json` | `results/friston_games/R0/tmaze_learn_p0/game34.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game35.json` | `results/friston_games/R0/tmaze_learn_p0/game35.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game36.json` | `results/friston_games/R0/tmaze_learn_p0/game36.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game37.json` | `results/friston_games/R0/tmaze_learn_p0/game37.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game38.json` | `results/friston_games/R0/tmaze_learn_p0/game38.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game39.json` | `results/friston_games/R0/tmaze_learn_p0/game39.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game40.json` | `results/friston_games/R0/tmaze_learn_p0/game40.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game41.json` | `results/friston_games/R0/tmaze_learn_p0/game41.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game42.json` | `results/friston_games/R0/tmaze_learn_p0/game42.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game43.json` | `results/friston_games/R0/tmaze_learn_p0/game43.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game44.json` | `results/friston_games/R0/tmaze_learn_p0/game44.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game45.json` | `results/friston_games/R0/tmaze_learn_p0/game45.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game46.json` | `results/friston_games/R0/tmaze_learn_p0/game46.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game47.json` | `results/friston_games/R0/tmaze_learn_p0/game47.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game48.json` | `results/friston_games/R0/tmaze_learn_p0/game48.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game49.json` | `results/friston_games/R0/tmaze_learn_p0/game49.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game50.json` | `results/friston_games/R0/tmaze_learn_p0/game50.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game51.json` | `results/friston_games/R0/tmaze_learn_p0/game51.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game52.json` | `results/friston_games/R0/tmaze_learn_p0/game52.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game53.json` | `results/friston_games/R0/tmaze_learn_p0/game53.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game54.json` | `results/friston_games/R0/tmaze_learn_p0/game54.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game55.json` | `results/friston_games/R0/tmaze_learn_p0/game55.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game56.json` | `results/friston_games/R0/tmaze_learn_p0/game56.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game57.json` | `results/friston_games/R0/tmaze_learn_p0/game57.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game58.json` | `results/friston_games/R0/tmaze_learn_p0/game58.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game59.json` | `results/friston_games/R0/tmaze_learn_p0/game59.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game60.json` | `results/friston_games/R0/tmaze_learn_p0/game60.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game61.json` | `results/friston_games/R0/tmaze_learn_p0/game61.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game62.json` | `results/friston_games/R0/tmaze_learn_p0/game62.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/game63.json` | `results/friston_games/R0/tmaze_learn_p0/game63.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_p0/summary.json` | `results/friston_games/R0/tmaze_learn_p0/summary.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game00.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game00.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game01.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game01.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game02.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game02.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game03.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game03.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game04.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game04.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game05.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game05.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game06.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game06.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game07.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game07.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game08.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game08.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game09.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game09.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game10.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game10.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game11.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game11.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game12.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game12.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game13.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game13.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game14.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game14.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game15.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game15.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game16.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game16.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game17.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game17.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game18.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game18.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game19.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game19.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game20.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game20.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game21.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game21.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game22.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game22.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game23.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game23.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game24.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game24.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game25.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game25.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game26.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game26.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game27.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game27.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game28.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game28.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game29.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game29.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game30.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game30.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game31.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game31.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game32.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game32.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game33.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game33.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game34.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game34.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game35.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game35.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game36.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game36.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game37.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game37.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game38.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game38.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game39.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game39.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game40.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game40.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game41.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game41.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game42.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game42.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game43.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game43.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game44.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game44.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game45.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game45.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game46.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game46.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game47.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game47.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game48.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game48.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game49.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game49.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game50.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game50.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game51.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game51.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game52.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game52.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game53.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game53.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game54.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game54.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game55.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game55.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game56.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game56.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game57.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game57.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game58.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game58.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game59.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game59.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game60.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game60.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game61.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game61.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game62.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game62.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/game63.json` | `results/friston_games/R0/tmaze_learn_soph_p0/game63.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_learn_soph_p0/summary.json` | `results/friston_games/R0/tmaze_learn_soph_p0/summary.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game00.json` | `results/friston_games/R0/tmaze_noig_p0/game00.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game01.json` | `results/friston_games/R0/tmaze_noig_p0/game01.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game02.json` | `results/friston_games/R0/tmaze_noig_p0/game02.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game03.json` | `results/friston_games/R0/tmaze_noig_p0/game03.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game04.json` | `results/friston_games/R0/tmaze_noig_p0/game04.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game05.json` | `results/friston_games/R0/tmaze_noig_p0/game05.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game06.json` | `results/friston_games/R0/tmaze_noig_p0/game06.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game07.json` | `results/friston_games/R0/tmaze_noig_p0/game07.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game08.json` | `results/friston_games/R0/tmaze_noig_p0/game08.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game09.json` | `results/friston_games/R0/tmaze_noig_p0/game09.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game10.json` | `results/friston_games/R0/tmaze_noig_p0/game10.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game11.json` | `results/friston_games/R0/tmaze_noig_p0/game11.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game12.json` | `results/friston_games/R0/tmaze_noig_p0/game12.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game13.json` | `results/friston_games/R0/tmaze_noig_p0/game13.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game14.json` | `results/friston_games/R0/tmaze_noig_p0/game14.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game15.json` | `results/friston_games/R0/tmaze_noig_p0/game15.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game16.json` | `results/friston_games/R0/tmaze_noig_p0/game16.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game17.json` | `results/friston_games/R0/tmaze_noig_p0/game17.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game18.json` | `results/friston_games/R0/tmaze_noig_p0/game18.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game19.json` | `results/friston_games/R0/tmaze_noig_p0/game19.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game20.json` | `results/friston_games/R0/tmaze_noig_p0/game20.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game21.json` | `results/friston_games/R0/tmaze_noig_p0/game21.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game22.json` | `results/friston_games/R0/tmaze_noig_p0/game22.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game23.json` | `results/friston_games/R0/tmaze_noig_p0/game23.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game24.json` | `results/friston_games/R0/tmaze_noig_p0/game24.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game25.json` | `results/friston_games/R0/tmaze_noig_p0/game25.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game26.json` | `results/friston_games/R0/tmaze_noig_p0/game26.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game27.json` | `results/friston_games/R0/tmaze_noig_p0/game27.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game28.json` | `results/friston_games/R0/tmaze_noig_p0/game28.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game29.json` | `results/friston_games/R0/tmaze_noig_p0/game29.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game30.json` | `results/friston_games/R0/tmaze_noig_p0/game30.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game31.json` | `results/friston_games/R0/tmaze_noig_p0/game31.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game32.json` | `results/friston_games/R0/tmaze_noig_p0/game32.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game33.json` | `results/friston_games/R0/tmaze_noig_p0/game33.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game34.json` | `results/friston_games/R0/tmaze_noig_p0/game34.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game35.json` | `results/friston_games/R0/tmaze_noig_p0/game35.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game36.json` | `results/friston_games/R0/tmaze_noig_p0/game36.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game37.json` | `results/friston_games/R0/tmaze_noig_p0/game37.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game38.json` | `results/friston_games/R0/tmaze_noig_p0/game38.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game39.json` | `results/friston_games/R0/tmaze_noig_p0/game39.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game40.json` | `results/friston_games/R0/tmaze_noig_p0/game40.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game41.json` | `results/friston_games/R0/tmaze_noig_p0/game41.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game42.json` | `results/friston_games/R0/tmaze_noig_p0/game42.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game43.json` | `results/friston_games/R0/tmaze_noig_p0/game43.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game44.json` | `results/friston_games/R0/tmaze_noig_p0/game44.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game45.json` | `results/friston_games/R0/tmaze_noig_p0/game45.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game46.json` | `results/friston_games/R0/tmaze_noig_p0/game46.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game47.json` | `results/friston_games/R0/tmaze_noig_p0/game47.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game48.json` | `results/friston_games/R0/tmaze_noig_p0/game48.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game49.json` | `results/friston_games/R0/tmaze_noig_p0/game49.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game50.json` | `results/friston_games/R0/tmaze_noig_p0/game50.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game51.json` | `results/friston_games/R0/tmaze_noig_p0/game51.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game52.json` | `results/friston_games/R0/tmaze_noig_p0/game52.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game53.json` | `results/friston_games/R0/tmaze_noig_p0/game53.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game54.json` | `results/friston_games/R0/tmaze_noig_p0/game54.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game55.json` | `results/friston_games/R0/tmaze_noig_p0/game55.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game56.json` | `results/friston_games/R0/tmaze_noig_p0/game56.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game57.json` | `results/friston_games/R0/tmaze_noig_p0/game57.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game58.json` | `results/friston_games/R0/tmaze_noig_p0/game58.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game59.json` | `results/friston_games/R0/tmaze_noig_p0/game59.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game60.json` | `results/friston_games/R0/tmaze_noig_p0/game60.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game61.json` | `results/friston_games/R0/tmaze_noig_p0/game61.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game62.json` | `results/friston_games/R0/tmaze_noig_p0/game62.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/game63.json` | `results/friston_games/R0/tmaze_noig_p0/game63.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_p0/summary.json` | `results/friston_games/R0/tmaze_noig_p0/summary.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game00.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game00.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game01.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game01.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game02.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game02.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game03.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game03.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game04.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game04.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game05.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game05.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game06.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game06.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game07.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game07.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game08.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game08.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game09.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game09.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game10.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game10.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game11.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game11.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game12.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game12.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game13.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game13.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game14.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game14.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game15.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game15.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game16.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game16.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game17.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game17.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game18.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game18.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game19.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game19.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game20.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game20.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game21.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game21.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game22.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game22.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game23.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game23.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game24.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game24.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game25.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game25.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game26.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game26.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game27.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game27.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game28.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game28.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game29.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game29.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game30.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game30.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game31.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game31.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game32.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game32.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game33.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game33.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game34.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game34.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game35.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game35.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game36.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game36.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game37.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game37.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game38.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game38.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game39.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game39.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game40.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game40.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game41.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game41.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game42.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game42.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game43.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game43.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game44.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game44.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game45.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game45.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game46.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game46.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game47.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game47.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game48.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game48.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game49.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game49.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game50.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game50.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game51.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game51.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game52.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game52.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game53.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game53.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game54.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game54.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game55.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game55.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game56.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game56.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game57.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game57.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game58.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game58.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game59.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game59.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game60.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game60.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game61.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game61.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game62.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game62.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/game63.json` | `results/friston_games/R0/tmaze_noig_soph_p0/game63.json` | `2356bdb` |
+| `results/friston_games/R0_agents_alone/tmaze_noig_soph_p0/summary.json` | `results/friston_games/R0/tmaze_noig_soph_p0/summary.json` | `2356bdb` |
+| `results/split_latent_hjepa/full_metrics.csv` | `results/train_tmaze/full_metrics.csv` | `fefd1ee` |
+| `results/split_latent_hjepa/map_checks_A2_newdata.json` | `results/train_tmaze/map_checks_A2_newdata.json` | `fefd1ee` |
+| `results/split_latent_hjepa/map_checks_A2_olddata.json` | `results/train_tmaze/map_checks_A2_olddata.json` | `fefd1ee` |
+| `results/split_latent_hjepa/map_checks_epoch1.json` | `results/train_tmaze/map_checks_epoch1.json` | `fefd1ee` |
+| `results/split_latent_hjepa/map_checks_final.json` | `results/train_tmaze/map_checks_final.json` | `fefd1ee` |
+| `results/split_latent_hjepa/model_walk_A_success.json` | `results/train_tmaze/model_walk_A_success.json` | `fefd1ee` |
+| `results/split_latent_hjepa/pred_split_epoch3.json` | `results/train_tmaze/pred_split_epoch3.json` | `fefd1ee` |
+| `results/split_latent_hjepa/route_CHA_both_b1_s0.json` | `results/train_tmaze/route_CHA_both_b1_s0.json` | `fefd1ee` |
+| `results/split_latent_hjepa/route_CHA_s0.json` | `results/train_tmaze/route_CHA_s0.json` | `fefd1ee` |
+| `results/split_latent_hjepa/route_h3_350_s0.json` | `results/train_tmaze/route_h3_350_s0.json` | `fefd1ee` |
+| `results/split_latent_hjepa/route_h3_350_s1.json` | `results/train_tmaze/route_h3_350_s1.json` | `fefd1ee` |
+| `results/split_latent_hjepa/route_h3_s1.json` | `results/train_tmaze/route_h3_s1.json` | `fefd1ee` |
+| `results/split_latent_hjepa/smoke_metrics.csv` | `results/train_tmaze/smoke_metrics.csv` | `fefd1ee` |
+| `results/three_ball_in_pointmaze/1_lab_latent/edges.json` | `results/keeper/pm4_fast_direct/edges.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/1_lab_latent/kernel.json` | `results/keeper/pm4_fast_direct/kernel.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/1_lab_latent/legs.json` | `results/keeper/pm4_fast_direct/legs.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/1_lab_latent/trials.json` | `results/keeper/pm4_fast_direct/trials.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/2_dinov2_content_read/edges.json` | `results/keeper/pm4_dino_read/edges.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/2_dinov2_content_read/g1_screens.json` | `results/keeper/pm4_dino_read/g1_screens.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/2_dinov2_content_read/kernel.json` | `results/keeper/pm4_dino_read/kernel.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/2_dinov2_content_read/legs.json` | `results/keeper/pm4_dino_read/legs.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/2_dinov2_content_read/read_check.json` | `results/keeper/pm4_dino_read/read_check.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/2_dinov2_content_read/screens.json` | `results/keeper/pm4_dino_read/screens.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/2_dinov2_content_read/trials.json` | `results/keeper/pm4_dino_read/trials.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/2_dinov2_content_read/walks.json` | `results/keeper/pm4_dino_read/walks.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/3_ball_in_scene/edges.json` | `results/keeper/pm4_scene_ball/edges.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/3_ball_in_scene/g1_screens.json` | `results/keeper/pm4_scene_ball/g1_screens.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/3_ball_in_scene/kernel.json` | `results/keeper/pm4_scene_ball/kernel.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/3_ball_in_scene/legs.json` | `results/keeper/pm4_scene_ball/legs.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/3_ball_in_scene/screens.json` | `results/keeper/pm4_scene_ball/screens.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/3_ball_in_scene/trials.json` | `results/keeper/pm4_scene_ball/trials.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/3_ball_in_scene/viz/edge_difference_test.json` | `results/keeper/pm4_scene_ball/viz/edge_difference_test.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/3_ball_in_scene/walks.json` | `results/keeper/pm4_scene_ball/walks.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/4_shapes_in_scene/edges.json` | `results/keeper/pm4_scene_shapes/edges.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/4_shapes_in_scene/g1_screens.json` | `results/keeper/pm4_scene_shapes/g1_screens.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/4_shapes_in_scene/kernel.json` | `results/keeper/pm4_scene_shapes/kernel.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/4_shapes_in_scene/legs.json` | `results/keeper/pm4_scene_shapes/legs.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/4_shapes_in_scene/screens.json` | `results/keeper/pm4_scene_shapes/screens.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/4_shapes_in_scene/trials.json` | `results/keeper/pm4_scene_shapes/trials.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/4_shapes_in_scene/viz/edge_difference_test.json` | `results/keeper/pm4_scene_shapes/viz/edge_difference_test.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/4_shapes_in_scene/walks.json` | `results/keeper/pm4_scene_shapes/walks.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/place_split/place_split.json` | `results/keeper/place_split/place_split.json` | `ce18c77` |
+| `results/three_ball_in_pointmaze/place_split/place_split.png` | `results/keeper/place_split/place_split.png` | `ce18c77` |
+| `results/three_ball_in_pointmaze/place_split_objects/place_split_objects.json` | `results/keeper/place_split_objects/place_split_objects.json` | `ce18c77` |
+| `scripts/check_reproducible.py` | `scripts/check_g4.py` | `40a4b52` |
+| `tests/conftest.py` | `tests/conftest.py` | `40a4b52` |
+| `tests/test_event_memory.py` | `tests/test_event_memory.py` | `fefd1ee` |
+| `tests/test_first_person_pointmaze.py` | `tests/test_pointmaze_ego.py` | `40a4b52` |
+| `tests/test_g5_gate.py` | `tests/test_g5_gate.py` | `40a4b52` |
+| `tests/test_r0_agents.py` | `tests/test_r0_agents.py` | `40a4b52` |
+| `tests/test_random_objects.py` | `tests/test_random_objects.py` | `fefd1ee` |
+| `tests/test_rule_memory.py` | `tests/test_rule_memory.py` | `fefd1ee` |
+| `tests/test_tmaze_env.py` | `tests/test_tmaze_env.py` | `fefd1ee` |

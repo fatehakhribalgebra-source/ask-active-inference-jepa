@@ -49,7 +49,7 @@ def feedback_of(rule, cols, choice):
 
 def decode(u, touch=False):
     """action index -> (where', touch flag or choice'). touch=False: (where', choice') pairs, U=16 (v1, the choice is a
-    symbol). touch=True (Keeper G5 default, 12 Dec): (where', touch) pairs, U=8; touching at a ball chooses its colour."""
+    symbol). touch=True (Keeper G5 default): (where', touch) pairs, U=8; touching at a ball chooses its colour."""
     return divmod(u, 2 if touch else 4)
 
 

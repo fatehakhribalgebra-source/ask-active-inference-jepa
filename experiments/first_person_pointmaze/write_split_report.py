@@ -1,4 +1,4 @@
-"""Write results/paper/split.md from the result files, so every number in it comes straight from its JSON. 14 Dec 2026.
+"""Write results/paper/split.md from the result files, so every number in it comes straight from its JSON.
 Also saves the fp16 checkpoints and their SHA-256.   python experiments/first_person_pointmaze/write_split_report.py"""
 import hashlib, json
 from pathlib import Path
@@ -198,7 +198,7 @@ split 64 / 64, plus 0.1 * Gaussian KL( p(sv, sig) || p(sv) p(sig) ). Neither get
 # A. The first run: DINOv2 summary + proprio with the MLP head
 
 """
-md = f"""# Split (SV map half + SIG event half), first-person PointMaze Large, 14 Dec 2026
+md = f"""# Split (SV map half + SIG event half), first-person PointMaze Large
 
 {LATE}{NEW}**Negative: all three SVReg weights (10, 30, 100) failed the 10k-step gate, so no run of A went to 50k steps.**
 No KL term and no top-k floor were used. Single seed (0) per weight.

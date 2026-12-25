@@ -1,4 +1,4 @@
-"""Run a GPU script on CPU without editing it (15 Dec 2026, cloud run): .cuda() stays on CPU, autocast("cuda") is off,
+"""Run a GPU script on CPU without editing it (cloud run): .cuda() stays on CPU, autocast("cuda") is off,
 map_location "cuda" -> cpu, device strings "cuda" -> cpu.
 python experiments/first_person_pointmaze/cpu_run.py experiments/first_person_pointmaze/food_game_plan.py <args>"""
 import contextlib

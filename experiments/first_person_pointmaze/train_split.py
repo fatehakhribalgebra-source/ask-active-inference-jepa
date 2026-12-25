@@ -1,4 +1,4 @@
-"""Split world model in first-person PointMaze Large: half the latent for the map (SV), half for events (SIG). 14 Dec 2026.
+"""Split world model in first-person PointMaze Large: half the latent for the map (SV), half for events (SIG).
 
 Frozen DINOv2 ViT-S/14 features (encode_dino.py: CLS + 2x2 grid, 1920) and
 the proprio (6) go through one trained head (LayerNorm, 1926 -> 2048 -> 384) to
@@ -18,7 +18,7 @@ Gate at --gate-step (10k), from z_sv on val: ridge xy R^2 >= 0.85 and Spearman(l
 the script stops and says so (exit code 3).
 
 The head and the predictor start from random weights; only DINOv2 is pretrained, and it stays frozen.
-proprio[5] is the simulator's eating flag. It is set to 0 in load_split (14 Dec), so the model must SEE eating in the image;
+proprio[5] is the simulator's eating flag. It is set to 0 in load_split, so the model must SEE eating in the image;
 the input keeps its size (1926) with one dead number.
 
 python experiments/first_person_pointmaze/train_split.py --tag smoke --steps 300 --eval-every 300 --gate-step 0

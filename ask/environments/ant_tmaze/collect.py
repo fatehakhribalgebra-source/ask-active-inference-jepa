@@ -8,8 +8,8 @@ Each worker writes `D/<name>.part-<first seed>-<last seed>.h5`, appending every 
 resumes where it stopped (episodes already in its part file are skipped; a half-written episode is cut off).
 `merge.py` then streams the parts into the single `D/<name>.h5` that H-JEPA's HDF5Dataset reads.
 
-Episode = one trial, fully determined by its seed (env reset, episode plan and expert noise). 11 Dec version
-(protocol 3.2):
+Episode = one trial, fully determined by its seed (env reset, episode plan and expert noise). As in
+protocol 3.2:
 - game: colour with probability --game-mix (default 0.5), else T-maze;
 - start: H (80 %) or the stem bottom (20 %), with OGBench's reset noise;
 - sigma 0.2 (80 %) or 0.5 (20 %);
@@ -23,7 +23,7 @@ Episode = one trial, fully determined by its seed (env reset, episode plan and e
   400 before any outcome, because 3 looks + a choice take about 450 steps; 600 is the protocol's test-trial cap.);
 - an episode also ends if the ant flips (torso z < 0.3); this is stored in `ep_flipped`.
 
-Second collection (11 Dec, user: "don't leave the cue and food only in one place"), `--random-objects
+Second collection (user: "don't leave the cue and food only in one place"), `--random-objects
 --layout-mix 0.5`: every episode puts the cue, the two food spots (T-maze game) or the three balls (colour game) in
 distinct random free cells, up to 1 m off the cell centre; half the episodes are in OGBench's antmaze-medium maze
 (the H-JEPA paper's maze). Start in a random free cell. T-maze game: 0-2 looks among {the cue, a random cell}, then
@@ -53,7 +53,7 @@ from ask.environments.ant_tmaze.expert import Expert, walk_to  # noqa: E402
 from ask.environments.ant_tmaze.tmaze_env import (ARM_DIR, ARMS, COLOURS, CUES, LAYOUTS, PLACE_IJ, STEM_BOTTOM_IJ,  # noqa: E402
                                   ball_xy, ij_to_xy, make_tmaze_env)
 
-MAX_STEPS = {"tmaze": 400, "colour": 600}   # colour: 1-3 looks + a choice need up to ~470 steps (pilot, 10 Dec)
+MAX_STEPS = {"tmaze": 400, "colour": 600}   # colour: 1-3 looks + a choice need up to ~470 steps (pilot)
 LEG_MAX_STEPS = 200
 LOOK_BACK = 2.0                      # look at a ball from this far in front of it
 GAME_ID = {"tmaze": 0, "colour": 1}
@@ -102,7 +102,7 @@ def plan_episode(seed, game_mix):
 
 
 def plan_episode_random(seed, game_mix, layout_mix, maps):
-    """11 Dec, second collection (user): objects in random cells every episode, T-maze and OGBench medium maze.
+    """Second collection (user): objects in random cells every episode, T-maze and OGBench medium maze.
     Legs are symbolic and resolved after reset, when the env has placed the objects:
     'cue' / ('cell', ij) looks, ('look', arm) = a free cell next to that ball's cell, and the final
     ('spot', arm) or ('ball', arm), where the ant stays until the outcome."""

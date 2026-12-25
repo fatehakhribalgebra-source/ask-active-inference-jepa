@@ -1,4 +1,4 @@
-"""T1 checks for the 11 Dec env: places, cue at C, food p = 0.98, absorbing A/B, colour game, zero actions."""
+"""T1 checks for the T-maze env: places, cue at C, food p = 0.98, absorbing A/B, colour game, zero actions."""
 import os
 import sys
 

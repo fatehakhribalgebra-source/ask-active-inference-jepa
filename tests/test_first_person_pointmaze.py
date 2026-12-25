@@ -1,4 +1,4 @@
-# First-person PointMaze Large (12 Dec): reset, step, render and seeded object placement.
+# First-person PointMaze Large: reset, step, render and seeded object placement.
 import numpy as np
 import pytest
 

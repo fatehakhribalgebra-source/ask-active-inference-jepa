@@ -1,7 +1,7 @@
 """Content-Geometry map checks (Ren et al. 2026) on the T-maze H-JEPA, per level, for z_sv, z_sig and the whole z.
 
 Same metrics as the project's earlier runs (ask/world_model/slow_svreg.py and mistakes_and_noise/antmaze_joint_resnet/train_ant_joint.py
-map_checks, branch antmaze-resnet-2026-12-09):
+map_checks, the AntMaze ResNet branch of the working repo):
   xy_r2  ridge latent -> xy, fit on train episodes, scored on validation episodes          (geometry: position readable)
   rho    Spearman of latent L2 vs true xy L2 over random validation frame pairs          (cost-to-goal geometry)
   J      path length / path length after a 9-step moving average, per validation episode (1 = smooth map)
@@ -31,7 +31,7 @@ IM_STD = torch.tensor([0.229, 0.224, 0.225]).view(1, 1, 3, 1, 1)
 FS = 5
 
 
-# ---- metrics, as in ask/world_model/slow_svreg.py (antmaze-resnet-2026-12-09)
+# ---- metrics, as in ask/world_model/slow_svreg.py (the AntMaze ResNet branch)
 def jaggedness(z, win=9):
     if len(z) <= win + 1:
         return float("nan")

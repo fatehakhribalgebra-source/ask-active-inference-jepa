@@ -1,4 +1,4 @@
-# 9 Dec 2026, user decision: H-JEPA exactly as released for Visual AntMaze (3 levels, trained jointly from scratch,
+# User decision: H-JEPA exactly as released for Visual AntMaze (3 levels, trained jointly from scratch,
 # ViT-tiny + proprio, macro-actions, AdamW, cosine, batch 128, 5 epochs, same planner and 50 tasks), with ONLY the loss
 # changed: SIGReg -> Slow SVReg (content-geometry paper, 2026), at every level:
 #   SVReg floor 1 on random directions (256), lambda = 10 (paper, Medium maze); slowness on 1/8 of the latent,

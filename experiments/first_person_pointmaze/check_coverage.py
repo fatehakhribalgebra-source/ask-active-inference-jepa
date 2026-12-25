@@ -1,4 +1,4 @@
-"""Coverage and object checks for a collected first-person PointMaze dataset (12 Dec 2026).
+"""Coverage and object checks for a collected first-person PointMaze dataset.
 
 Reads the shards written by collect.py and reports, from ground truth only:
   places    frames per free cell, cells never visited, distinct cells per episode, occupancy map

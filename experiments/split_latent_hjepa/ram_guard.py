@@ -1,7 +1,7 @@
 """Run a command under a RAM watchdog (for GPU training on Windows, where the Job Object cap of experiments/split_latent_hjepa/capped.py fails).
 
 Why: experiments/split_latent_hjepa/capped.py limits *committed* memory. CUDA on Windows commits far more virtual memory than it uses, so a
-training run under an 18 GB commit cap failed with "paging file too small" (10 Dec smoke test). Yesterday's machine
+training run under an 18 GB commit cap failed with "paging file too small" (smoke test). An earlier machine
 froze because host RAM ran out. This guard watches what actually matters, twice a second:
   - the command's process tree resident memory (working set, all processes together) > --cap-gb  -> kill the tree
   - the machine's available RAM < --min-free-gb                                                -> kill the tree

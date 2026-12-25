@@ -148,7 +148,7 @@ ARM_GOALS = {arm: ARM_END_IJ[arm] for arm in ARM_END_IJ}
 
 
 def walk_to_place(env, expert, place, sigma=None, max_steps=300, on_step=None, dwell=0):
-    """Run sheet 11 Dec, T2: walk to place 'H', 'C', 'A' or 'B' (its cell centre, = the arm end for A/B).
+    """Run sheet, T2: walk to place 'H', 'C', 'A' or 'B' (its cell centre, = the arm end for A/B).
 
     After arriving, keep stepping toward the place for up to `dwell` env steps or until the episode terminates
     (entering A or B in the T-maze takes 10 env steps within 1 m, then the outcome runs to termination).
@@ -171,7 +171,7 @@ def walk_to_place(env, expert, place, sigma=None, max_steps=300, on_step=None, d
 
 
 class ExpertWalker:
-    """The 8 Dec agents' walker interface (`walk(src, dst) -> arrived place index`, places H, C, A, B = 0..3) on the
+    """The T-maze agents' walker interface (`walk(src, dst) -> arrived place index`, places H, C, A, B = 0..3) on the
     real ant: the OGBench expert with oracle BFS directions. `last` keeps the last walk's details."""
     name = "expert"
 

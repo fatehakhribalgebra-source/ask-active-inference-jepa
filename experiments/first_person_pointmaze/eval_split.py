@@ -1,4 +1,4 @@
-"""Final checks of the split world model (train_split.py) on the held-out val episodes. 14 Dec 2026.
+"""Final checks of the split world model (train_split.py) on the held-out val episodes.
 
 z = [z_sv (192) | z_sig (192)]. Every probe is fitted on TRAIN frames and scored on VAL frames.
   map       ridge xy R^2 and Spearman(latent distance, maze BFS path distance), from z_sv

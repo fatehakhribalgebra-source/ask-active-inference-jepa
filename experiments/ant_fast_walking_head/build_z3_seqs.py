@@ -1,4 +1,4 @@
-"""Level-3 latent sequences of real AntMaze episodes WITH their level-3 actions, for the fast L3 head (11 Dec).
+"""Level-3 latent sequences of real AntMaze episodes WITH their level-3 actions, for the fast L3 head.
 
 Encoded exactly as experiments/antmaze/build/build_latent_seqs.py (frozen released ant_hjepa_l3, encode_hierarchical,
 no crops): level 3 = one latent every 20 env steps. The action of level-3 step t = the 20 normalised env actions

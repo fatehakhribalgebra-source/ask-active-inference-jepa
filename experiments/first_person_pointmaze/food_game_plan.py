@@ -1,10 +1,10 @@
-"""The food game with the walking done by the MODEL: the trained predictor chooses every move. 14 Dec 2026.
+"""The food game with the walking done by the MODEL: the trained predictor chooses every move.
 
 Given: the list of empty cells, so the next place to go to is the next empty cell on the way. The moves are not given: CEM imagines
 sequences of (forward, turn) with the predictor trained together with the where head, and keeps those whose imagined latents come
 nearest to reference views of that place. No steering rule. One
 safety rule: if its believed place stops changing while it drives forward, the next moves may only turn or back up (which ones is
-still the planner's choice). 15 Dec: facing the cue and the last step to the feeding spot are planned the same way, toward reference
+still the planner's choice). Facing the cue and the last step to the feeding spot are planned the same way, toward reference
 views of the wanted place AND heading, and end on the believed pose. The simulator's pose steers nothing; it is only logged.
 
 python experiments/first_person_pointmaze/food_game_plan.py --games 1 --trials 16 --block pyramid --out results/first_person_pointmaze/food_game_plan

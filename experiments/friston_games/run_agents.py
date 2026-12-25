@@ -1,4 +1,4 @@
-"""Runs R0 / R1 of the Ant T-maze games plan (8 Dec 2026): System 2 agents alone, with a perfect or failing walker.
+"""Runs R0 / R1 of the Ant T-maze games plan: System 2 agents alone, with a perfect or failing walker.
 
   python experiments/friston_games/run_agents.py --game tmaze --cond known --games 64 --trials 32
   python experiments/friston_games/run_agents.py --game threeball --cond full --games 64 --trials 64 --walker-p 0.1

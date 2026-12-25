@@ -3,9 +3,9 @@
 **Question.** Can System 2 play Friston's three-ball game in a world it only knows through a JEPA latent, with no graph
 search and no game information handed to the walker?
 
-**Setup.** Top-down PointMaze. Four places H (start), A, C and B, each a remembered latent of a real view. System 2's
-actions are edges u = z<sub>j</sub> − z<sub>i</sub> between place latents; the walker (the fast level of
-[pointmaze_top_down](../pointmaze_top_down)) steers towards z<sub>i</sub> + u and a leg ends when the latent enters a
+**Setup.** Top-down PointMaze. Four places H (start), A, C and B, each a remembered latent of a real view. Each edge
+between place latents is a possible transition; if System 2 selects it, the walker (the fast level of
+[pointmaze_top_down](../pointmaze_top_down)) makes the move u = z<sub>j</sub> − z<sub>i</sub>, steering towards z<sub>i</sub> + u, and a leg ends when the latent enters a
 tight kernel around the goal. The outcome at a ball place (its colour, white when the touch was right) is read as the
 nearest remembered view in the content latent. There is no reward: the agent prefers to see white.
 
@@ -13,17 +13,17 @@ nearest remembered view in the content latent. There is no reward: the agent pre
 
 | Run | Content read | Outcome shown as | Trials | Rule committed | Right / wrong touches | Legs reached | Reads right | Time |
 |---|---|---|---|---|---|---|---|---|
-| 1, 13 Dec | walking latent | full-view colour | 15 | trial 12 | 42 / 17 | 75/75 | not saved | 11.8 min |
-| 2, 14 Dec | frozen DINOv2 class token | full-view colour | 15 | trial 12 | 42 / 17 | 75/75 | 249/249 | 12.0 min |
-| 3, 15 Dec | frozen DINOv2 class token | a ball drawn in the maze | 15 | trial 12 | 42 / 17 | 75/75 | 249/249 | 18.8 min |
-| 4, 15 Dec | frozen DINOv2 class token | a shape per colour in the maze | 15 | trial 12 | 42 / 17 | 75/75 | 249/249 | 19.2 min |
+| 1 | walking latent | full-view colour | 15 | trial 12 | 42 / 17 | 75/75 | not saved | 11.8 min |
+| 2 | frozen DINOv2 class token | full-view colour | 15 | trial 12 | 42 / 17 | 75/75 | 249/249 | 12.0 min |
+| 3 | frozen DINOv2 class token | a ball drawn in the maze | 15 | trial 12 | 42 / 17 | 75/75 | 249/249 | 18.8 min |
+| 4 | frozen DINOv2 class token | a shape per colour in the maze | 15 | trial 12 | 42 / 17 | 75/75 | 249/249 | 19.2 min |
 
 All four runs play the same game touch for touch, so the read never decided a choice; the last three trials are 4 right
 and 0 wrong. Before each of runs 2–4 the read is checked on 150 views and gets 150 right (`g1_screens.json`).
 `place_split/` and `place_split_objects/` show the geometry and content of the views: geometry puts object views at
 their place, and content tells the objects apart.
 
-![System 2's decisions on the latent](../../docs/figures/three_ball_decisions.png)
+![System 2 choosing among possible transitions, drawn in 3D in the latent](../../docs/figures/three_ball_decisions_3d.png)
 
 **Rerun** (needs the Temporal Straightening code and checkpoint, see `scripts/setup_third_party.sh`):
 ```bash

@@ -1,4 +1,4 @@
-"""Many-maze PointMaze data, generated with our own simulator (3 Dec 2026). No lab data is read or needed.
+"""Many-maze PointMaze data, generated with our own simulator. No lab data is read or needed.
 
 Why: the released world model has memorised its one maze (maze_shift.py). Here every training maze has a different 6 x 6
 interior, so a model can only predict collisions by reading the walls from the image.
@@ -217,7 +217,7 @@ if __name__ == "__main__":
     ap.add_argument("--test", action="store_true", help="the held-out mazes + the original, 40 episodes each")
     ap.add_argument("--mazes", type=int, default=2000)
     ap.add_argument("--eps", type=int, default=5)
-    ap.add_argument("--test-eps", type=int, default=40, help="episodes per held-out maze with --test (7 Dec: 200 for per-maze place graphs)")
+    ap.add_argument("--test-eps", type=int, default=40, help="episodes per held-out maze with --test (200 for per-maze place graphs)")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--split", default="train")
     a = ap.parse_args()

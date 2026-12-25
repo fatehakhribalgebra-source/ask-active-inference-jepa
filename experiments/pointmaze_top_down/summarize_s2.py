@@ -16,7 +16,7 @@ ORDER = ["mpc", "v1", "pg_v1like", "pg_B", "pg_BA", "pg_BAC", "pg_BACD", "pg_BAC
 ap = argparse.ArgumentParser()
 ap.add_argument("--seeds", type=int, nargs="+", default=[42, 43])
 ap.add_argument("--suffix", default="_n50_b60")
-ap.add_argument("--memory", default="_ind", help="place graphs: _ind | _life10 | '' (shared, the runs before 3 Dec)")
+ap.add_argument("--memory", default="_ind", help="place graphs: _ind | _life10 | '' (shared, the earliest runs)")
 ap.add_argument("--level", default="", help="'' (lab latent) or _L<level name>")
 a = ap.parse_args()
 

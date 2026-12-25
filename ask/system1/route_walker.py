@@ -1,4 +1,4 @@
-"""Two System 2s over the ant (11 Dec): the Friston agent chooses the PLACE (H, C, A, B), a route System 2 gives
+"""Two System 2s over the ant: the Friston agent chooses the PLACE (H, C, A, B), a route System 2 gives
 H-JEPA the CHECKPOINTS on the way, one after the other (as the PointMaze place graph handed MPC-GD the next place).
 
 The route System 2 holds the maze as a graph of cells (antmaze-medium, 8 x 8; free cells joined to their free

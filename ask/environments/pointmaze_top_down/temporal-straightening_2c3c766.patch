@@ -84,7 +84,7 @@ index 321141c..64c0e47 100644
  from einops import rearrange
  from omegaconf import OmegaConf, open_dict
  
-+# machine B (2 Dec 2026): resource limits before anything heavy (threads, GPU fraction 0.85)
++# machine B: resource limits before anything heavy (threads, GPU fraction 0.85)
 +import sys as _sys
 +_sys.path.insert(0, os.environ.get("HJEPA_REPO", r"C:\hjepa"))
 +from system2.safe_runtime import apply_limits as _apply_limits

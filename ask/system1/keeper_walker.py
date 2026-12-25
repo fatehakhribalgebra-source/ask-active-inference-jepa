@@ -1,4 +1,4 @@
-"""Keeper Part A (Monday plan, 14-15 Dec; first wired 12 Dec on the cloud machine): the three-ball game with
+"""Keeper Part A (first wired on the cloud machine): the three-ball game with
 screens, and the System 2 place graph taking legs over from H-JEPA's level 3.
 
 Screens. On arrival at a ball place the whole view turns that ball's colour (red, green, blue). After a touch, the

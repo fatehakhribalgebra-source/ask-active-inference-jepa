@@ -1,4 +1,4 @@
-"""System 2 over the lab's released PointMaze-medium world model (machine B, 2 Dec 2026).
+"""System 2 over the lab's released PointMaze-medium world model (machine B).
 
 Reflex = the lab's MPC-GD (GDPlanner: horizon 5 model steps, 100 Adam steps, lr 0.1, zero init, objective on the
 visual latent of the target only), replanned every model step (= 5 env steps), unchanged.
@@ -15,7 +15,7 @@ Memory (place graphs only: lived moves and reflex successes / failures; the data
   lifelong     tasks run in groups of --group; inside a group every task has its own copy, after the group what all
                of them lived through (failed tasks too) is added to the memory the next group starts from. The memory
                is saved, and --memory-from <result stem> starts from another run's final memory      -> suffix _life<G>
-  shared       what all runs before 3 Dec did by accident: the parallel tasks write into ONE store while they run, so
+  shared       what all the earliest runs did by accident: the parallel tasks write into ONE store while they run, so
                a task's result depends on the tasks beside it. Kept only to reproduce those numbers  -> no suffix
 
 python experiments/pointmaze_top_down/eval_s2.py --s2 v1 --seed 42 [--n-evals 50 --budget 60]

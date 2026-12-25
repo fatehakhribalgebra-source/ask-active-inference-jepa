@@ -1,4 +1,4 @@
-"""Collect first-person PointMaze Large episodes with randomly placed objects (12 Dec 2026), for Split and Mutual.
+"""Collect first-person PointMaze Large episodes with randomly placed objects, for Split and Mutual.
 
 Each worker process owns ONE EgoMaze (one renderer per process: the Windows black-frame rule) and writes its own H5
 shard, laid out so ask/world_model/dinov2_content.py and the trainers read it as is:

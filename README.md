@@ -42,10 +42,10 @@ flowchart LR
 | Outcomes read through the ant's camera | Reading outcomes from vision changes nothing | **bit-identical** to the symbolic game, 192/192 games | [experiments/friston_games](experiments/friston_games) |
 | The ant's fast walking head | A small level-3 head walks the ant H-JEPA between places | **10/10** walks, median 189 steps (H-JEPA's own planner 10/10, 208) | [experiments/ant_fast_walking_head](experiments/ant_fast_walking_head) |
 | Split-latent H-JEPA on the ant | Upper levels of H-JEPA can hold a geometry map | geometry xy R² 0.14 → **0.91** (level 2), 0.24 → **0.91** (level 3) | [experiments/split_latent_hjepa](experiments/split_latent_hjepa) |
-| Three-ball game in PointMaze (top-down) | System 2 over 4 places in the latent, edge actions u = z<sub>j</sub> − z<sub>i</sub>, content read by frozen DINOv2 | rule committed at trial 12, 42 right of 59; walks **75/75**, reads **249/249**, content read margin 13× | [experiments/three_ball_in_pointmaze](experiments/three_ball_in_pointmaze) |
+| Three-ball game in PointMaze (top-down) | System 2 over 4 places in the latent; each edge is a possible transition, and if System 2 selects it System 1 makes the move u = z<sub>j</sub> − z<sub>i</sub>; content read by frozen DINOv2 | rule committed at trial 12, 42 right of 59; walks **75/75**, reads **249/249**, content read margin 13× | [experiments/three_ball_in_pointmaze](experiments/three_ball_in_pointmaze) |
 | Cue and food game, first-person PointMaze | Geometry head walks, content read finds cue and food | 8 games: food 0.61 → **0.86** from first to second half, walks **99.6 %**, place error median 0.064 m | [experiments/first_person_pointmaze](experiments/first_person_pointmaze) |
 | Same game, paper's ResNet geometry head | Geometry from the paper's recipe | xy R² 0.991, path ρ 0.88; 7 games food 0.61 → 0.82; flag-cheese game with every move the model's: 0.63 → **1.00** | [experiments/first_person_pointmaze](experiments/first_person_pointmaze) |
-| Push-T, one predictor over content and geometry | One decoder-only transformer predicts the next (content, geometry) step | training now (16 Dec) | [experiments/push_t_world_model](experiments/push_t_world_model) |
+| Push-T, one predictor over content and geometry | One decoder-only transformer predicts the next (content, geometry) step | training | [experiments/push_t_world_model](experiments/push_t_world_model) |
 
 <p align="center">
 <img src="docs/figures/food_game_learning.png" width="560" alt="Cue and food game: food per trial, what System 2 learned the cue means, and expected free energy of the first decision"/>
@@ -56,12 +56,23 @@ cue first. Middle: what System 2 learned the cue means, from its counts. Bottom:
 decision; from trial 8 on, looking at the cue has the lowest G every time.*
 
 <p align="center">
-<img src="docs/figures/three_ball_decisions.png" width="720" alt="Three-ball game: System 2 decisions drawn on the latent"/>
+<img src="docs/figures/three_ball_decisions_3d.png" width="760" alt="Three-ball game: System 2 choosing among possible transitions, drawn in 3D in the latent"/>
 </p>
 
-*Three-ball game in PointMaze, drawn in the latent (first two principal components). The four places are real
-remembered latents; each coloured arrow is an edge action with its expected free energy; black is the path walked.
-Before the rule is known the agent goes to look; after it commits, it goes straight to the right ball.*
+*Three-ball game in PointMaze, drawn in 3D in the latent (first three principal components). The four places are real
+remembered latents. Each edge out of H is a possible transition, labelled with its expected free energy G; the green
+one is selected, and System 1 then makes the move u = z<sub>j</sub> − z<sub>i</sub>. Grey dots are the latents of the
+walk. Before the rule is known the agent goes to look and touch; after it selects the rule, it goes straight to the
+right ball.*
+
+<p align="center">
+<img src="docs/figures/geometry_content_pca.png" width="820" alt="Geometry groups views by place, content groups them by object"/>
+</p>
+
+*Geometry and content of the same views. Left: the geometry head, first two principal components; the views of an apple,
+cheese, a triangle and a star sit on the place where they were seen (A, H, C, B). Right: frozen DINOv2 content of the
+same views; the walk frames form one cluster and each object stands apart. Geometry groups by place whatever the
+object; content groups by object whatever the place.*
 
 ## The math
 
@@ -88,7 +99,7 @@ flowchart TB
     PC -.-> CG
 ```
 
-*An edge p → c carries up to four part edges. On every edge the parent plays the state and the child the outcome, so
+*An edge p → c is a possible transition, and it carries up to four part edges. On every edge the parent plays the state and the child the outcome, so
 the same node can be an outcome above and a state below. Without the dashed content-to-geometry edge, geometry is
 predicted on its own (Proposition 3.7).*
 
@@ -115,7 +126,7 @@ python scripts/check_reproducible.py         # tests + the camera gate + the age
 ```
 
 `check_reproducible.py` passes when the tests pass, when the T-maze played through the ant's camera agrees exactly with
-the symbolic game in every game, and when the agents-alone table matches the stored 8 Dec numbers exactly.
+the symbolic game in every game, and when the agents-alone table matches the stored numbers exactly.
 
 How to rerun each study is in its own README under [experiments/](experiments).
 
@@ -141,18 +152,17 @@ mistakes_and_noise/     what did not work, kept on purpose, with what each failu
 
 ## Where things came from
 
-The work was done between 18 Nov and 16 Dec 2026 in a working repository with many branches. This repository holds
+The work was done in a working repository with many branches. This repository holds
 the code that produced a reported number, the numbers, and the failures that shaped the design.
 [docs/history.md](docs/history.md) tells the path in order, [mistakes_and_noise/](mistakes_and_noise) keeps what did
-not work, and [docs/provenance.md](docs/provenance.md) lists the original path, branch and commit of every file.
+not work, and [docs/provenance.md](docs/provenance.md) lists the original path and commit of every file.
 
 ## Citation
 
 ```bibtex
-@misc{ask2026,
+@misc{ask,
   title  = {ASK: Active Inference over a JEPA World Model},
   author = {Fateh},
-  year   = {2026},
   note   = {https://github.com/fatehakhribalgebra-source/ask-active-inference-jepa}
 }
 ```

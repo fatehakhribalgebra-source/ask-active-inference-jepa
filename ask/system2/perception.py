@@ -1,6 +1,6 @@
-"""Perception for the 8 Dec agents (run sheet 11 Dec, T5 / T5b; protocol 5.1): the only new piece of System 2.
+"""Perception for the T-maze agents (run sheet, T5 / T5b; protocol 5.1): the only new piece of System 2.
 
-It turns what the ant experiences, step by step, into the symbols the 8 Dec agents (`ask/system2/games/`) take:
+It turns what the ant experiences, step by step, into the symbols the T-maze agents (`ask/system2/games/`) take:
   place    H / C / A / B (index 0..3 as in friston_games.walker.PLACES), None between places
   cue      0 none, 1 red, 2 amber   (tmaze.py's cue outcome index: 1 + context, with red <-> context 0 = food in A)
   reward   0 none, 1 food (eating), 2 no food (the grey ring)

@@ -1,4 +1,4 @@
-"""Gate G1 (run sheet 11 Dec, T2): the expert walks to every place.
+"""Gate G1 (run sheet, T2): the expert walks to every place.
 
     python experiments/split_latent_hjepa/capped.py -- python ask/environments/ant_tmaze/gate_g1.py
 

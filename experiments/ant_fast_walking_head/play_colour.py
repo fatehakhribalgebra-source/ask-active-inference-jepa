@@ -1,4 +1,4 @@
-"""The 8 Dec T-maze on the ant (play_on_ant.py), with the game master replaced by a coloured screen (11 Dec).
+"""The T-maze game on the ant (play_on_ant.py), with the game master replaced by a coloured screen.
 
 Same agent (ask/system2/games/tmaze.py, unchanged), same walker (frozen ant_hjepa_l3 seed 42, AntWalker), same
 seeds. The only change: on arrival the world does not hand System 2 a symbol. It shows a screen
@@ -56,7 +56,7 @@ def check(screen, test_infos, spaces=('z3', 'fast')):
         n = len(SYMBOLS) * len(test_infos)
         res[sp] = dict(acc=round(sum(conf[s][s] for s in SYMBOLS) / n, 4), confusion=conf,
                        min_margin=round(float(np.min(margins)), 3), median_margin=round(float(np.median(margins)), 3))
-        # how far apart the recorded screens are, relative to their spread (the place check of 8 Dec used the same)
+        # how far apart the recorded screens are, relative to their spread (the earlier place check used the same)
         cen = {s: e.reshape(len(e), -1).mean(0) for s, e in screen.ex.items()}
         spread = np.mean([np.linalg.norm(e.reshape(len(e), -1) - cen[s], axis=1).mean() for s, e in screen.ex.items()])
         between = np.min([np.linalg.norm(cen[a] - cen[b]) for a in SYMBOLS for b in SYMBOLS if a < b])

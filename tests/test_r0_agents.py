@@ -1,4 +1,4 @@
-# Agents alone (R0, 8 Dec): the T-maze agents replay the stored per-game numbers exactly.
+# Agents alone (R0): the T-maze agents replay the stored per-game numbers exactly.
 # The full table (all 64 games, three-ball too) is checked by scripts/check_reproducible.py.
 import json
 from pathlib import Path
@@ -7,7 +7,7 @@ import pytest
 
 from experiments.friston_games.run_agents import run_game
 
-R0 = Path(__file__).resolve().parents[1] / "results" / "friston_games" / "R0_agents_alone_2026-12-08"
+R0 = Path(__file__).resolve().parents[1] / "results" / "friston_games" / "R0_agents_alone"
 
 
 @pytest.mark.parametrize("cond", ["known", "learn", "learn_soph", "noig", "dlearn90"])

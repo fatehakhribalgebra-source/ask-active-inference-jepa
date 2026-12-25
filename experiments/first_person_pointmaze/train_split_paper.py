@@ -1,4 +1,4 @@
-"""The content-geometry paper's first-person maze recipe (arXiv 2611.35007, Slow SVReg), with the SV / SIG split. 14 Dec 2026.
+"""The content-geometry paper's first-person maze recipe (arXiv 2611.35007, Slow SVReg), with the SV / SIG split.
 
 NO DINOv2: the encoder is trained from scratch on the 224 px frames. Settings of the paper's Medium column (Table 6, C.2):
   encoder    pre-activation ResNet, 5 stages, BatchNorm, flatten readout (system2/slow_svreg.Encoder), D = 128

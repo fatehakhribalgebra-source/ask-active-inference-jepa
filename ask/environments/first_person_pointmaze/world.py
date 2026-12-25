@@ -1,4 +1,4 @@
-"""First-person PointMaze Large (12 Dec 2026): our rebuild of the content-geometry paper's egocentric PointMaze.
+"""First-person PointMaze Large: our rebuild of the content-geometry paper's egocentric PointMaze.
 
 The paper releases no data and no environment code, so this is a rebuild from its description and video:
   - walls and floor: the D4RL Large layout (LARGE_MAZE in ask/environments/pointmaze_top_down/maze_model_mj3.py, copied below),
@@ -72,10 +72,10 @@ class EgoMaze:
     def __init__(self, maze="large", size=224, p_present=P_PRESENT, layout_seed=0, top_size=0, walls="region", cue_b="block", celebrate=True, flag=False):
         self.wall = parse(MAZES[maze])
         self.size, self.p_present, self.top_size = size, p_present, top_size
-        # 'paper': camera and walls measured from the paper's Figure 1a and the authors' Large tour video (14 Dec 2026)
+        # 'paper': camera and walls measured from the paper's Figure 1a and the authors' Large tour video
         self.wall_h, self.eye = (0.75, 0.2) if walls == "paper" else (WALL_H, EYE)
         self.celebrate = celebrate                         # False: eating only shrinks the food, no flashing scene
-        self.flag = flag                                   # 15 Dec: cheese with holes; a small flag rises out of it while it is eaten
+        self.flag = flag                                   # cheese with holes; a small flag rises out of it while it is eaten
         self.cue_b = cue_b                                 # block (violet), pyramid (white) or column (white)
         self.walls = walls                                 # region: one hue per region; stripes: every block its own pattern
         self.free = [tuple(c) for c in np.argwhere(~self.wall)]           # (row, col) cells
@@ -221,7 +221,7 @@ class EgoMaze:
                         for i in range(4))
         # cheese wedge: a triangular prism, 0.30 long, 0.22 wide, 0.16 high at the back
         wedge = "-.15 -.11 0  .15 -.11 0  -.15 -.11 .16  -.15 .11 0  .15 .11 0  -.15 .11 .16"
-        cue_b = ('<geom type="mesh" mesh="pyramid" rgba="1 1 1 1"' if self.cue_b == "pyramid" else   # 15 Dec: a white column (cylinder,
+        cue_b = ('<geom type="mesh" mesh="pyramid" rgba="1 1 1 1"' if self.cue_b == "pyramid" else   # a white column (cylinder,
                  '<geom type="cylinder" size=".12 .25" pos="0 0 .25" rgba="1 1 1 1"' if self.cue_b == "column" else   # 0.5 m tall, below the walls)
                  '<geom type="box" size=".13 .13 .13" pos="0 0 .13" rgba=".55 .2 .85 1"') + ' contype="1" conaffinity="1" friction="0 0 0" group="2"/>'
         holes, flag = "", ""

@@ -1,5 +1,5 @@
 """Are the frozen DINOv2 features good enough to be the "what"? No training: probes on the raw features, Large with objects.
-WHERE = a Slow SVReg head (trained separately), WHAT = DINOv2 as it is. 14 Dec 2026.
+WHERE = a Slow SVReg head (trained separately), WHAT = DINOv2 as it is.
 python experiments/first_person_pointmaze/dino_what.py -> results/first_person_pointmaze/split/dino_what.json"""
 import json, sys
 from pathlib import Path

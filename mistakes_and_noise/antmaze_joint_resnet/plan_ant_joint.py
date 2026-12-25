@@ -1,6 +1,6 @@
-"""Make the ant play: H-JEPA's own gradient-descent hierarchical planner on our joint Slow SVReg model (9 Dec 2026).
+"""Make the ant play: H-JEPA's own gradient-descent hierarchical planner on our joint Slow SVReg model.
 
-User decision (9 Dec): plan with H-JEPA's GD planner, not CEM, so our model and H-JEPA's released model are compared
+User decision: plan with H-JEPA's GD planner, not CEM, so our model and H-JEPA's released model are compared
 with the same planner, settings and tasks; only the world model differs.
 
 Everything planning-side is H-JEPA's code, unchanged (H-JEPA/h_jepa): planning_eval.run_planning_eval,

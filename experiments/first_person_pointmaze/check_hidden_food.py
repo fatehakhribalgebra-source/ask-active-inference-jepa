@@ -1,4 +1,4 @@
-"""Can the cheese be seen from H (the start cell) in the cue and food game? 15 Dec 2026. Geometry only, no simulator.
+"""Can the cheese be seen from H (the start cell) in the cue and food game? Geometry only, no simulator.
 
 A view from H = any point where the agent's centre can stand in the start cell (+-0.39 m), in any direction. The cheese = its whole
 footprint (0.30 x 0.22 m). Seen = any straight line between the two that crosses no wall block (walls are taller than the eye).

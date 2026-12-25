@@ -1,4 +1,4 @@
-"""The SV / SIG split with the LAB'S head (temporal-straightening GlobalProjector), first-person PointMaze Large. 14 Dec 2026.
+"""The SV / SIG split with the LAB'S head (temporal-straightening GlobalProjector), first-person PointMaze Large.
 
 Same loss, predictor, gate and restarts as train_split.py. What changes is the head and what it reads:
   train_split.py : DINOv2 CLS + 2x2 grid + proprio (1926) -> LayerNorm, MLP 2048 -> 384

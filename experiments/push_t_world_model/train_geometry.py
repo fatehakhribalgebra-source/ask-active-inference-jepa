@@ -1,6 +1,6 @@
-"""The geometry ("where") head on Push-T: the repo's ResNet recipe (Slow SVReg) with the paper's PushT column. 16 Dec 2026.
+"""The geometry ("where") head on Push-T: the repo's ResNet recipe (Slow SVReg) with the paper's PushT column.
 
-Recipe of experiments/first_person_pointmaze/train_paper_alone.py --method slow --impl lab (the ResNet head kept on 15 Dec), with the
+Recipe of experiments/first_person_pointmaze/train_paper_alone.py --method slow --impl lab (the ResNet head kept), with the
 PushT settings of arXiv 2611.35007 (Table 6, App. C.2) in place of the maze ones:
   encoder    pre-activation ResNet, 5 stages, GroupNorm, GeM readout with p = 1 at the start (system2/slow_svreg.Encoder), D = 128
   predictor  the lab's block-causal ViT, depth 6, 3-frame history, 10-d action embedding, gated residual with c0 = 0.1

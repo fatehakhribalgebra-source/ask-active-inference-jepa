@@ -1,4 +1,4 @@
-"""Step 3: two levels over the lab's frozen 40M PointMaze latent (machine B, 2 Dec 2026).
+"""Step 3: two levels over the lab's frozen 40M PointMaze latent (machine B).
 
   fast level : head g_f (MLP 384 -> 2048 -> D) + gated-residual predictor over ONE model step (5 env steps),
                loss = pred + lam * SVReg                                  (SVReg on the fast level)

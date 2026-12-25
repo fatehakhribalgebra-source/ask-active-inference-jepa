@@ -1,7 +1,7 @@
 """System 2 for the colour game (three balls, hidden rule): a prior over 81 rules, an event list, Occam's commit.
 
 Protocol section 5b, run sheet T5b. Rule space, likelihood and commit threshold reused from
-ask/system2/games/three_ball.py (branches tmaze-games-2026-12-08, antmaze-resnet-2026-12-09), which follows
+ask/system2/games/three_ball.py (the T-maze games and AntMaze ResNet branches), which follows
 Friston et al. 2025 (arXiv:2512.21129):
 - 81 rules = 3 context balls x 3^3 maps colour -> criterion ball; uniform prior;
 - a rule puts a count of 1 on the feedback it predicts and 1/32 on the others (normalised over none / correct / wrong);

@@ -1,4 +1,4 @@
-"""What does the split latent spend its variance on, and could the frozen features pass the gate at all? 14 Dec 2026.
+"""What does the split latent spend its variance on, and could the frozen features pass the gate at all?
 
 For the raw model input (DINOv2 + proprio) and for each checkpoint's z_sv / z_sig, on val:
   xy ridge R^2, path rho (all pairs, and pairs whose headings differ by < 20 degrees), participation ratio,

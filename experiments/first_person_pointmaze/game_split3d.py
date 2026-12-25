@@ -1,4 +1,4 @@
-"""One game of the cue and food game as a 3D page in the style of the 14 Dec split pages. 15 Dec 2026.
+"""One game of the cue and food game as a 3D page in the style of the split pages.
 
 Floor = the geometry latent's first 2 principal axes (fitted on the empty-maze reference views in the latents file).
 Height = frozen DINOv2 CLS on PC1, PC2 or PC3 (fitted on the game's own frames), measured from the mean walking view, so plain

@@ -1,7 +1,7 @@
-"""The 8 Dec T-maze agents on the ant, with outcomes from the perception module (run sheet 11 Dec T5, protocol 5.1).
+"""The T-maze agents on the ant, with outcomes from the perception module (run sheet T5, protocol 5.1).
 
 Nothing in the agents changes: `tmaze.play_trial` and `tmaze2016.play_trial` (ask/system2/games/, unchanged
-from antmaze-resnet-2026-12-09) are called as they are. Two things are swapped in, as the protocol says:
+from the AntMaze ResNet branch) are called as they are. Two things are swapped in, as the protocol says:
 - the game master's outcome function (`tmaze.world_outcome`, `tmaze2016.outcome`) is replaced by one that reads the
   perception module's symbols (ask/system2/perception.py) from what the ant experiences in the env;
 - the walker is the ant: `walk(src, dst)` moves it (scripted perfect walker, or the OGBench expert) and returns
@@ -9,7 +9,7 @@ from antmaze-resnet-2026-12-09) are called as they are. Two things are swapped i
 
 The world stays the world: each trial the env shows the cue of the trial's context at C (red <-> context 0 = food in
 A, amber <-> context 1); when the ant enters an arm, the env takes the same draw from the same `world_rng` as the
-8 Dec game master (`rng.random() < p if baited else 1 - p`), at the same moment (arrival), and shows food or the grey
+T-maze game master (`rng.random() < p if baited else 1 - p`), at the same moment (arrival), and shows food or the grey
 ring; perception reads eating / the ring. So with correct labels and a walker that always arrives, D (game master)
 and V (perception) must be bit-identical (gate G5).
 """
@@ -54,7 +54,7 @@ class AntWorld:
         self.perc.reset(info)
 
     def _food_draw(self, arm):
-        """The 8 Dec game master's reward draw, verbatim, made by the world when the ant enters an arm."""
+        """The T-maze game master's reward draw, verbatim, made by the world when the ant enters an arm."""
         place = {"left": tmaze.A, "right": tmaze.B}[arm]
         baited = (place == tmaze.A) == (self.ctx == 0)
         return bool(self.world_rng.random() < (P_REWARD if baited else 1 - P_REWARD))
@@ -84,7 +84,7 @@ class AntWorld:
         for _ in range(SETTLE_STEPS):
             self._step(np.zeros(8))
 
-    # ---------------------------------------------------------------- the walker interface of the 8 Dec agents
+    # ---------------------------------------------------------------- the walker interface of the T-maze agents
     def walk(self, src, dst):
         place = PLACES[dst]
         is_arm = place in ("A", "B")

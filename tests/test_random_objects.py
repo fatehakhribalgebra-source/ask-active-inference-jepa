@@ -1,4 +1,4 @@
-"""Random object placement (11 Dec, user: the cue and food must not stay in one place) on both layouts."""
+"""Random object placement (user: the cue and food must not stay in one place) on both layouts."""
 import numpy as np
 import pytest
 
