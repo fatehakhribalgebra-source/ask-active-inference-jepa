@@ -23,7 +23,7 @@ and 0 wrong. Before each of runs 2–4 the read is checked on 150 views and gets
 `place_split/` and `place_split_objects/` show the geometry and content of the views: geometry puts object views at
 their place, and content tells the objects apart.
 
-![System 2 choosing among possible transitions, drawn in 3D in the latent](../../docs/figures/three_ball_decisions_3d.png)
+![Geometry on the floor, content as height: System 2 choosing among possible transitions](../../docs/figures/three_ball_decisions_3d.png)
 
 **Rerun** (needs the Temporal Straightening code and checkpoint, see `scripts/setup_third_party.sh`):
 ```bash

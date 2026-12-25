@@ -56,14 +56,16 @@ cue first. Middle: what System 2 learned the cue means, from its counts. Bottom:
 decision; from trial 8 on, looking at the cue has the lowest G every time.*
 
 <p align="center">
-<img src="docs/figures/three_ball_decisions_3d.png" width="760" alt="Three-ball game: System 2 choosing among possible transitions, drawn in 3D in the latent"/>
+<img src="docs/figures/three_ball_decisions_3d.png" width="760" alt="Three-ball game: geometry on the floor, content as height, System 2 choosing among possible transitions"/>
 </p>
 
-*Three-ball game in PointMaze, drawn in 3D in the latent (first three principal components). The four places are real
-remembered latents. Each edge out of H is a possible transition, labelled with its expected free energy G; the green
-one is selected, and System 1 then makes the move u = z<sub>j</sub> − z<sub>i</sub>. Grey dots are the latents of the
-walk. Before the rule is known the agent goes to look and touch; after it selects the rule, it goes straight to the
-right ball.*
+*Three-ball game in PointMaze, drawn in 3D. The floor is geometry (the first two principal components of the
+geometry latent): the walk and the four places H, A, C and B, which are real remembered latents. The height is content
+(the first principal component of what the screens show): each colour screen stands above the place where it was
+shown, and the one seen right after this decision is drawn large. Each edge out of H is a possible transition,
+labelled with its expected free energy G; the green one is selected, and System 1 then makes the move
+u = z<sub>j</sub> − z<sub>i</sub>. Before the rule is known the agent goes to look and touch; after it selects the
+rule, it goes straight to the right ball.*
 
 <p align="center">
 <img src="docs/figures/geometry_content_pca.png" width="820" alt="Geometry groups views by place, content groups them by object"/>
